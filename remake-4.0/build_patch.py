@@ -11,7 +11,8 @@ Beside the filter block appended to the filter scripts, three data fixes the per
   - the Rebel unit table of the newest submod gets its missing closing brace (the Rebel filter script dies without it);
   - PGBase.lua: the newest submod's copy, which the chain loads, gets the three count functions that only the older
     submod's copy has. That submod's asteroid build evaluation calls one of them, and the AI built nothing on
-    asteroids without it (#10503)."""
+    asteroids without it (#10503);
+  - GameConstants.xml: the winning copy with Space_Guard_Range 2000 -> 750, stock's value (#10815)."""
 import argparse, hashlib, re, shutil, sys
 from pathlib import Path
 
@@ -113,6 +114,26 @@ def add_library_functions(out):
     (dest / "PGBase.lua").write_bytes(base + lead + eol.join(block) + eol)
     print("PGBase.lua " + ", ".join(n.decode() for n in PGBASE_ADDED) + " added")
 
+GUARD_RANGE_OLD, GUARD_RANGE_NEW = b"2000", b"750"
+
+def shorten_guard_range(out):
+    """The winning GameConstants.xml with Space_Guard_Range 2000 -> 750 (stock FoC's value), every other byte as
+    before: large ships guard and follow from much too far away in Remake (owner, #10815). Starts from the patch's
+    own copy when it ships one (it already adds Max_Build_Queue), else from the chain's winner."""
+    own = lower_map(out / "Data" / "Xml").get("gameconstants.xml")
+    path = own or chain_files("data", "xml")["gameconstants.xml"]
+    data = path.read_bytes()
+    if GUARD_RANGE_NEW in re.findall(rb"<Space_Guard_Range>\s*(\d+)\s*</Space_Guard_Range>", data):
+        print(f"{path.name:32s} Space_Guard_Range already {GUARD_RANGE_NEW.decode()}")
+        return
+    tag = re.compile(rb"(<Space_Guard_Range>\s*)" + GUARD_RANGE_OLD + rb"(\s*</Space_Guard_Range>)")
+    fixed, count = tag.subn(rb"\g<1>" + GUARD_RANGE_NEW + rb"\g<2>", data)
+    if count != 1:
+        sys.exit(f"{path}: expected one Space_Guard_Range of {GUARD_RANGE_OLD.decode()}, found {count}")
+    (out / "Data" / "Xml" / path.name).write_bytes(fixed)
+    print(f"{path.name:32s} Space_Guard_Range {GUARD_RANGE_OLD.decode()} -> {GUARD_RANGE_NEW.decode()}"
+          f" (from {'the patch' if own else path.parent.parent.parent.name})")
+
 def without_tray_block(data):
     """A script of an already built patch without the appended filter block, so that a rebuild adds it once."""
     found = re.search(rb"(?m)^-- -{20,}\r?\n-- EAWR build-tray filter", data)
@@ -155,6 +176,7 @@ def main():
     add_mp_filter_plots(out)
     fix_rebel_table(out)
     add_library_functions(out)
+    shorten_guard_range(out)
     info = out / "modinfo.json"
     info.write_text('{\n  "name": "EAWR Remake 4.0 Patch",\n  "description": "Fixes for revised for Remake 4.0; the unit filters are a per-player view (EawrTray): no pause, no unit locks, co-op partners keep their own filter."\n}\n', encoding="utf-8")
 

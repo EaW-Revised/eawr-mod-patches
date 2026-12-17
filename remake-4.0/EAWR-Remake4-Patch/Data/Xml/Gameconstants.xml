@@ -2565,7 +2565,7 @@
 	<Max_Bombing_Run_Interval_Seconds>120.0</Max_Bombing_Run_Interval_Seconds>
 	<Min_Bombing_Run_Interval_Seconds>120.0</Min_Bombing_Run_Interval_Seconds>
 	<Bombing_Run_Reduction_Per_Squadron_Percent>0</Bombing_Run_Reduction_Per_Squadron_Percent>
-	<Space_Guard_Range>2000</Space_Guard_Range>
+	<Space_Guard_Range>750</Space_Guard_Range>
 	<Land_Guard_Range>1500</Land_Guard_Range>
 
 	<Max_Bombard_Interval_Seconds>200.0</Max_Bombard_Interval_Seconds>

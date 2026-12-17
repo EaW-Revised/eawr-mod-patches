@@ -18,7 +18,8 @@ Lowest priority first: 1770851727, 2794270450, 3229239424, then this patch. The 
 
 The unit filter buttons become a per-player view in Revised (no pause, no unit locks, co-op partners keep their own
 filter). It also adds two missing multiplayer plot files, fixes a missing brace in the Rebel unit table, and adds
-three script functions without which the AI built nothing on asteroids.
+three script functions without which the AI built nothing on asteroids. Large ships guard and follow closer: `Space_Guard_Range` 2000 -> 750 in GameConstants.xml (stock
+Forces of Corruption's value; the owner may adjust it there).
 
 ## Install
 
