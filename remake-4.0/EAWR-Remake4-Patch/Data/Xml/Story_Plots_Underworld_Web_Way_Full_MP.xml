@@ -1,0 +1,6 @@
+<?xml version="1.0" ?>
+<Story_Mode_Plots>
+	<!-- EAWR patch: the multiplayer campaigns name this file and no mod ships it. It loads the unit filters only. -->
+	<Lua_Script>Unit_Filter_WW_U</Lua_Script>
+	<Active_Plot>Filter_Underworld.xml</Active_Plot>
+</Story_Mode_Plots>
