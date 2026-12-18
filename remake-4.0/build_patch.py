@@ -212,9 +212,6 @@ def main():
     add_library_functions(out)
     shorten_guard_range(out)
     restore_lobby_rows(out)
-    info = out / "modinfo.json"
-    info.write_text('{\n  "name": "EAWR Remake 4.0 Patch",\n  "description": "Fixes for revised for Remake 4.0; the unit filters are a per-player view (EawrTray): no pause, no unit locks, co-op partners keep their own filter."\n}\n', encoding="utf-8")
-
     print(shutil.make_archive(str(out), "zip", out.parent, out.name))
 
 main()

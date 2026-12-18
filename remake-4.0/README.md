@@ -41,6 +41,14 @@ out. Rules:
   their normal AI and story plot, also where the single-player campaign switches them off.
 - Not tested in the game yet.
 
+## Workshop
+
+`modinfo.json` holds the mod entry (name, summary, version, `Icon.ico`, the three required mods as dependencies) and
+the Workshop fields under `steamdata`. `Icon.ico`, `Icon.png` and `Preview.jpg` are the logo (the Remake emblem with
+the Revised dish and "RE"). To publish with the community Workshop uploader: create the item, copy this folder into
+its `WorkshopContent` folder, copy `steamdata` into the item's `.workshop.json`, submit (visibility 2 = private for
+the first test), then add the three required mods under "Required items" on the Workshop page.
+
 ## Install
 
 Copy the `EAWR-Remake4-Patch` folder into the game's `corruption/Mods/` folder.
