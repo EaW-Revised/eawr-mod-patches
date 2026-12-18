@@ -7,7 +7,8 @@ Beside the filter block appended to the filter scripts, three data fixes the per
   - the filter plots lose the script-driven forced presses of the filter buttons (they press on every co-op seat of a
     side; the block sets the lit state itself). The plots' FORCE_CLICK_GUI_To_Space stays: the engine presses the
     clicking seat only (#10521);
-  - the two plot files the patch's multiplayer campaigns name and no mod ships are added, loading the filters only;
+  - the multiplayer campaigns: Campaigns_EAWR_MP.xml, one entry per single-player campaign built from the mods' own
+    entries (see mp_campaigns.py for the rules), registered in CampaignFiles.xml;
   - the Rebel unit table of the newest submod gets its missing closing brace (the Rebel filter script dies without it);
   - PGBase.lua: the newest submod's copy, which the chain loads, gets the three count functions that only the older
     submod's copy has. That submod's asteroid build evaluation calls one of them, and the AI built nothing on
@@ -17,6 +18,9 @@ Beside the filter block appended to the filter scripts, three data fixes the per
     mods ship them commented out, so the lobbies show three rows)."""
 import argparse, hashlib, re, shutil, sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import mp_campaigns   # the multiplayer campaigns, generated from the mods' own single-player ones
 
 WORKSHOP = SHIPPED = None   # set from the command line
 CHAIN = ["1770851727", "2794270450", "3229239424"]   # later wins, as in the game chain
@@ -54,19 +58,6 @@ def remove_forced_presses(out):
         if count[0]:
             (out / "Data" / "Xml" / path.name).write_bytes(fixed)
             print(f"{path.name:32s} {count[0]} forced presses removed")
-
-def add_mp_filter_plots(out):
-    campaigns = (out / "Data" / "Xml" / "Campaigns_Imperial_Web_Way_GCW.xml").read_bytes()
-    shipped = chain_files("data", "xml")
-    for name, script, plot in (("Story_Plots_Rebel_Web_Way_Full_MP.xml", "Unit_Filter_WW_R", "Filter_Rebel.xml"),
-                               ("Story_Plots_Underworld_Web_Way_Full_MP.xml", "Unit_Filter_WW_U", "Filter_Underworld.xml")):
-        if name.encode() not in campaigns or name.lower() in shipped:
-            sys.exit(f"{name}: expected the campaigns to name it and no mod to ship it")
-        text = ('<?xml version="1.0" ?>\n<Story_Mode_Plots>\n'
-                "\t<!-- EAWR patch: the multiplayer campaigns name this file and no mod ships it. It loads the unit filters only. -->\n"
-                f"\t<Lua_Script>{script}</Lua_Script>\n\t<Active_Plot>{plot}</Active_Plot>\n</Story_Mode_Plots>\n")
-        (out / "Data" / "Xml" / name).write_bytes(text.replace("\n", "\r\n").encode("ascii"))
-        print(f"{name} added")
 
 def fix_rebel_table(out):
     path = chain_files("data", "scripts", "library")["libunittable_ww_r.lua"]
@@ -204,7 +195,10 @@ def main():
         if low == "unit_filter_ww_e.lua":
             winners[low] = (path, "shipped-patch")
     # everything else of the shipped patch is copied unchanged
-    shutil.copytree(SHIPPED, out, ignore=shutil.ignore_patterns("UNIT_FILTER_*", "Unit_Filter_*"))
+    shutil.copytree(SHIPPED, out, ignore=shutil.ignore_patterns("UNIT_FILTER_*", "Unit_Filter_*",
+                                                              # the friend's proof of concept; replaced by mp_campaigns.py
+                                                              "Campaigns_Imperial_Web_Way_GCW.xml", "Story_Plots_*_Web_Way_Full_MP.xml",
+                                                              "Campaigns_EAWR_MP.xml"))
     dest = out / "Data" / "Scripts" / "Story"; dest.mkdir(parents=True, exist_ok=True)
     for low, (path, mod) in sorted(winners.items()):
         data = without_tray_block(path.read_bytes())
@@ -213,7 +207,7 @@ def main():
         (dest / path.name).write_bytes(data.rstrip(b"\r\n") + eol + add)
         print(f"{path.name:32s} from {mod}")
     remove_forced_presses(out)
-    add_mp_filter_plots(out)
+    mp_campaigns.build(out, chain_files)
     fix_rebel_table(out)
     add_library_functions(out)
     shorten_guard_range(out)
