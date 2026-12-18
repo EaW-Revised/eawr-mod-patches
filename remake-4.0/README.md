@@ -41,6 +41,9 @@ out. Rules:
   the AI the faction has where it is not the human (GC_RebelAi, GC_EmpireAi, GC_UnderworldAi, ...); the mods'
   SandboxHuman has no economy or attack goals, so a seat with it never moves. The other factions run their normal AI
   and story plot, also where the single-player campaign switches them off.
+- Valhalla (single player): the mod switches six minor factions off (Sith, Mandalorians, Hapan, Cartels, CSA, Warlords:
+  `GC_PiratesAi`, no minor plots). `Campaigns_Imperial_Web_Way_Valhalla.xml` is shipped with them on, using the same AI and
+  plots they have in the Grand campaign. Nothing else in that file changes.
 - Once-only scripts: `Spawn_Starting_Forces_*` seeds the whole galaxy at the start and the five `Story_SSD_*_Damage` scripts
   are not per faction. Every seat plot loads them, so in a multiplayer match they would run once per seat. One seat (the
   carrier: the first of Rebel, Empire, Underworld, CIS, Republic that the campaign has) keeps them; the other seats' plots
