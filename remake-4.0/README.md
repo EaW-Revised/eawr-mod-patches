@@ -39,6 +39,10 @@ out. Rules:
   raised to at least 30,000. The minor factions are left as the mods give them.
 - Every faction that has a start in the file is a lobby seat (SandboxHuman, its human story plot). The others run
   their normal AI and story plot, also where the single-player campaign switches them off.
+- Once-only scripts: `Spawn_Starting_Forces_*` seeds the whole galaxy at the start and the five `Story_SSD_*_Damage` scripts
+  are not per faction. Every seat plot loads them, so in a multiplayer match they would run once per seat. One seat (the
+  carrier: the first of Rebel, Empire, Underworld, CIS, Republic that the campaign has) keeps them; the other seats' plots
+  (`Story_Plots_EAWR_MP_Seat_*`) have their Lua_Script entries emptied, as the Lore multiplayer campaign does.
 - Tech levels: a seat's research raises only that seat. In the single-player campaigns the human's research sets every
   other faction's tech level; here each seat's `Tech_Levels_*_WW_MP.xml` keeps only its own research, and
   `EAWR_Tech_Push.lua` raises the factions that are not human to the level a seat reaches, never lowering anyone.

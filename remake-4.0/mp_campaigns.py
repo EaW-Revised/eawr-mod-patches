@@ -136,7 +136,7 @@ def derive(entries, minor_ref, report):
             "chosen": {f: chosen[f].human for f in chosen}}
 
 
-def build_entry(entries, minor_ref, name, report, seat_plot_of=lambda plot: plot):
+def build_entry(entries, minor_ref, name, report, seat_plot_of=lambda plot, carrier: plot):
     base = next((e for e in entries if e.human == "Empire"), entries[0])
     d = derive(entries, minor_ref, report)
     raw = base.raw
@@ -162,12 +162,13 @@ def build_entry(entries, minor_ref, name, report, seat_plot_of=lambda plot: plot
 
     # seats: the factions that have a start here; their plot is the one they run as the human of that start
     seat_plot = {e.human: e.story.get(e.human) for e in entries}
+    carrier = min(seat_plot, key=order)              # the one seat that runs the once-only galaxy scripts
     story_block, ai_block = [], []
     for f in sorted(set(base.ai) | set(base.story) | set(seat_plot), key=order):
         if f == "Pirates":
             continue
         if f in seat_plot and seat_plot[f]:
-            plot, ai = seat_plot_of(seat_plot[f]), "SandboxHuman"
+            plot, ai = seat_plot_of(seat_plot[f], f == carrier), "SandboxHuman"
         else:
             plot, ai = minor_ref["story"].get(f), minor_ref["ai"].get(f)
             if plot is None or ai is None:

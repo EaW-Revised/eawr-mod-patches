@@ -10,8 +10,9 @@ the other players. For multiplayer:
     every faction that is not human and is below N to N. Nobody is ever lowered, and human seats are never touched.
     The raise itself is a story event with a SET_TECH_LEVEL reward, the one mechanism the mods already use.
 
-prepare() returns a function mapping a seat plot file name to the multiplayer plot to use (the same name when the plot
-loads no tech file, as in the casual campaigns)."""
+prepare() returns a function (plot, carrier) mapping a seat plot file name to the multiplayer plot to use (the same name when
+nothing needs changing). Of the seats in a campaign one is the carrier and keeps the once-only galaxy scripts (ONCE_ONLY);
+the others get a copy of their plot without those scripts."""
 import re
 import sys
 from pathlib import Path
@@ -22,6 +23,10 @@ LEVELS = (2, 3, 4, 5)
 FACTIONS = ("Rebel", "Empire", "Underworld", "CIS", "Republic", "Sith", "Mandalorians", "Hapan", "Cartels", "CSA",
             "Warlords")
 TECH_REF = re.compile(rb"(Research/Story/)(Tech_Levels_\w+?)(\.xml)", re.I)
+# Scripts that act on the whole galaxy, not on the seat whose plot loads them. Single-player loads them once (the human's
+# plot); the multiplayer seats all load the human plot, so only the carrier seat keeps them. Spawn_Starting_Forces walks
+# every planet and seeds the owner's fleet and the pirates' ground forces: five seats would seed the galaxy five times.
+ONCE_ONLY = re.compile(rb"<Lua_Script>\s*(?:Spawn_Starting_Forces\w*|Spawn_Empire_Reinforcements_RotE|Story_SSD_\w+_Damage)\s*</Lua_Script>")
 EVENT = re.compile(rb"[ \t]*<Event Name=\"([^\"]+)\">.*?</Event>[ \t]*\r?\n?", re.S)
 
 
@@ -83,29 +88,38 @@ def prepare(out, chain_files, note=print):
             made_tech[mp] = True
         return mp
 
-    def seat_plot(plot):
-        low = plot.lower()
-        if low in made_plot:
-            return made_plot[low]
-        src = plots.get(low)
+    def seat_plot(plot, carrier=True):
+        key = (plot.lower(), carrier)
+        if key in made_plot:
+            return made_plot[key]
+        src = plots.get(plot.lower())
         if src is None:
             sys.exit("mp_tech: plot %s not found in the mods" % plot)
         data = src.read_bytes()
+        changed = False
         found = list(TECH_REF.finditer(data))
-        if not found:
-            made_plot[low] = plot
-            return plot
-        if len(found) != 1:
+        if len(found) > 1:
             sys.exit("mp_tech: %s loads %d tech files, expected one" % (plot, len(found)))
-        stem = found[0].group(2).decode()
-        data = TECH_REF.sub(lambda m: m.group(1) + tech_name(stem).encode() + m.group(3), data, count=1)
-        line = re.search(rb"[ \t]*<Active_Plot>\s*Research/Story/" + re.escape(tech_name(stem).encode()) + rb"\.xml\s*</Active_Plot>[ \t]*\r?\n", data)
-        eol = b"\r\n" if b"\r\n" in data else b"\n"
-        add = (b"\t<Lua_Script>" + PUSH_SCRIPT.encode() + b"</Lua_Script>" + eol +
-               b"\t<Active_Plot>Research/Story/" + PUSH_PLOT.encode() + b"</Active_Plot>" + eol)
-        data = data[:line.end()] + add + data[line.end():]
-        new = "Story_Plots_EAWR_MP_" + re.sub(r"^Story_Plots_", "", plot, flags=re.I)
+        if found:
+            stem = found[0].group(2).decode()
+            data = TECH_REF.sub(lambda m: m.group(1) + tech_name(stem).encode() + m.group(3), data, count=1)
+            line = re.search(rb"[ \t]*<Active_Plot>\s*Research/Story/" + re.escape(tech_name(stem).encode()) +
+                             rb"\.xml\s*</Active_Plot>[ \t]*\r?\n", data)
+            eol = b"\r\n" if b"\r\n" in data else b"\n"
+            add = (b"\t<Lua_Script>" + PUSH_SCRIPT.encode() + b"</Lua_Script>" + eol +
+                   b"\t<Active_Plot>Research/Story/" + PUSH_PLOT.encode() + b"</Active_Plot>" + eol)
+            data = data[:line.end()] + add + data[line.end():]
+            changed = True
+        if not carrier:                                       # these scripts work on the whole galaxy: one seat runs them
+            data, n = ONCE_ONLY.subn(b"<Lua_Script></Lua_Script>", data)
+            if n:
+                note("%-34s %d once-only scripts left to the carrier seat" % (plot, n))
+                changed = True
+        if not changed:
+            made_plot[key] = plot
+            return plot
+        new = "Story_Plots_EAWR_MP_" + ("" if carrier else "Seat_") + re.sub(r"^Story_Plots_", "", plot, flags=re.I)
         (out / "Data" / "Xml" / new).write_bytes(data)
-        made_plot[low] = new
+        made_plot[key] = new
         return new
     return seat_plot
