@@ -1,5 +1,5 @@
 {
-  "name": "EAWR Remake 4.0 Patch",
+  "name": "Revised - Remake 4.0 Patch (CWH + FFT)",
   "summary": "Fixes and multiplayer campaigns for Empire at War: Remake 4.0 and its submods: multiplayer versions of the galactic conquests, eight lobby rows, per-player unit filters in Revised.",
   "version": "1.0",
   "icon": "Icon.ico",
@@ -30,14 +30,12 @@
     "contentfolder": "EAWR-Remake4-Patch",
     "previewfile": "EAWR-Remake4-Patch\\Preview.jpg",
     "visibility": 2,
-    "title": "EAWR Remake 4.0 Patch",
+    "title": "Revised - Remake 4.0 Patch (CWH + FFT)",
     "description": "[h1]EAWR Remake 4.0 Patch[/h1]\r\n\r\nA fix and feature patch for Empire at War: Remake 4.0 and its two submods, made for Empire at War: Revised. It changes only what is listed here; load it on top of the three mods below.\r\n\r\n[h2]What it changes[/h2]\r\n[list]\r\n[*] [b]Multiplayer campaigns[/b]: a multiplayer version of the Lite, Standard, Grand, Valhalla, Rise of the Empire, Final Destination, Twilight Struggle, Shatterpoint (3) and Close Action galactic conquests. Planets, forces and credits come from the start where a faction is not the human player, so every seat starts from the same map. Underworld, CIS and Republic start with at least 30,000 credits. The single-player campaigns are untouched.\r\n[*] [b]Lobby[/b]: the multiplayer lobby shows eight player rows instead of three (LAN and internet).\r\n[*] [b]Unit filters[/b]: the filter buttons are a per-player view in Revised (no pause, no unit locks, co-op partners keep their own filter).\r\n[*] [b]Rebel unit table[/b]: a missing closing brace is fixed.\r\n[*] [b]AI on asteroids[/b]: three script functions the AI needs to build anything on asteroids are added.\r\n[*] [b]Guard range[/b]: large ships guard and follow closer (Space_Guard_Range 2000 to 750, as in Forces of Corruption).\r\n[/list]\r\n\r\n[h2]Requires[/h2]\r\n[list]\r\n[*] Forces of Corruption\r\n[*] Empire at War: Remake 4.0 [OFFICIAL]\r\n[*] Empire at War Remake: Clone Wars Holdout Factions Submod\r\n[*] French Fried Taters EAW Remake + CW Holdouts SubMod\r\n[/list]\r\n\r\n[h2]Load order[/h2]\r\nThis patch must win over all three. Highest priority first: this patch, French Fried Taters (3229239424), Holdout Factions (2794270450), Remake 4.0 (1770851727).\r\n\r\n[i]The multiplayer campaigns have had little testing yet; please report problems.[/i]",
     "metadata": "",
     "tags": [
       "FOC",
       "Multiplayer",
-      "Land",
-      "Space",
       "Campaign"
     ]
   }
