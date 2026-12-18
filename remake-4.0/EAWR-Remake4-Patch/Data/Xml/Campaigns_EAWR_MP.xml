@@ -106,11 +106,11 @@
 		<Starting_Active_Player>Hostile</Starting_Active_Player>
 		<Is_Multiplayer>Yes</Is_Multiplayer>
 
-		<Rebel_Story_Name>Story_Plots_Rebel_Web_Way_Full.xml</Rebel_Story_Name>
-		<Empire_Story_Name>Story_Plots_Empire_Web_Way_Full.xml</Empire_Story_Name>
-		<Underworld_Story_Name>Story_Plots_Underworld_Web_Way_Full.xml</Underworld_Story_Name>
-		<Story_Name>CIS, Story_Plots_Minors_CIS_WW_Full.xml </Story_Name>
-		<Story_Name>Republic, Story_Plots_Minors_Republic_WW_Full.xml </Story_Name>
+		<Rebel_Story_Name>Story_Plots_EAWR_MP_Rebel_Web_Way_Full.xml</Rebel_Story_Name>
+		<Empire_Story_Name>Story_Plots_EAWR_MP_Empire_Web_Way_Full.xml</Empire_Story_Name>
+		<Underworld_Story_Name>Story_Plots_EAWR_MP_Underworld_Web_Way_Full.xml</Underworld_Story_Name>
+		<Story_Name>CIS, Story_Plots_EAWR_MP_Minors_CIS_WW_Full.xml </Story_Name>
+		<Story_Name>Republic, Story_Plots_EAWR_MP_Minors_Republic_WW_Full.xml </Story_Name>
 		<Story_Name>Sith, Story_Plots_Minors_Sith_WW.xml </Story_Name>
 		<Story_Name>Mandalorians, Story_Plots_Minors_Mandalorians_WW.xml </Story_Name>
 		<Story_Name>Hapan, Story_Plots_Minors_Hapan_WW.xml </Story_Name>
@@ -929,11 +929,11 @@
 		<Starting_Active_Player>Hostile</Starting_Active_Player>
 		<Is_Multiplayer>Yes</Is_Multiplayer>
 
-		<Rebel_Story_Name>Story_Plots_Rebel_Web_Way_Full.xml</Rebel_Story_Name>
-		<Empire_Story_Name>Story_Plots_Empire_Web_Way_Full.xml</Empire_Story_Name>
-		<Underworld_Story_Name>Story_Plots_Underworld_Web_Way_Full.xml</Underworld_Story_Name>
-		<Story_Name>CIS, Story_Plots_Minors_CIS_WW_Full.xml </Story_Name>
-		<Story_Name>Republic, Story_Plots_Minors_Republic_WW_Full.xml </Story_Name>
+		<Rebel_Story_Name>Story_Plots_EAWR_MP_Rebel_Web_Way_Full.xml</Rebel_Story_Name>
+		<Empire_Story_Name>Story_Plots_EAWR_MP_Empire_Web_Way_Full.xml</Empire_Story_Name>
+		<Underworld_Story_Name>Story_Plots_EAWR_MP_Underworld_Web_Way_Full.xml</Underworld_Story_Name>
+		<Story_Name>CIS, Story_Plots_EAWR_MP_Minors_CIS_WW_Full.xml </Story_Name>
+		<Story_Name>Republic, Story_Plots_EAWR_MP_Minors_Republic_WW_Full.xml </Story_Name>
 		<Story_Name>Sith, Story_Plots_Minors_Sith_WW_Full.xml </Story_Name>
 		<Story_Name>Mandalorians, Story_Plots_Minors_Mandalorians_WW.xml </Story_Name>
 		<Story_Name>Hapan, Story_Plots_Minors_Hapan_WW.xml </Story_Name>
@@ -1857,11 +1857,11 @@
 		<Starting_Active_Player>Hostile</Starting_Active_Player>
 		<Is_Multiplayer>Yes</Is_Multiplayer>
 
-		<Rebel_Story_Name>Story_Plots_Rebel_Web_Way_Full.xml</Rebel_Story_Name>
-		<Empire_Story_Name>Story_Plots_Empire_Web_Way_Full.xml</Empire_Story_Name>
-		<Underworld_Story_Name>Story_Plots_Underworld_Web_Way_Full.xml</Underworld_Story_Name>
-		<Story_Name>CIS, Story_Plots_Minors_CIS_WW_Full.xml </Story_Name>
-		<Story_Name>Republic, Story_Plots_Minors_Republic_WW_Full.xml </Story_Name>
+		<Rebel_Story_Name>Story_Plots_EAWR_MP_Rebel_Web_Way_Full.xml</Rebel_Story_Name>
+		<Empire_Story_Name>Story_Plots_EAWR_MP_Empire_Web_Way_Full.xml</Empire_Story_Name>
+		<Underworld_Story_Name>Story_Plots_EAWR_MP_Underworld_Web_Way_Full.xml</Underworld_Story_Name>
+		<Story_Name>CIS, Story_Plots_EAWR_MP_Minors_CIS_WW_Full.xml </Story_Name>
+		<Story_Name>Republic, Story_Plots_EAWR_MP_Minors_Republic_WW_Full.xml </Story_Name>
 		<Story_Name>Sith, Story_Plots_Minors_Sith_WW.xml </Story_Name>
 		<Story_Name>Mandalorians, Story_Plots_Minors_Mandalorians_WW.xml </Story_Name>
 		<Story_Name>Hapan, Story_Plots_Minors_Hapan_WW.xml </Story_Name>
@@ -3815,8 +3815,8 @@
 		<Starting_Forces>Pirates, Hosnian_Prime_WW, Hammerhead_Frigate</Starting_Forces>
 		<Starting_Forces>Pirates, Hosnian_Prime_WW, Hammerhead_Frigate</Starting_Forces>
 		<Underworld_Story_Name>Story_Plots_Underworld_Ai_Web_Way_Full.xml</Underworld_Story_Name>
-		<Story_Name>CIS, Story_Plots_Minors_CIS_CW_ERA.xml </Story_Name>
-		<Story_Name>Republic, Story_Plots_Minors_Republic_CW_ERA.xml </Story_Name>
+		<Story_Name>CIS, Story_Plots_EAWR_MP_Minors_CIS_CW_ERA.xml </Story_Name>
+		<Story_Name>Republic, Story_Plots_EAWR_MP_Minors_Republic_CW_ERA.xml </Story_Name>
 		<Story_Name>Sith, Story_Plots_Minors_Sith_WW.xml </Story_Name>
 		<Story_Name>Mandalorians, Story_Plots_Minors_Mandalorians_WW.xml </Story_Name>
 		<Story_Name>Hapan, Story_Plots_Minors_Hapan_WW.xml </Story_Name>
@@ -4764,8 +4764,8 @@
 		<Starting_Forces>Pirates, Birgis_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Ciutric_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Underworld_Story_Name>Story_Plots_Underworld_Ai_Web_Way_Full.xml</Underworld_Story_Name>
-		<Story_Name>CIS, Story_Plots_Minors_CIS_CW_ERA.xml </Story_Name>
-		<Story_Name>Republic, Story_Plots_Minors_Republic_CW_ERA.xml </Story_Name>
+		<Story_Name>CIS, Story_Plots_EAWR_MP_Minors_CIS_CW_ERA.xml </Story_Name>
+		<Story_Name>Republic, Story_Plots_EAWR_MP_Minors_Republic_CW_ERA.xml </Story_Name>
 		<Story_Name>Sith, Story_Plots_Minors_Sith_WW.xml </Story_Name>
 		<Story_Name>Mandalorians, Story_Plots_Minors_Mandalorians_WW.xml </Story_Name>
 		<Story_Name>Hapan, Story_Plots_Minors_Hapan_WW.xml </Story_Name>
@@ -5682,8 +5682,8 @@
 		<Starting_Forces>Pirates, Hosnian_Prime_WW, Hammerhead_Frigate</Starting_Forces>
 		<Starting_Forces>Pirates, Hosnian_Prime_WW, Hammerhead_Frigate</Starting_Forces>
 		<Underworld_Story_Name>Story_Plots_Underworld_Ai_Web_Way_Full.xml</Underworld_Story_Name>
-		<Story_Name>CIS, Story_Plots_Minors_CIS_CW_ERA.xml </Story_Name>
-		<Story_Name>Republic, Story_Plots_Minors_Republic_CW_ERA.xml </Story_Name>
+		<Story_Name>CIS, Story_Plots_EAWR_MP_Minors_CIS_CW_ERA.xml </Story_Name>
+		<Story_Name>Republic, Story_Plots_EAWR_MP_Minors_Republic_CW_ERA.xml </Story_Name>
 		<Story_Name>Sith, Story_Plots_Minors_Sith_WW.xml </Story_Name>
 		<Story_Name>Mandalorians, Story_Plots_Minors_Mandalorians_WW.xml </Story_Name>
 		<Story_Name>Hapan, Story_Plots_Minors_Hapan_WW.xml </Story_Name>
@@ -5835,11 +5835,11 @@
 		<Starting_Active_Player>Hostile</Starting_Active_Player>
 		<Is_Multiplayer>Yes</Is_Multiplayer>
 
-		<Rebel_Story_Name>Story_Plots_Rebel_Web_Way_Full.xml</Rebel_Story_Name>
-		<Empire_Story_Name>Story_Plots_Empire_Web_Way_Full.xml</Empire_Story_Name>
-		<Underworld_Story_Name>Story_Plots_Underworld_Web_Way_Full.xml</Underworld_Story_Name>
-		<Story_Name>CIS, Story_Plots_Minors_CIS_WW_Full.xml </Story_Name>
-		<Story_Name>Republic, Story_Plots_Minors_Republic_WW_Full.xml </Story_Name>
+		<Rebel_Story_Name>Story_Plots_EAWR_MP_Rebel_Web_Way_Full.xml</Rebel_Story_Name>
+		<Empire_Story_Name>Story_Plots_EAWR_MP_Empire_Web_Way_Full.xml</Empire_Story_Name>
+		<Underworld_Story_Name>Story_Plots_EAWR_MP_Underworld_Web_Way_Full.xml</Underworld_Story_Name>
+		<Story_Name>CIS, Story_Plots_EAWR_MP_Minors_CIS_WW_Full.xml </Story_Name>
+		<Story_Name>Republic, Story_Plots_EAWR_MP_Minors_Republic_WW_Full.xml </Story_Name>
 		<Story_Name>Sith, Story_Plots_Minors_Sith_WW.xml </Story_Name>
 		<Story_Name>Mandalorians, Story_Plots_Minors_Mandalorians_WW.xml </Story_Name>
 		<Story_Name>Hapan, Story_Plots_Minors_Hapan_WW.xml </Story_Name>
@@ -7043,11 +7043,11 @@
 		<Starting_Active_Player>Hostile</Starting_Active_Player>
 		<Is_Multiplayer>Yes</Is_Multiplayer>
 
-		<Rebel_Story_Name>Story_Plots_Rebel_Web_Way_Full.xml</Rebel_Story_Name>
-		<Empire_Story_Name>Story_Plots_Empire_Web_Way_Full.xml</Empire_Story_Name>
-		<Underworld_Story_Name>Story_Plots_Underworld_Web_Way_Full.xml</Underworld_Story_Name>
-		<Story_Name>CIS, Story_Plots_Minors_CIS_WW_Full.xml </Story_Name>
-		<Story_Name>Republic, Story_Plots_Minors_Republic_WW_Full.xml </Story_Name>
+		<Rebel_Story_Name>Story_Plots_EAWR_MP_Rebel_Web_Way_Full.xml</Rebel_Story_Name>
+		<Empire_Story_Name>Story_Plots_EAWR_MP_Empire_Web_Way_Full.xml</Empire_Story_Name>
+		<Underworld_Story_Name>Story_Plots_EAWR_MP_Underworld_Web_Way_Full.xml</Underworld_Story_Name>
+		<Story_Name>CIS, Story_Plots_EAWR_MP_Minors_CIS_WW_Full.xml </Story_Name>
+		<Story_Name>Republic, Story_Plots_EAWR_MP_Minors_Republic_WW_Full.xml </Story_Name>
 		<Story_Name>Sith, Story_Plots_Minors_Sith_WW.xml </Story_Name>
 		<Story_Name>Mandalorians, Story_Plots_Minors_Mandalorians_WW.xml </Story_Name>
 		<Story_Name>Hapan, Story_Plots_Minors_Hapan_WW.xml </Story_Name>
@@ -8193,11 +8193,11 @@
 		<Starting_Active_Player>Hostile</Starting_Active_Player>
 		<Is_Multiplayer>Yes</Is_Multiplayer>
 
-		<Rebel_Story_Name>Story_Plots_Rebel_Web_Way_RotE.xml</Rebel_Story_Name>
-		<Empire_Story_Name>Story_Plots_Empire_Web_Way_RotE.xml</Empire_Story_Name>
-		<Underworld_Story_Name>Story_Plots_Underworld_Web_Way_RotE.xml</Underworld_Story_Name>
-		<Story_Name>CIS, Story_Plots_Minors_CIS_RotE.xml </Story_Name>
-		<Story_Name>Republic, Story_Plots_Minors_Republic_RotE.xml </Story_Name>
+		<Rebel_Story_Name>Story_Plots_EAWR_MP_Rebel_Web_Way_RotE.xml</Rebel_Story_Name>
+		<Empire_Story_Name>Story_Plots_EAWR_MP_Empire_Web_Way_RotE.xml</Empire_Story_Name>
+		<Underworld_Story_Name>Story_Plots_EAWR_MP_Underworld_Web_Way_RotE.xml</Underworld_Story_Name>
+		<Story_Name>CIS, Story_Plots_EAWR_MP_Minors_CIS_RotE.xml </Story_Name>
+		<Story_Name>Republic, Story_Plots_EAWR_MP_Minors_Republic_RotE.xml </Story_Name>
 		<Story_Name>Sith, Story_Plots_Minors_Sith_WW.xml </Story_Name>
 		<Story_Name>Mandalorians, Story_Plots_Minors_Mandalorians_WW.xml </Story_Name>
 		<Story_Name>Hapan, Story_Plots_Minors_Hapan_WW.xml </Story_Name>
@@ -10170,11 +10170,11 @@
 		<Starting_Forces>Pirates, Lantillies_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Columex_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Kriselist_WW, Pirate_Starbase_Lv1</Starting_Forces>
-		<Rebel_Story_Name>Story_Plots_Rebel_Web_Way_Full.xml</Rebel_Story_Name>
-		<Empire_Story_Name>Story_Plots_Empire_Web_Way_Full.xml</Empire_Story_Name>
-		<Underworld_Story_Name>Story_Plots_Underworld_Web_Way_Full.xml</Underworld_Story_Name>
-		<Story_Name>CIS, Story_Plots_Minors_CIS_WW_Full.xml </Story_Name>
-		<Story_Name>Republic, Story_Plots_Minors_Republic_WW_Full.xml </Story_Name>
+		<Rebel_Story_Name>Story_Plots_EAWR_MP_Rebel_Web_Way_Full.xml</Rebel_Story_Name>
+		<Empire_Story_Name>Story_Plots_EAWR_MP_Empire_Web_Way_Full.xml</Empire_Story_Name>
+		<Underworld_Story_Name>Story_Plots_EAWR_MP_Underworld_Web_Way_Full.xml</Underworld_Story_Name>
+		<Story_Name>CIS, Story_Plots_EAWR_MP_Minors_CIS_WW_Full.xml </Story_Name>
+		<Story_Name>Republic, Story_Plots_EAWR_MP_Minors_Republic_WW_Full.xml </Story_Name>
 		<Story_Name>Mandalorians, Story_Plots_Minors_Mandalorians_WW.xml </Story_Name>
 		<Story_Name>Hapan, Story_Plots_Minors_Hapan_WW.xml </Story_Name>
 		<Story_Name>Warlords, Story_Plots_Minors_Warlords_WW.xml </Story_Name>
@@ -10324,8 +10324,8 @@
 		<Rebel_Story_Name>Story_Plots_Rebel_Web_Way_Casual.xml</Rebel_Story_Name>
 		<Empire_Story_Name>Story_Plots_Empire_Web_Way_Casual.xml</Empire_Story_Name>
 		<Underworld_Story_Name>Story_Plots_Underworld_Web_Way_Casual.xml</Underworld_Story_Name>
-		<Story_Name>CIS, Story_Plots_Minors_CIS_WW_Casual.xml </Story_Name>
-		<Story_Name>Republic, Story_Plots_Minors_Republic_WW_Casual.xml </Story_Name>
+		<Story_Name>CIS, Story_Plots_EAWR_MP_Minors_CIS_WW_Casual.xml </Story_Name>
+		<Story_Name>Republic, Story_Plots_EAWR_MP_Minors_Republic_WW_Casual.xml </Story_Name>
 		<Story_Name>Sith, Story_Plots_Minors_Sith_WW.xml </Story_Name>
 		<Story_Name>Mandalorians, Story_Plots_Minors_Mandalorians_WW.xml </Story_Name>
 		<Story_Name>Hapan, Story_Plots_Minors_Hapan_WW.xml </Story_Name>

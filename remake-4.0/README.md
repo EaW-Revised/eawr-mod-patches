@@ -39,6 +39,9 @@ out. Rules:
   raised to at least 30,000. The minor factions are left as the mods give them.
 - Every faction that has a start in the file is a lobby seat (SandboxHuman, its human story plot). The others run
   their normal AI and story plot, also where the single-player campaign switches them off.
+- Tech levels: a seat's research raises only that seat. In the single-player campaigns the human's research sets every
+  other faction's tech level; here each seat's `Tech_Levels_*_WW_MP.xml` keeps only its own research, and
+  `EAWR_Tech_Push.lua` raises the factions that are not human to the level a seat reaches, never lowering anyone.
 - The minor factions are not offered in the multiplayer campaign roster: `Factions_Minors.xml` has `Is_Playable` false
   for them, like Pirates. CIS, Republic and Sith stay selectable (Sith is a seat in Standard).
 - Not tested in the game yet.

@@ -1,0 +1,331 @@
+<?xml version="1.0" ?>
+<Story>
+
+	<!-- EAWR patch: loaded by every multiplayer seat. The own events tell EAWR_Tech_Push.lua that this seat reached a level;
+	     the other events are what the script triggers to raise a faction that is not human. -->
+	<Event Name="EAWR_Own_Tech_2">
+		<Event_Type>STORY_TECH_LEVEL</Event_Type>
+		<Event_Param1>2</Event_Param1>
+	</Event>
+	<Event Name="EAWR_Own_Tech_3">
+		<Event_Type>STORY_TECH_LEVEL</Event_Type>
+		<Event_Param1>3</Event_Param1>
+	</Event>
+	<Event Name="EAWR_Own_Tech_4">
+		<Event_Type>STORY_TECH_LEVEL</Event_Type>
+		<Event_Param1>4</Event_Param1>
+	</Event>
+	<Event Name="EAWR_Own_Tech_5">
+		<Event_Type>STORY_TECH_LEVEL</Event_Type>
+		<Event_Param1>5</Event_Param1>
+	</Event>
+	<Event Name="EAWR_Raise_Rebel_2">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Rebel_2</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Rebel</Reward_Param1>
+		<Reward_Param2>2</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Rebel_3">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Rebel_3</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Rebel</Reward_Param1>
+		<Reward_Param2>3</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Rebel_4">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Rebel_4</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Rebel</Reward_Param1>
+		<Reward_Param2>4</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Rebel_5">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Rebel_5</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Rebel</Reward_Param1>
+		<Reward_Param2>5</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Empire_2">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Empire_2</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Empire</Reward_Param1>
+		<Reward_Param2>2</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Empire_3">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Empire_3</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Empire</Reward_Param1>
+		<Reward_Param2>3</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Empire_4">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Empire_4</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Empire</Reward_Param1>
+		<Reward_Param2>4</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Empire_5">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Empire_5</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Empire</Reward_Param1>
+		<Reward_Param2>5</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Underworld_2">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Underworld_2</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Underworld</Reward_Param1>
+		<Reward_Param2>2</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Underworld_3">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Underworld_3</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Underworld</Reward_Param1>
+		<Reward_Param2>3</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Underworld_4">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Underworld_4</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Underworld</Reward_Param1>
+		<Reward_Param2>4</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Underworld_5">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Underworld_5</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Underworld</Reward_Param1>
+		<Reward_Param2>5</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_CIS_2">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_CIS_2</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>CIS</Reward_Param1>
+		<Reward_Param2>2</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_CIS_3">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_CIS_3</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>CIS</Reward_Param1>
+		<Reward_Param2>3</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_CIS_4">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_CIS_4</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>CIS</Reward_Param1>
+		<Reward_Param2>4</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_CIS_5">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_CIS_5</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>CIS</Reward_Param1>
+		<Reward_Param2>5</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Republic_2">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Republic_2</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Republic</Reward_Param1>
+		<Reward_Param2>2</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Republic_3">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Republic_3</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Republic</Reward_Param1>
+		<Reward_Param2>3</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Republic_4">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Republic_4</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Republic</Reward_Param1>
+		<Reward_Param2>4</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Republic_5">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Republic_5</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Republic</Reward_Param1>
+		<Reward_Param2>5</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Sith_2">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Sith_2</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Sith</Reward_Param1>
+		<Reward_Param2>2</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Sith_3">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Sith_3</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Sith</Reward_Param1>
+		<Reward_Param2>3</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Sith_4">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Sith_4</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Sith</Reward_Param1>
+		<Reward_Param2>4</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Sith_5">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Sith_5</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Sith</Reward_Param1>
+		<Reward_Param2>5</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Mandalorians_2">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Mandalorians_2</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Mandalorians</Reward_Param1>
+		<Reward_Param2>2</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Mandalorians_3">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Mandalorians_3</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Mandalorians</Reward_Param1>
+		<Reward_Param2>3</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Mandalorians_4">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Mandalorians_4</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Mandalorians</Reward_Param1>
+		<Reward_Param2>4</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Mandalorians_5">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Mandalorians_5</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Mandalorians</Reward_Param1>
+		<Reward_Param2>5</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Hapan_2">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Hapan_2</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Hapan</Reward_Param1>
+		<Reward_Param2>2</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Hapan_3">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Hapan_3</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Hapan</Reward_Param1>
+		<Reward_Param2>3</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Hapan_4">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Hapan_4</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Hapan</Reward_Param1>
+		<Reward_Param2>4</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Hapan_5">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Hapan_5</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Hapan</Reward_Param1>
+		<Reward_Param2>5</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Cartels_2">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Cartels_2</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Cartels</Reward_Param1>
+		<Reward_Param2>2</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Cartels_3">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Cartels_3</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Cartels</Reward_Param1>
+		<Reward_Param2>3</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Cartels_4">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Cartels_4</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Cartels</Reward_Param1>
+		<Reward_Param2>4</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Cartels_5">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Cartels_5</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Cartels</Reward_Param1>
+		<Reward_Param2>5</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_CSA_2">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_CSA_2</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>CSA</Reward_Param1>
+		<Reward_Param2>2</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_CSA_3">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_CSA_3</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>CSA</Reward_Param1>
+		<Reward_Param2>3</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_CSA_4">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_CSA_4</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>CSA</Reward_Param1>
+		<Reward_Param2>4</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_CSA_5">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_CSA_5</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>CSA</Reward_Param1>
+		<Reward_Param2>5</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Warlords_2">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Warlords_2</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Warlords</Reward_Param1>
+		<Reward_Param2>2</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Warlords_3">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Warlords_3</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Warlords</Reward_Param1>
+		<Reward_Param2>3</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Warlords_4">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Warlords_4</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Warlords</Reward_Param1>
+		<Reward_Param2>4</Reward_Param2>
+	</Event>
+	<Event Name="EAWR_Raise_Warlords_5">
+		<Event_Type>STORY_GENERIC</Event_Type>
+		<Event_Param1>EAWR_TECH_Warlords_5</Event_Param1>
+		<Reward_Type>SET_TECH_LEVEL</Reward_Type>
+		<Reward_Param1>Warlords</Reward_Param1>
+		<Reward_Param2>5</Reward_Param2>
+	</Event>
+
+</Story>
