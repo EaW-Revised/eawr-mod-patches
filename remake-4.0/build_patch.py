@@ -7,6 +7,7 @@ Beside the filter block appended to the filter scripts, three data fixes the per
   - the filter plots lose the script-driven forced presses of the filter buttons (they press on every co-op seat of a
     side; the block sets the lit state itself). The plots' FORCE_CLICK_GUI_To_Space stays: the engine presses the
     clicking seat only (#10521);
+  - Factions_Minors.xml: Is_Playable false for the minor factions, so the multiplayer roster does not offer them;
   - the multiplayer campaigns: Campaigns_EAWR_MP.xml, one entry per single-player campaign built from the mods' own
     entries (see mp_campaigns.py for the rules), registered in CampaignFiles.xml;
   - the Rebel unit table of the newest submod gets its missing closing brace (the Rebel filter script dies without it);
@@ -165,6 +166,28 @@ def restore_lobby_rows(out):
     (folder / "Guidialogs.rc").write_bytes(b"\n".join(lines))
     print(f"{path.name:32s} lobby player rows 4-8 restored in {len(per_dialog)} dialogs ({restored} controls, from {path.parents[3].name})")
 
+KEEP_PLAYABLE = ("Dummy_1", "Dummy_2", "Dummy_3", "Dummy_4")   # unnamed placeholders: left as the mods have them
+
+def hide_minor_factions(out):
+    """Factions_Minors.xml with <Is_Playable> false for every minor faction. The multiplayer campaign roster (like
+    the single-player faction list) offers exactly the factions marked playable; Pirates and the Hutt Invaders are
+    false and never appear. The minors stay normal AI players in the campaigns: Pirates work the same way. CIS,
+    Republic and Sith are not in this file and stay selectable (Sith is a seat in the Standard campaign)."""
+    path = chain_files("data", "xml")["factions_minors.xml"]
+    data = path.read_bytes()
+    count = [0]
+    def block(match):
+        if match.group(1) is None or match.group(1).decode() in KEEP_PLAYABLE:   # a comment, or a placeholder
+            return match.group(0)
+        fixed, n = re.subn(rb"(<Is_Playable>\s*)[Tt]rue(\s*</Is_Playable>)", rb"\g<1>False\g<2>", match.group(0))
+        count[0] += n
+        return fixed
+    fixed = re.sub(rb'<!--.*?-->|<Faction Name="([^"]+)">.*?</Faction>', block, data, flags=re.S)   # comments stay as they are
+    if count[0] == 0:
+        sys.exit(f"{path}: no playable minor faction found; the file changed (mod update?)")
+    (out / "Data" / "Xml" / path.name).write_bytes(fixed)
+    print(f"{path.name:32s} {count[0]} minor factions no longer selectable (Is_Playable false), from {path.parent.parent.parent.name}")
+
 def without_tray_block(data):
     """A script of an already built patch without the appended filter block, so that a rebuild adds it once."""
     found = re.search(rb"(?m)^-- -{20,}\r?\n-- EAWR build-tray filter", data)
@@ -208,6 +231,7 @@ def main():
         print(f"{path.name:32s} from {mod}")
     remove_forced_presses(out)
     mp_campaigns.build(out, chain_files)
+    hide_minor_factions(out)
     fix_rebel_table(out)
     add_library_functions(out)
     shorten_guard_range(out)

@@ -39,6 +39,8 @@ out. Rules:
   raised to at least 30,000. The minor factions are left as the mods give them.
 - Every faction that has a start in the file is a lobby seat (SandboxHuman, its human story plot). The others run
   their normal AI and story plot, also where the single-player campaign switches them off.
+- The minor factions are not offered in the multiplayer campaign roster: `Factions_Minors.xml` has `Is_Playable` false
+  for them, like Pirates. CIS, Republic and Sith stay selectable (Sith is a seat in Standard).
 - Not tested in the game yet.
 
 ## Workshop

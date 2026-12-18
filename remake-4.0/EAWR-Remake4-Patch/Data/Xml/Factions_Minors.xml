@@ -1,0 +1,1715 @@
+<?xml version="1.0"?>
+<Factions>
+
+<!-- Minor Factions-->
+
+	<Faction Name="CSA">
+		<Text_ID>TEXT_FACTION_CSA</Text_ID>
+		<Is_Debug_Switchable_To>Yes</Is_Debug_Switchable_To>
+		<Create_Player_In_Multiplayer_Games>No</Create_Player_In_Multiplayer_Games>
+		<Scatters_From_Crushers>true</Scatters_From_Crushers>
+		<Can_Control_Planets>true</Can_Control_Planets>
+		<Force_Alignment>Neutral</Force_Alignment>
+		<Is_Playable>False</Is_Playable>
+		<Primary_Enemy></Primary_Enemy>
+		<Is_Neutral>No</Is_Neutral>
+
+		<Basic_AI>SkirmishAi</Basic_AI>
+		<Space_Tactical_Unit_Cap>150</Space_Tactical_Unit_Cap>
+		<Minimum_Visible_Base_Level>1</Minimum_Visible_Base_Level>
+		<Enemies>Empire, Rebel, Underworld, Pirates, Hostile, Sarlacc, Hutts, CIS, Republic, Sith, Warlords, Extremists, Calamari, Hapan, Mandalorians, Consortium, Cartels, BlackSun, Moffs, Junta, Hand, DarkEmpire, Dummy_1, Dummy_2, Dummy_3, Dummy_4</Enemies>
+
+		<Icon_Name>i_button_command_bar_jabba_symbol.tga</Icon_Name>
+		<Alternate_Icon_Name>i_button_command_bar_jabba_symbol.tga</Alternate_Icon_Name>
+		<Ground_Base_Icon_Name>groundbase_icon.tga</Ground_Base_Icon_Name>
+		<Star_Base_Icon_Name>spacestation_icon.tga</Star_Base_Icon_Name>
+		<Ground_Transport_Icon_Name>trooper_icon.tga</Ground_Transport_Icon_Name>
+		<Fleet_Icon_Name>i_icon_fleet.tga</Fleet_Icon_Name>
+		<Ship_Icon_Name>g_fleet.tga</Ship_Icon_Name>
+		<Squadron_Icon_Name>g_squad.tga</Squadron_Icon_Name>
+		
+		<Color>0, 162, 221, 255</Color>
+		<No_Colorization_Color>0, 162, 221, 255</No_Colorization_Color>
+		<Display_Font_Color>0, 162, 221, 255</Display_Font_Color>
+		<Big_Fleet_Color>0, 162, 221, 150</Big_Fleet_Color>
+
+		<Credits_Accumulation_Factor>1</Credits_Accumulation_Factor>
+		<Strategic_Map_Music_Event></Strategic_Map_Music_Event>
+		<Hyperspace_Speed_Factor>0.05</Hyperspace_Speed_Factor>
+		<Maintenance_Cost>0.0</Maintenance_Cost>
+
+		<Planet_Icon_Scale>10</Planet_Icon_Scale>
+		<Planet_Icon_Offset>10, 10, -1.1</Planet_Icon_Offset>
+
+		<Selection_Blob_RGBA>255, 128, 0, 255</Selection_Blob_RGBA>
+		<Land_Mode_Selection_Blob_Material_Name>Selection_Rebel_Land</Land_Mode_Selection_Blob_Material_Name>
+		<Space_Mode_Selection_Blob_Material_Name>Selection_Rebel_Space</Space_Mode_Selection_Blob_Material_Name>
+		<Land_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Land_Mode_Garrison_Selection_Blob_Material_Name>
+		<Space_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Space_Mode_Garrison_Selection_Blob_Material_Name>
+
+		<Space_Retreat_Countdown_Seconds>30</Space_Retreat_Countdown_Seconds>
+		<Space_Retreat_Pursue_Max_Speed_Mod_Factor>1</Space_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Space_Retreat_Units_Damaged_Mod_Factor>1.0</Space_Retreat_Units_Damaged_Mod_Factor>
+		<Space_Retreat_Flight_Move_Increment>2000</Space_Retreat_Flight_Move_Increment>
+		<Space_Retreat_Unit_Increment_Wait_Frames>0.25</Space_Retreat_Unit_Increment_Wait_Frames>
+		<Space_Retreat_Off_Map_Dest_Pos>60000, 60000, 0.0</Space_Retreat_Off_Map_Dest_Pos>
+		<Space_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Space_Retreat_Countdown_Color_RGBA>
+		<Space_Retreat_Countdown_Text_ID>TEXT_RETREAT_SPACE_COUNTDOWN</Space_Retreat_Countdown_Text_ID>
+
+		<Space_Retreat_Begin_SFXEvent>UHD_Retreat_Started_Space</Space_Retreat_Begin_SFXEvent>
+		<Space_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Space_Retreat_Enemy_Begin_SFXEvent>
+		<Space_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Space_Retreat_Cancel_SFXEvent>
+		<Space_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Space_Retreat_Not_Allowed_SFXEvent>
+		<Space_Retreat_Not_Allowed_Reason_1_SFXEvent>UHD_Retreat_Interdictor</Space_Retreat_Not_Allowed_Reason_1_SFXEvent>
+		<Space_Forced_Retreat_Due_To_Superweapon>Unit_Victory_DS_Retreat_Rebel_Soldier</Space_Forced_Retreat_Due_To_Superweapon>
+
+		<Land_Retreat_Countdown_Seconds>15</Land_Retreat_Countdown_Seconds>
+		<Land_Retreat_Pursue_Max_Speed_Mod_Factor>1</Land_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Land_Retreat_Units_Damaged_Mod_Factor>2</Land_Retreat_Units_Damaged_Mod_Factor>
+		<Land_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Land_Retreat_Countdown_Color_RGBA>
+		<Land_Retreat_Countdown_Text_ID>TEXT_RETREAT_LAND_COUNTDOWN</Land_Retreat_Countdown_Text_ID>
+
+		<Land_Retreat_Begin_SFXEvent>UHD_Retreat_Started_land</Land_Retreat_Begin_SFXEvent>
+		<Land_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Land_Retreat_Enemy_Begin_SFXEvent>
+		<Land_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Land_Retreat_Cancel_SFXEvent>
+		<Land_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Land_Retreat_Not_Allowed_SFXEvent>
+
+		<SFXEvent_Arrive_From_Hyperspace>Unit_Ship_Hyperspace_Enter</SFXEvent_Arrive_From_Hyperspace>
+		<SFXEvent_Exit_Into_Hyperspace>Unit_Ship_Hyperspace_Exit</SFXEvent_Exit_Into_Hyperspace>
+
+		<Benefits_From_Corruption>No</Benefits_From_Corruption>
+		<SFXEvent_Planet_Corrupted>GUI_Corruption</SFXEvent_Planet_Corrupted>
+		<SFXEvent_Corruption_Removed>EHD_Corruption_Removed</SFXEvent_Corruption_Removed>
+		<Corruption_Galactic_Production_Time_Multipliers>1.0, 1.2</Corruption_Galactic_Production_Time_Multipliers>
+		<Corruption_Galactic_Production_Price_Multipliers>1.0, 0.9</Corruption_Galactic_Production_Price_Multipliers>
+		<Corruption_Tactical_Production_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Time_Multipliers>
+		<Corruption_Tactical_Production_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Price_Multipliers>
+		<Corruption_Tactical_Build_Pad_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Time_Multipliers>
+		<Corruption_Tactical_Build_Pad_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Price_Multipliers>
+		<Easily_Bribed>No</Easily_Bribed>
+
+		<Automatic_Planetary_Corruption_Upgrade_Type>
+			Generic_Intimidation_Corruption_Upgrade,
+			Generic_Piracy_Corruption_Upgrade,
+			Generic_Kidnapping_Corruption_Upgrade,
+			Generic_Bonded_Citizens_Corruption_Upgrade,
+			Generic_Corrupt_Militia_Corruption_Upgrade,
+			Generic_Bribery_Corruption_Upgrade,
+			Generic_Black_Market_Corruption_Upgrade,
+			Generic_Racketeering_Corruption_Upgrade, 
+		</Automatic_Planetary_Corruption_Upgrade_Type>
+
+		<Standalone_Space_Maps_Special_Weapon_A></Standalone_Space_Maps_Special_Weapon_A>
+		<Skirmish_Land_Bomber>Skipray_Bombing_Run</Skirmish_Land_Bomber>
+
+		<Bombardment_Shadow_Blob_Material_Name>Bombing_Run_Rebel</Bombardment_Shadow_Blob_Material_Name>
+		<Bombardment_Blob_Size> 300 </Bombardment_Blob_Size>
+		<Bombardment_Required_Orbital_Ships>
+		Recusant_Destroyer_CSA,
+		Invincible_CSA,
+		Lucrehulk_Battleship_CSA,
+		Tagge_Lucrehulk,
+		</Bombardment_Required_Orbital_Ships>
+		<Bombardment_Projectile>Proj_Empire_Bombardment_Turbolaser</Bombardment_Projectile>
+		<Bombardment_Number_Of_Salvos> 1 </Bombardment_Number_Of_Salvos>
+		<Bombardment_Shots_Per_Salvo>8</Bombardment_Shots_Per_Salvo>
+		<Bombardment_Shot_Delay> 0.15 </Bombardment_Shot_Delay>
+		<Bombardment_Salvo_Delay> 3 </Bombardment_Salvo_Delay>
+		<Bombardment_Initial_Delay> 10.0 </Bombardment_Initial_Delay>
+	</Faction>
+
+	<Faction Name="Warlords">
+		<Text_ID>TEXT_FACTION_WARLORDS</Text_ID>
+		<Is_Debug_Switchable_To>Yes</Is_Debug_Switchable_To>
+		<Create_Player_In_Multiplayer_Games>No</Create_Player_In_Multiplayer_Games>
+		<Scatters_From_Crushers>true</Scatters_From_Crushers>
+		<Can_Control_Planets>true</Can_Control_Planets>
+		<Force_Alignment>Neutral</Force_Alignment>
+		<Is_Playable>False</Is_Playable>
+		<Primary_Enemy></Primary_Enemy>
+		<Is_Neutral>No</Is_Neutral>
+
+		<Basic_AI>SkirmishAi</Basic_AI>
+		<Space_Tactical_Unit_Cap>150</Space_Tactical_Unit_Cap>
+		<Minimum_Visible_Base_Level>1</Minimum_Visible_Base_Level>
+		<Enemies>Empire, Rebel, Underworld, Pirates, Hostile, Sarlacc, Hutts, CIS, Republic, CSA, Sith, Extremists, Calamari, Hapan, Mandalorians, Consortium, Cartels, BlackSun, Moffs, Junta, Hand, DarkEmpire, Dummy_1, Dummy_2, Dummy_3, Dummy_4</Enemies>
+
+		<Icon_Name>i_button_command_bar_jabba_symbol.tga</Icon_Name>
+		<Alternate_Icon_Name>i_button_command_bar_jabba_symbol.tga</Alternate_Icon_Name>
+		<Ground_Base_Icon_Name>groundbase_icon.tga</Ground_Base_Icon_Name>
+		<Star_Base_Icon_Name>spacestation_icon.tga</Star_Base_Icon_Name>
+		<Ground_Transport_Icon_Name>trooper_icon.tga</Ground_Transport_Icon_Name>
+		<Fleet_Icon_Name>i_icon_fleet.tga</Fleet_Icon_Name>
+		<Ship_Icon_Name>g_fleet.tga</Ship_Icon_Name>
+		<Squadron_Icon_Name>g_squad.tga</Squadron_Icon_Name>
+		
+		<Color>0, 227, 170, 255</Color>
+		<No_Colorization_Color>0, 227, 170, 255</No_Colorization_Color>
+		<Display_Font_Color>0, 227, 170, 255</Display_Font_Color>
+		<Big_Fleet_Color>0, 227, 170, 150</Big_Fleet_Color>
+
+		<Credits_Accumulation_Factor>1</Credits_Accumulation_Factor>
+		<Strategic_Map_Music_Event></Strategic_Map_Music_Event>
+		<Hyperspace_Speed_Factor>0.05</Hyperspace_Speed_Factor>
+		<Maintenance_Cost>0.0</Maintenance_Cost>
+
+		<Planet_Icon_Scale>10</Planet_Icon_Scale>
+		<Planet_Icon_Offset>10, 10, -1.1</Planet_Icon_Offset>
+
+		<Selection_Blob_RGBA>255, 128, 0, 255</Selection_Blob_RGBA>
+		<Land_Mode_Selection_Blob_Material_Name>Selection_Rebel_Land</Land_Mode_Selection_Blob_Material_Name>
+		<Space_Mode_Selection_Blob_Material_Name>Selection_Rebel_Space</Space_Mode_Selection_Blob_Material_Name>
+		<Land_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Land_Mode_Garrison_Selection_Blob_Material_Name>
+		<Space_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Space_Mode_Garrison_Selection_Blob_Material_Name>
+
+		<Space_Retreat_Countdown_Seconds>30</Space_Retreat_Countdown_Seconds>
+		<Space_Retreat_Pursue_Max_Speed_Mod_Factor>1</Space_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Space_Retreat_Units_Damaged_Mod_Factor>1.0</Space_Retreat_Units_Damaged_Mod_Factor>
+		<Space_Retreat_Flight_Move_Increment>2000</Space_Retreat_Flight_Move_Increment>
+		<Space_Retreat_Unit_Increment_Wait_Frames>0.25</Space_Retreat_Unit_Increment_Wait_Frames>
+		<Space_Retreat_Off_Map_Dest_Pos>60000, 60000, 0.0</Space_Retreat_Off_Map_Dest_Pos>
+		<Space_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Space_Retreat_Countdown_Color_RGBA>
+		<Space_Retreat_Countdown_Text_ID>TEXT_RETREAT_SPACE_COUNTDOWN</Space_Retreat_Countdown_Text_ID>
+
+		<Space_Retreat_Begin_SFXEvent>UHD_Retreat_Started_Space</Space_Retreat_Begin_SFXEvent>
+		<Space_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Space_Retreat_Enemy_Begin_SFXEvent>
+		<Space_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Space_Retreat_Cancel_SFXEvent>
+		<Space_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Space_Retreat_Not_Allowed_SFXEvent>
+		<Space_Retreat_Not_Allowed_Reason_1_SFXEvent>UHD_Retreat_Interdictor</Space_Retreat_Not_Allowed_Reason_1_SFXEvent>
+		<Space_Forced_Retreat_Due_To_Superweapon>Unit_Victory_DS_Retreat_Rebel_Soldier</Space_Forced_Retreat_Due_To_Superweapon>
+
+		<Land_Retreat_Countdown_Seconds>15</Land_Retreat_Countdown_Seconds>
+		<Land_Retreat_Pursue_Max_Speed_Mod_Factor>1</Land_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Land_Retreat_Units_Damaged_Mod_Factor>2</Land_Retreat_Units_Damaged_Mod_Factor>
+		<Land_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Land_Retreat_Countdown_Color_RGBA>
+		<Land_Retreat_Countdown_Text_ID>TEXT_RETREAT_LAND_COUNTDOWN</Land_Retreat_Countdown_Text_ID>
+
+		<Land_Retreat_Begin_SFXEvent>UHD_Retreat_Started_land</Land_Retreat_Begin_SFXEvent>
+		<Land_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Land_Retreat_Enemy_Begin_SFXEvent>
+		<Land_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Land_Retreat_Cancel_SFXEvent>
+		<Land_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Land_Retreat_Not_Allowed_SFXEvent>
+
+		<SFXEvent_Arrive_From_Hyperspace>Unit_Ship_Hyperspace_Enter</SFXEvent_Arrive_From_Hyperspace>
+		<SFXEvent_Exit_Into_Hyperspace>Unit_Ship_Hyperspace_Exit</SFXEvent_Exit_Into_Hyperspace>
+
+		<Benefits_From_Corruption>No</Benefits_From_Corruption>
+		<SFXEvent_Planet_Corrupted>GUI_Corruption</SFXEvent_Planet_Corrupted>
+		<SFXEvent_Corruption_Removed>EHD_Corruption_Removed</SFXEvent_Corruption_Removed>
+		<Corruption_Galactic_Production_Time_Multipliers>1.0, 1.2</Corruption_Galactic_Production_Time_Multipliers>
+		<Corruption_Galactic_Production_Price_Multipliers>1.0, 0.9</Corruption_Galactic_Production_Price_Multipliers>
+		<Corruption_Tactical_Production_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Time_Multipliers>
+		<Corruption_Tactical_Production_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Price_Multipliers>
+		<Corruption_Tactical_Build_Pad_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Time_Multipliers>
+		<Corruption_Tactical_Build_Pad_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Price_Multipliers>
+		<Easily_Bribed>No</Easily_Bribed>
+
+		<Automatic_Planetary_Corruption_Upgrade_Type>
+			Generic_Intimidation_Corruption_Upgrade,
+			Generic_Piracy_Corruption_Upgrade,
+			Generic_Kidnapping_Corruption_Upgrade,
+			Generic_Bonded_Citizens_Corruption_Upgrade,
+			Generic_Corrupt_Militia_Corruption_Upgrade,
+			Generic_Bribery_Corruption_Upgrade,
+			Generic_Black_Market_Corruption_Upgrade,
+			Generic_Racketeering_Corruption_Upgrade, 
+		</Automatic_Planetary_Corruption_Upgrade_Type>
+
+		<Standalone_Space_Maps_Special_Weapon_A></Standalone_Space_Maps_Special_Weapon_A>
+		<Skirmish_Land_Bomber>Y-Wing_Bombing_Run</Skirmish_Land_Bomber>
+
+		<Bombardment_Shadow_Blob_Material_Name>Bombing_Run_Rebel</Bombardment_Shadow_Blob_Material_Name>
+		<Bombardment_Blob_Size> 300 </Bombardment_Blob_Size>
+		<Bombardment_Required_Orbital_Ships>
+		Venator_Warlords,
+		MTC_Spy_Warlords,
+		MTC_Repair_Warlords,
+		Star_Destroyer_Warlords,
+		Star_Destroyer_II_Warlords,
+		Allegiance_Star_Destroyer_Warlords,
+		Glory_Star_Destroyer,
+		Kalast_Avenger,
+		Blackguard,
+		Aspiration,
+		</Bombardment_Required_Orbital_Ships>
+		<Bombardment_Projectile>Proj_Empire_Bombardment_Turbolaser</Bombardment_Projectile>
+		<Bombardment_Number_Of_Salvos> 1 </Bombardment_Number_Of_Salvos>
+		<Bombardment_Shots_Per_Salvo>8</Bombardment_Shots_Per_Salvo>
+		<Bombardment_Shot_Delay> 0.15 </Bombardment_Shot_Delay>
+		<Bombardment_Salvo_Delay> 3 </Bombardment_Salvo_Delay>
+		<Bombardment_Initial_Delay> 10.0 </Bombardment_Initial_Delay>
+	</Faction>
+
+	<Faction Name="Hapan">
+		<Text_ID>TEXT_FACTION_HAPES</Text_ID>
+		<Is_Debug_Switchable_To>Yes</Is_Debug_Switchable_To>
+		<Create_Player_In_Multiplayer_Games>No</Create_Player_In_Multiplayer_Games>
+		<Scatters_From_Crushers>true</Scatters_From_Crushers>
+		<Can_Control_Planets>true</Can_Control_Planets>
+		<Force_Alignment>Neutral</Force_Alignment>
+		<Is_Playable>False</Is_Playable>
+		<Primary_Enemy></Primary_Enemy>
+		<Is_Neutral>No</Is_Neutral>
+
+		<Basic_AI>SkirmishAi</Basic_AI>
+		<Space_Tactical_Unit_Cap>150</Space_Tactical_Unit_Cap>
+		<Minimum_Visible_Base_Level>1</Minimum_Visible_Base_Level>
+		<Enemies>Empire, Rebel, Underworld, Pirates, Hostile, Sarlacc, Hutts, CIS, Republic, CSA, Sith, Warlords, Extremists, Calamari, Mandalorians, Consortium, Cartels, BlackSun, Moffs, Junta, Hand, DarkEmpire, Dummy_1, Dummy_2, Dummy_3, Dummy_4</Enemies>
+
+		<Icon_Name>i_button_command_bar_jabba_symbol.tga</Icon_Name>
+		<Alternate_Icon_Name>i_button_command_bar_jabba_symbol.tga</Alternate_Icon_Name>
+		<Ground_Base_Icon_Name>groundbase_icon.tga</Ground_Base_Icon_Name>
+		<Star_Base_Icon_Name>spacestation_icon.tga</Star_Base_Icon_Name>
+		<Ground_Transport_Icon_Name>trooper_icon.tga</Ground_Transport_Icon_Name>
+		<Fleet_Icon_Name>i_icon_fleet.tga</Fleet_Icon_Name>
+		<Ship_Icon_Name>g_fleet.tga</Ship_Icon_Name>
+		<Squadron_Icon_Name>g_squad.tga</Squadron_Icon_Name>
+		
+		<Color>120, 28, 185, 255</Color>
+		<No_Colorization_Color>120, 28, 185, 255</No_Colorization_Color>
+		<Display_Font_Color>120, 28, 185, 255</Display_Font_Color>
+		<Big_Fleet_Color>120, 28, 185, 150</Big_Fleet_Color>
+
+		<Credits_Accumulation_Factor>1</Credits_Accumulation_Factor>
+		<Strategic_Map_Music_Event></Strategic_Map_Music_Event>
+		<Hyperspace_Speed_Factor>0.05</Hyperspace_Speed_Factor>
+		<Maintenance_Cost>0.0</Maintenance_Cost>
+
+		<Planet_Icon_Scale>10</Planet_Icon_Scale>
+		<Planet_Icon_Offset>10, 10, -1.1</Planet_Icon_Offset>
+
+		<Selection_Blob_RGBA>255, 128, 0, 255</Selection_Blob_RGBA>
+		<Land_Mode_Selection_Blob_Material_Name>Selection_Rebel_Land</Land_Mode_Selection_Blob_Material_Name>
+		<Space_Mode_Selection_Blob_Material_Name>Selection_Rebel_Space</Space_Mode_Selection_Blob_Material_Name>
+		<Land_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Land_Mode_Garrison_Selection_Blob_Material_Name>
+		<Space_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Space_Mode_Garrison_Selection_Blob_Material_Name>
+
+		<Space_Retreat_Countdown_Seconds>30</Space_Retreat_Countdown_Seconds>
+		<Space_Retreat_Pursue_Max_Speed_Mod_Factor>1</Space_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Space_Retreat_Units_Damaged_Mod_Factor>1.0</Space_Retreat_Units_Damaged_Mod_Factor>
+		<Space_Retreat_Flight_Move_Increment>2000</Space_Retreat_Flight_Move_Increment>
+		<Space_Retreat_Unit_Increment_Wait_Frames>0.25</Space_Retreat_Unit_Increment_Wait_Frames>
+		<Space_Retreat_Off_Map_Dest_Pos>60000, 60000, 0.0</Space_Retreat_Off_Map_Dest_Pos>
+		<Space_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Space_Retreat_Countdown_Color_RGBA>
+		<Space_Retreat_Countdown_Text_ID>TEXT_RETREAT_SPACE_COUNTDOWN</Space_Retreat_Countdown_Text_ID>
+
+		<Space_Retreat_Begin_SFXEvent>UHD_Retreat_Started_Space</Space_Retreat_Begin_SFXEvent>
+		<Space_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Space_Retreat_Enemy_Begin_SFXEvent>
+		<Space_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Space_Retreat_Cancel_SFXEvent>
+		<Space_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Space_Retreat_Not_Allowed_SFXEvent>
+		<Space_Retreat_Not_Allowed_Reason_1_SFXEvent>UHD_Retreat_Interdictor</Space_Retreat_Not_Allowed_Reason_1_SFXEvent>
+		<Space_Forced_Retreat_Due_To_Superweapon>Unit_Victory_DS_Retreat_Rebel_Soldier</Space_Forced_Retreat_Due_To_Superweapon>
+
+		<Land_Retreat_Countdown_Seconds>15</Land_Retreat_Countdown_Seconds>
+		<Land_Retreat_Pursue_Max_Speed_Mod_Factor>1</Land_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Land_Retreat_Units_Damaged_Mod_Factor>2</Land_Retreat_Units_Damaged_Mod_Factor>
+		<Land_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Land_Retreat_Countdown_Color_RGBA>
+		<Land_Retreat_Countdown_Text_ID>TEXT_RETREAT_LAND_COUNTDOWN</Land_Retreat_Countdown_Text_ID>
+
+		<Land_Retreat_Begin_SFXEvent>UHD_Retreat_Started_land</Land_Retreat_Begin_SFXEvent>
+		<Land_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Land_Retreat_Enemy_Begin_SFXEvent>
+		<Land_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Land_Retreat_Cancel_SFXEvent>
+		<Land_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Land_Retreat_Not_Allowed_SFXEvent>
+
+		<SFXEvent_Arrive_From_Hyperspace>Unit_Ship_Hyperspace_Enter</SFXEvent_Arrive_From_Hyperspace>
+		<SFXEvent_Exit_Into_Hyperspace>Unit_Ship_Hyperspace_Exit</SFXEvent_Exit_Into_Hyperspace>
+
+		<Benefits_From_Corruption>No</Benefits_From_Corruption>
+		<SFXEvent_Planet_Corrupted>GUI_Corruption</SFXEvent_Planet_Corrupted>
+		<SFXEvent_Corruption_Removed>EHD_Corruption_Removed</SFXEvent_Corruption_Removed>
+		<Corruption_Galactic_Production_Time_Multipliers>1.0, 1.2</Corruption_Galactic_Production_Time_Multipliers>
+		<Corruption_Galactic_Production_Price_Multipliers>1.0, 0.9</Corruption_Galactic_Production_Price_Multipliers>
+		<Corruption_Tactical_Production_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Time_Multipliers>
+		<Corruption_Tactical_Production_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Price_Multipliers>
+		<Corruption_Tactical_Build_Pad_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Time_Multipliers>
+		<Corruption_Tactical_Build_Pad_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Price_Multipliers>
+		<Easily_Bribed>No</Easily_Bribed>
+
+		<Automatic_Planetary_Corruption_Upgrade_Type>
+			Generic_Intimidation_Corruption_Upgrade,
+			Generic_Piracy_Corruption_Upgrade,
+			Generic_Kidnapping_Corruption_Upgrade,
+			Generic_Bonded_Citizens_Corruption_Upgrade,
+			Generic_Corrupt_Militia_Corruption_Upgrade,
+			Generic_Bribery_Corruption_Upgrade,
+			Generic_Black_Market_Corruption_Upgrade,
+			Generic_Racketeering_Corruption_Upgrade, 
+		</Automatic_Planetary_Corruption_Upgrade_Type>
+
+		<Standalone_Space_Maps_Special_Weapon_A></Standalone_Space_Maps_Special_Weapon_A>
+		<Skirmish_Land_Bomber>Y-Wing_Bombing_Run</Skirmish_Land_Bomber>
+
+		<Bombardment_Shadow_Blob_Material_Name>Bombing_Run_Rebel</Bombardment_Shadow_Blob_Material_Name>
+		<Bombardment_Blob_Size> 300 </Bombardment_Blob_Size>
+		<Bombardment_Required_Orbital_Ships>
+		Battledragon_H,
+		Nova_Cruiser_H,
+		Song_of_War,
+		Star_Home,
+		</Bombardment_Required_Orbital_Ships>
+		<Bombardment_Projectile>Proj_Rebel_Bombardment_Turbolaser</Bombardment_Projectile>
+		<Bombardment_Number_Of_Salvos> 1 </Bombardment_Number_Of_Salvos>
+		<Bombardment_Shots_Per_Salvo>8</Bombardment_Shots_Per_Salvo>
+		<Bombardment_Shot_Delay> 0.15 </Bombardment_Shot_Delay>
+		<Bombardment_Salvo_Delay> 3 </Bombardment_Salvo_Delay>
+		<Bombardment_Initial_Delay> 10.0 </Bombardment_Initial_Delay>
+	</Faction>
+
+	<Faction Name="Mandalorians">
+		<Text_ID>TEXT_FACTION_MANDALORIAN</Text_ID>
+		<Is_Debug_Switchable_To>Yes</Is_Debug_Switchable_To>
+		<Create_Player_In_Multiplayer_Games>No</Create_Player_In_Multiplayer_Games>
+		<Scatters_From_Crushers>true</Scatters_From_Crushers>
+		<Can_Control_Planets>true</Can_Control_Planets>
+		<Force_Alignment>Neutral</Force_Alignment>
+		<Is_Playable>False</Is_Playable>
+		<Primary_Enemy></Primary_Enemy>
+		<Is_Neutral>No</Is_Neutral>
+
+		<Basic_AI>SkirmishAi</Basic_AI>
+		<Space_Tactical_Unit_Cap>150</Space_Tactical_Unit_Cap>
+		<Minimum_Visible_Base_Level>1</Minimum_Visible_Base_Level>
+		<Enemies>Empire, Rebel, Underworld, Pirates, Hostile, Sarlacc, Hutts, CIS, Republic, CSA, Sith, Warlords, Extremists, Calamari, Hapan, Consortium, Cartels, BlackSun, Moffs, Junta, Hand, DarkEmpire, Dummy_1, Dummy_2, Dummy_3, Dummy_4</Enemies>
+
+		<Icon_Name>i_button_command_bar_jabba_symbol.tga</Icon_Name>
+		<Alternate_Icon_Name>i_button_command_bar_jabba_symbol.tga</Alternate_Icon_Name>
+		<Ground_Base_Icon_Name>groundbase_icon.tga</Ground_Base_Icon_Name>
+		<Star_Base_Icon_Name>spacestation_icon.tga</Star_Base_Icon_Name>
+		<Ground_Transport_Icon_Name>trooper_icon.tga</Ground_Transport_Icon_Name>
+		<Fleet_Icon_Name>i_icon_fleet.tga</Fleet_Icon_Name>
+		<Ship_Icon_Name>g_fleet.tga</Ship_Icon_Name>
+		<Squadron_Icon_Name>g_squad.tga</Squadron_Icon_Name>
+		
+		<Color>13, 51, 23, 255</Color>
+		<No_Colorization_Color>13, 51, 23, 255</No_Colorization_Color>
+		<Display_Font_Color>13, 51, 23, 255</Display_Font_Color>
+		<Big_Fleet_Color>13, 51, 23, 150</Big_Fleet_Color>
+
+		<Credits_Accumulation_Factor>1</Credits_Accumulation_Factor>
+		<Strategic_Map_Music_Event></Strategic_Map_Music_Event>
+		<Hyperspace_Speed_Factor>0.05</Hyperspace_Speed_Factor>
+		<Maintenance_Cost>0.0</Maintenance_Cost>
+
+		<Planet_Icon_Scale>10</Planet_Icon_Scale>
+		<Planet_Icon_Offset>10, 10, -1.1</Planet_Icon_Offset>
+
+		<Selection_Blob_RGBA>255, 128, 0, 255</Selection_Blob_RGBA>
+		<Land_Mode_Selection_Blob_Material_Name>Selection_Rebel_Land</Land_Mode_Selection_Blob_Material_Name>
+		<Space_Mode_Selection_Blob_Material_Name>Selection_Rebel_Space</Space_Mode_Selection_Blob_Material_Name>
+		<Land_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Land_Mode_Garrison_Selection_Blob_Material_Name>
+		<Space_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Space_Mode_Garrison_Selection_Blob_Material_Name>
+
+		<Space_Retreat_Countdown_Seconds>30</Space_Retreat_Countdown_Seconds>
+		<Space_Retreat_Pursue_Max_Speed_Mod_Factor>1</Space_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Space_Retreat_Units_Damaged_Mod_Factor>1.0</Space_Retreat_Units_Damaged_Mod_Factor>
+		<Space_Retreat_Flight_Move_Increment>2000</Space_Retreat_Flight_Move_Increment>
+		<Space_Retreat_Unit_Increment_Wait_Frames>0.25</Space_Retreat_Unit_Increment_Wait_Frames>
+		<Space_Retreat_Off_Map_Dest_Pos>60000, 60000, 0.0</Space_Retreat_Off_Map_Dest_Pos>
+		<Space_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Space_Retreat_Countdown_Color_RGBA>
+		<Space_Retreat_Countdown_Text_ID>TEXT_RETREAT_SPACE_COUNTDOWN</Space_Retreat_Countdown_Text_ID>
+
+		<Space_Retreat_Begin_SFXEvent>UHD_Retreat_Started_Space</Space_Retreat_Begin_SFXEvent>
+		<Space_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Space_Retreat_Enemy_Begin_SFXEvent>
+		<Space_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Space_Retreat_Cancel_SFXEvent>
+		<Space_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Space_Retreat_Not_Allowed_SFXEvent>
+		<Space_Retreat_Not_Allowed_Reason_1_SFXEvent>UHD_Retreat_Interdictor</Space_Retreat_Not_Allowed_Reason_1_SFXEvent>
+		<Space_Forced_Retreat_Due_To_Superweapon>Unit_Victory_DS_Retreat_Rebel_Soldier</Space_Forced_Retreat_Due_To_Superweapon>
+
+		<Land_Retreat_Countdown_Seconds>15</Land_Retreat_Countdown_Seconds>
+		<Land_Retreat_Pursue_Max_Speed_Mod_Factor>1</Land_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Land_Retreat_Units_Damaged_Mod_Factor>2</Land_Retreat_Units_Damaged_Mod_Factor>
+		<Land_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Land_Retreat_Countdown_Color_RGBA>
+		<Land_Retreat_Countdown_Text_ID>TEXT_RETREAT_LAND_COUNTDOWN</Land_Retreat_Countdown_Text_ID>
+
+		<Land_Retreat_Begin_SFXEvent>UHD_Retreat_Started_land</Land_Retreat_Begin_SFXEvent>
+		<Land_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Land_Retreat_Enemy_Begin_SFXEvent>
+		<Land_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Land_Retreat_Cancel_SFXEvent>
+		<Land_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Land_Retreat_Not_Allowed_SFXEvent>
+
+		<SFXEvent_Arrive_From_Hyperspace>Unit_Ship_Hyperspace_Enter</SFXEvent_Arrive_From_Hyperspace>
+		<SFXEvent_Exit_Into_Hyperspace>Unit_Ship_Hyperspace_Exit</SFXEvent_Exit_Into_Hyperspace>
+
+		<Benefits_From_Corruption>No</Benefits_From_Corruption>
+		<SFXEvent_Planet_Corrupted>GUI_Corruption</SFXEvent_Planet_Corrupted>
+		<SFXEvent_Corruption_Removed>EHD_Corruption_Removed</SFXEvent_Corruption_Removed>
+		<Corruption_Galactic_Production_Time_Multipliers>1.0, 1.2</Corruption_Galactic_Production_Time_Multipliers>
+		<Corruption_Galactic_Production_Price_Multipliers>1.0, 0.9</Corruption_Galactic_Production_Price_Multipliers>
+		<Corruption_Tactical_Production_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Time_Multipliers>
+		<Corruption_Tactical_Production_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Price_Multipliers>
+		<Corruption_Tactical_Build_Pad_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Time_Multipliers>
+		<Corruption_Tactical_Build_Pad_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Price_Multipliers>
+		<Easily_Bribed>No</Easily_Bribed>
+
+		<Automatic_Planetary_Corruption_Upgrade_Type>
+			Generic_Intimidation_Corruption_Upgrade,
+			Generic_Piracy_Corruption_Upgrade,
+			Generic_Kidnapping_Corruption_Upgrade,
+			Generic_Bonded_Citizens_Corruption_Upgrade,
+			Generic_Corrupt_Militia_Corruption_Upgrade,
+			Generic_Bribery_Corruption_Upgrade,
+			Generic_Black_Market_Corruption_Upgrade,
+			Generic_Racketeering_Corruption_Upgrade, 
+		</Automatic_Planetary_Corruption_Upgrade_Type>
+
+		<Standalone_Space_Maps_Special_Weapon_A></Standalone_Space_Maps_Special_Weapon_A>
+		<Skirmish_Land_Bomber>Y-Wing_Bombing_Run</Skirmish_Land_Bomber>
+
+		<Bombardment_Shadow_Blob_Material_Name>Bombing_Run_Rebel</Bombardment_Shadow_Blob_Material_Name>
+		<Bombardment_Blob_Size> 300 </Bombardment_Blob_Size>
+		<Bombardment_Required_Orbital_Ships>
+		Kyramud_Mand,
+		Kandosii_Mand,
+		Kedalbe_Battleship_Mand,
+		Starkiller_Venator,
+		Shysa_Kedable,
+		</Bombardment_Required_Orbital_Ships>
+		<Bombardment_Projectile>Proj_Rebel_Bombardment_Turbolaser</Bombardment_Projectile>
+		<Bombardment_Number_Of_Salvos> 1 </Bombardment_Number_Of_Salvos>
+		<Bombardment_Shots_Per_Salvo>8</Bombardment_Shots_Per_Salvo>
+		<Bombardment_Shot_Delay> 0.15 </Bombardment_Shot_Delay>
+		<Bombardment_Salvo_Delay> 3 </Bombardment_Salvo_Delay>
+		<Bombardment_Initial_Delay> 10.0 </Bombardment_Initial_Delay>
+	</Faction>
+
+	<!-- Moved to full faction status over at Factions.xml -->
+	<!-- <Faction Name="Sith">
+		<Text_ID>TEXT_FACTION_SITH</Text_ID>
+		<Is_Debug_Switchable_To>Yes</Is_Debug_Switchable_To>
+		<Create_Player_In_Multiplayer_Games>No</Create_Player_In_Multiplayer_Games>
+		<Scatters_From_Crushers>true</Scatters_From_Crushers>
+		<Can_Control_Planets>true</Can_Control_Planets>
+		<Force_Alignment>Neutral</Force_Alignment>
+		<Is_Playable>true</Is_Playable>
+		<Primary_Enemy></Primary_Enemy>
+		<Is_Neutral>No</Is_Neutral>
+
+		<Basic_AI>SkirmishAi</Basic_AI>
+		<Space_Tactical_Unit_Cap>150</Space_Tactical_Unit_Cap>
+		<Minimum_Visible_Base_Level>1</Minimum_Visible_Base_Level>
+		<Enemies>Empire, Rebel, Underworld, Pirates, Hostile, Sarlacc, Hutts, CIS, Republic, CSA, Warlords, Extremists, Calamari, Hapan, Mandalorians, Consortium, Cartels, BlackSun, Moffs, Junta, Hand, DarkEmpire, Dummy_1, Dummy_2, Dummy_3, Dummy_4</Enemies>
+
+		<Icon_Name>i_button_command_bar_jabba_symbol.tga</Icon_Name>
+		<Alternate_Icon_Name>i_button_command_bar_jabba_symbol.tga</Alternate_Icon_Name>
+		<Ground_Base_Icon_Name>groundbase_icon.tga</Ground_Base_Icon_Name>
+		<Star_Base_Icon_Name>spacestation_icon.tga</Star_Base_Icon_Name>
+		<Ground_Transport_Icon_Name>trooper_icon.tga</Ground_Transport_Icon_Name>
+		<Fleet_Icon_Name>i_icon_fleet.tga</Fleet_Icon_Name>
+		<Ship_Icon_Name>g_fleet.tga</Ship_Icon_Name>
+		<Squadron_Icon_Name>g_squad.tga</Squadron_Icon_Name>
+	
+		<Color>153, 99, 104, 255</Color>
+		<No_Colorization_Color>153, 99, 104, 255</No_Colorization_Color>
+		<Display_Font_Color>153, 99, 104, 255</Display_Font_Color>
+		<Big_Fleet_Color>153, 99, 104, 255</Big_Fleet_Color>
+
+		<Credits_Accumulation_Factor>1</Credits_Accumulation_Factor>
+		<Strategic_Map_Music_Event></Strategic_Map_Music_Event>
+		<Hyperspace_Speed_Factor>0.05</Hyperspace_Speed_Factor>
+		<Maintenance_Cost>0.0</Maintenance_Cost>
+
+		<Planet_Icon_Scale>10</Planet_Icon_Scale>
+		<Planet_Icon_Offset>10, 10, -1.1</Planet_Icon_Offset>
+
+		<Selection_Blob_RGBA>255, 128, 0, 255</Selection_Blob_RGBA>
+		<Land_Mode_Selection_Blob_Material_Name>Selection_Rebel_Land</Land_Mode_Selection_Blob_Material_Name>
+		<Space_Mode_Selection_Blob_Material_Name>Selection_Rebel_Space</Space_Mode_Selection_Blob_Material_Name>
+		<Land_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Land_Mode_Garrison_Selection_Blob_Material_Name>
+		<Space_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Space_Mode_Garrison_Selection_Blob_Material_Name>
+
+		<Space_Retreat_Countdown_Seconds>30</Space_Retreat_Countdown_Seconds>
+		<Space_Retreat_Pursue_Max_Speed_Mod_Factor>1</Space_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Space_Retreat_Units_Damaged_Mod_Factor>1.0</Space_Retreat_Units_Damaged_Mod_Factor>
+		<Space_Retreat_Flight_Move_Increment>2000</Space_Retreat_Flight_Move_Increment>
+		<Space_Retreat_Unit_Increment_Wait_Frames>0.25</Space_Retreat_Unit_Increment_Wait_Frames>
+		<Space_Retreat_Off_Map_Dest_Pos>60000, 60000, 0.0</Space_Retreat_Off_Map_Dest_Pos>
+		<Space_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Space_Retreat_Countdown_Color_RGBA>
+		<Space_Retreat_Countdown_Text_ID>TEXT_RETREAT_SPACE_COUNTDOWN</Space_Retreat_Countdown_Text_ID>
+
+		<Space_Retreat_Begin_SFXEvent>UHD_Retreat_Started_Space</Space_Retreat_Begin_SFXEvent>
+		<Space_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Space_Retreat_Enemy_Begin_SFXEvent>
+		<Space_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Space_Retreat_Cancel_SFXEvent>
+		<Space_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Space_Retreat_Not_Allowed_SFXEvent>
+		<Space_Retreat_Not_Allowed_Reason_1_SFXEvent>UHD_Retreat_Interdictor</Space_Retreat_Not_Allowed_Reason_1_SFXEvent>
+		<Space_Forced_Retreat_Due_To_Superweapon>Unit_Victory_DS_Retreat_Rebel_Soldier</Space_Forced_Retreat_Due_To_Superweapon>
+
+		<Land_Retreat_Countdown_Seconds>15</Land_Retreat_Countdown_Seconds>
+		<Land_Retreat_Pursue_Max_Speed_Mod_Factor>1</Land_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Land_Retreat_Units_Damaged_Mod_Factor>2</Land_Retreat_Units_Damaged_Mod_Factor>
+		<Land_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Land_Retreat_Countdown_Color_RGBA>
+		<Land_Retreat_Countdown_Text_ID>TEXT_RETREAT_LAND_COUNTDOWN</Land_Retreat_Countdown_Text_ID>
+
+		<Land_Retreat_Begin_SFXEvent>UHD_Retreat_Started_land</Land_Retreat_Begin_SFXEvent>
+		<Land_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Land_Retreat_Enemy_Begin_SFXEvent>
+		<Land_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Land_Retreat_Cancel_SFXEvent>
+		<Land_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Land_Retreat_Not_Allowed_SFXEvent>
+
+		<SFXEvent_Arrive_From_Hyperspace>Unit_Ship_Hyperspace_Enter</SFXEvent_Arrive_From_Hyperspace>
+		<SFXEvent_Exit_Into_Hyperspace>Unit_Ship_Hyperspace_Exit</SFXEvent_Exit_Into_Hyperspace>
+
+		<Benefits_From_Corruption>No</Benefits_From_Corruption>
+		<SFXEvent_Planet_Corrupted>GUI_Corruption</SFXEvent_Planet_Corrupted>
+		<SFXEvent_Corruption_Removed>EHD_Corruption_Removed</SFXEvent_Corruption_Removed>
+		<Corruption_Galactic_Production_Time_Multipliers>1.0, 1.2</Corruption_Galactic_Production_Time_Multipliers>
+		<Corruption_Galactic_Production_Price_Multipliers>1.0, 0.9</Corruption_Galactic_Production_Price_Multipliers>
+		<Corruption_Tactical_Production_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Time_Multipliers>
+		<Corruption_Tactical_Production_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Price_Multipliers>
+		<Corruption_Tactical_Build_Pad_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Time_Multipliers>
+		<Corruption_Tactical_Build_Pad_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Price_Multipliers>
+		<Easily_Bribed>No</Easily_Bribed>
+
+		<Automatic_Planetary_Corruption_Upgrade_Type>
+			Generic_Intimidation_Corruption_Upgrade,
+			Generic_Piracy_Corruption_Upgrade,
+			Generic_Kidnapping_Corruption_Upgrade,
+			Generic_Bonded_Citizens_Corruption_Upgrade,
+			Generic_Corrupt_Militia_Corruption_Upgrade,
+			Generic_Bribery_Corruption_Upgrade,
+			Generic_Black_Market_Corruption_Upgrade,
+			Generic_Racketeering_Corruption_Upgrade, 
+		</Automatic_Planetary_Corruption_Upgrade_Type>
+
+		<Standalone_Space_Maps_Special_Weapon_A></Standalone_Space_Maps_Special_Weapon_A>
+		<Skirmish_Land_Bomber>TIE_Bomber_Bombing_Run</Skirmish_Land_Bomber>
+
+		<Bombardment_Shadow_Blob_Material_Name>Bombing_Run_Rebel</Bombardment_Shadow_Blob_Material_Name>
+		<Bombardment_Blob_Size> 300 </Bombardment_Blob_Size>
+		<Bombardment_Required_Orbital_Ships>
+		Sith_Interdictor_S,
+		Xyston_Star_Destroyer,
+		Centurion_Battlecruiser_S,
+		Harrower_S,
+		Ravager,
+		</Bombardment_Required_Orbital_Ships>
+		<Bombardment_Projectile>Proj_Rebel_Bombardment_Turbolaser</Bombardment_Projectile>
+		<Bombardment_Number_Of_Salvos> 1 </Bombardment_Number_Of_Salvos>
+		<Bombardment_Shots_Per_Salvo>8</Bombardment_Shots_Per_Salvo>
+		<Bombardment_Shot_Delay> 0.15 </Bombardment_Shot_Delay>
+		<Bombardment_Salvo_Delay> 3 </Bombardment_Salvo_Delay>
+		<Bombardment_Initial_Delay> 10.0 </Bombardment_Initial_Delay>
+	</Faction> -->
+
+<!-- Underworld Parts-->
+	<Faction Name="Consortium">
+		<Text_ID>TEXT_FACTION_CONSORTIUM</Text_ID>
+		<Is_Debug_Switchable_To>Yes</Is_Debug_Switchable_To>
+		<Create_Player_In_Multiplayer_Games>No</Create_Player_In_Multiplayer_Games>
+		<Scatters_From_Crushers>true</Scatters_From_Crushers>
+		<Can_Control_Planets>true</Can_Control_Planets>
+		<Force_Alignment>Neutral</Force_Alignment>
+		<Is_Playable>False</Is_Playable>
+		<Primary_Enemy></Primary_Enemy>
+		<Is_Neutral>No</Is_Neutral>
+
+		<Basic_AI>SkirmishAi</Basic_AI>
+		<Space_Tactical_Unit_Cap>150</Space_Tactical_Unit_Cap>
+		<Minimum_Visible_Base_Level>1</Minimum_Visible_Base_Level>
+		<Enemies>Empire, Rebel, Underworld, Pirates, Hostile, Sarlacc, Hutts, CIS, Republic, CSA, Sith, Warlords, Extremists, Calamari, Hapan, Mandalorians, Cartels, BlackSun, Moffs, Junta, Hand, DarkEmpire, Dummy_1, Dummy_2, Dummy_3, Dummy_4</Enemies>
+
+		<Icon_Name>i_button_command_bar_jabba_symbol.tga</Icon_Name>
+		<Alternate_Icon_Name>i_button_command_bar_jabba_symbol.tga</Alternate_Icon_Name>
+		<Ground_Base_Icon_Name>groundbase_icon.tga</Ground_Base_Icon_Name>
+		<Star_Base_Icon_Name>spacestation_icon.tga</Star_Base_Icon_Name>
+		<Ground_Transport_Icon_Name>trooper_icon.tga</Ground_Transport_Icon_Name>
+		<Fleet_Icon_Name>i_icon_fleet.tga</Fleet_Icon_Name>
+		<Ship_Icon_Name>g_fleet.tga</Ship_Icon_Name>
+		<Squadron_Icon_Name>g_squad.tga</Squadron_Icon_Name>
+		
+		<Color>247, 201, 13, 255</Color>
+		<No_Colorization_Color>231, 221, 67, 255</No_Colorization_Color>
+		<Display_Font_Color>247, 201, 13, 255</Display_Font_Color>
+		<Big_Fleet_Color>247, 201, 13, 150</Big_Fleet_Color>
+
+		<Credits_Accumulation_Factor>1</Credits_Accumulation_Factor>
+		<Strategic_Map_Music_Event></Strategic_Map_Music_Event>
+		<Hyperspace_Speed_Factor>0.05</Hyperspace_Speed_Factor>
+		<Maintenance_Cost>0.0</Maintenance_Cost>
+
+		<Planet_Icon_Scale>10</Planet_Icon_Scale>
+		<Planet_Icon_Offset>10, 10, -1.1</Planet_Icon_Offset>
+
+		<Selection_Blob_RGBA>255, 128, 0, 255</Selection_Blob_RGBA>
+		<Land_Mode_Selection_Blob_Material_Name>Selection_Rebel_Land</Land_Mode_Selection_Blob_Material_Name>
+		<Space_Mode_Selection_Blob_Material_Name>Selection_Rebel_Space</Space_Mode_Selection_Blob_Material_Name>
+		<Land_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Land_Mode_Garrison_Selection_Blob_Material_Name>
+		<Space_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Space_Mode_Garrison_Selection_Blob_Material_Name>
+
+		<Space_Retreat_Countdown_Seconds>30</Space_Retreat_Countdown_Seconds>
+		<Space_Retreat_Pursue_Max_Speed_Mod_Factor>1</Space_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Space_Retreat_Units_Damaged_Mod_Factor>1.0</Space_Retreat_Units_Damaged_Mod_Factor>
+		<Space_Retreat_Flight_Move_Increment>2000</Space_Retreat_Flight_Move_Increment>
+		<Space_Retreat_Unit_Increment_Wait_Frames>0.25</Space_Retreat_Unit_Increment_Wait_Frames>
+		<Space_Retreat_Off_Map_Dest_Pos>60000, 60000, 0.0</Space_Retreat_Off_Map_Dest_Pos>
+		<Space_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Space_Retreat_Countdown_Color_RGBA>
+		<Space_Retreat_Countdown_Text_ID>TEXT_RETREAT_SPACE_COUNTDOWN</Space_Retreat_Countdown_Text_ID>
+
+		<Space_Retreat_Begin_SFXEvent>UHD_Retreat_Started_Space</Space_Retreat_Begin_SFXEvent>
+		<Space_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Space_Retreat_Enemy_Begin_SFXEvent>
+		<Space_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Space_Retreat_Cancel_SFXEvent>
+		<Space_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Space_Retreat_Not_Allowed_SFXEvent>
+		<Space_Retreat_Not_Allowed_Reason_1_SFXEvent>UHD_Retreat_Interdictor</Space_Retreat_Not_Allowed_Reason_1_SFXEvent>
+		<Space_Forced_Retreat_Due_To_Superweapon>Unit_Victory_DS_Retreat_Rebel_Soldier</Space_Forced_Retreat_Due_To_Superweapon>
+
+		<Land_Retreat_Countdown_Seconds>15</Land_Retreat_Countdown_Seconds>
+		<Land_Retreat_Pursue_Max_Speed_Mod_Factor>1</Land_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Land_Retreat_Units_Damaged_Mod_Factor>2</Land_Retreat_Units_Damaged_Mod_Factor>
+		<Land_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Land_Retreat_Countdown_Color_RGBA>
+		<Land_Retreat_Countdown_Text_ID>TEXT_RETREAT_LAND_COUNTDOWN</Land_Retreat_Countdown_Text_ID>
+
+		<Land_Retreat_Begin_SFXEvent>UHD_Retreat_Started_land</Land_Retreat_Begin_SFXEvent>
+		<Land_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Land_Retreat_Enemy_Begin_SFXEvent>
+		<Land_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Land_Retreat_Cancel_SFXEvent>
+		<Land_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Land_Retreat_Not_Allowed_SFXEvent>
+
+		<SFXEvent_Arrive_From_Hyperspace>Unit_Ship_Hyperspace_Enter</SFXEvent_Arrive_From_Hyperspace>
+		<SFXEvent_Exit_Into_Hyperspace>Unit_Ship_Hyperspace_Exit</SFXEvent_Exit_Into_Hyperspace>
+
+		<Benefits_From_Corruption>No</Benefits_From_Corruption>
+		<SFXEvent_Planet_Corrupted>GUI_Corruption</SFXEvent_Planet_Corrupted>
+		<SFXEvent_Corruption_Removed>EHD_Corruption_Removed</SFXEvent_Corruption_Removed>
+		<Corruption_Galactic_Production_Time_Multipliers>1.0, 1.2</Corruption_Galactic_Production_Time_Multipliers>
+		<Corruption_Galactic_Production_Price_Multipliers>1.0, 0.9</Corruption_Galactic_Production_Price_Multipliers>
+		<Corruption_Tactical_Production_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Time_Multipliers>
+		<Corruption_Tactical_Production_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Price_Multipliers>
+		<Corruption_Tactical_Build_Pad_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Time_Multipliers>
+		<Corruption_Tactical_Build_Pad_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Price_Multipliers>
+		<Easily_Bribed>No</Easily_Bribed>
+
+		<Automatic_Planetary_Corruption_Upgrade_Type>
+			Generic_Intimidation_Corruption_Upgrade,
+			Generic_Piracy_Corruption_Upgrade,
+			Generic_Kidnapping_Corruption_Upgrade,
+			Generic_Bonded_Citizens_Corruption_Upgrade,
+			Generic_Corrupt_Militia_Corruption_Upgrade,
+			Generic_Bribery_Corruption_Upgrade,
+			Generic_Black_Market_Corruption_Upgrade,
+			Generic_Racketeering_Corruption_Upgrade, 
+		</Automatic_Planetary_Corruption_Upgrade_Type>
+
+		<Standalone_Space_Maps_Special_Weapon_A></Standalone_Space_Maps_Special_Weapon_A>
+		<Skirmish_Land_Bomber>Y-Wing_Bombing_Run</Skirmish_Land_Bomber>
+
+		<Bombardment_Shadow_Blob_Material_Name>Bombing_Run_Rebel</Bombardment_Shadow_Blob_Material_Name>
+		<Bombardment_Blob_Size> 300 </Bombardment_Blob_Size>
+		<Bombardment_Required_Orbital_Ships>
+
+		</Bombardment_Required_Orbital_Ships>
+		<Bombardment_Projectile>Proj_Empire_Bombardment_Turbolaser</Bombardment_Projectile>
+		<Bombardment_Number_Of_Salvos> 1 </Bombardment_Number_Of_Salvos>
+		<Bombardment_Shots_Per_Salvo>8</Bombardment_Shots_Per_Salvo>
+		<Bombardment_Shot_Delay> 0.15 </Bombardment_Shot_Delay>
+		<Bombardment_Salvo_Delay> 3 </Bombardment_Salvo_Delay>
+		<Bombardment_Initial_Delay> 10.0 </Bombardment_Initial_Delay>
+	</Faction>
+
+	<Faction Name="Cartels">
+		<Text_ID>TEXT_FACTION_HUTTS</Text_ID>
+		<Is_Debug_Switchable_To>Yes</Is_Debug_Switchable_To>
+		<Create_Player_In_Multiplayer_Games>No</Create_Player_In_Multiplayer_Games>
+		<Scatters_From_Crushers>true</Scatters_From_Crushers>
+		<Can_Control_Planets>true</Can_Control_Planets>
+		<Force_Alignment>Neutral</Force_Alignment>
+		<Is_Playable>False</Is_Playable>
+		<Primary_Enemy></Primary_Enemy>
+		<Is_Neutral>No</Is_Neutral>
+
+		<Basic_AI>SkirmishAi</Basic_AI>
+		<Space_Tactical_Unit_Cap>150</Space_Tactical_Unit_Cap>
+		<Minimum_Visible_Base_Level>1</Minimum_Visible_Base_Level>
+		<Enemies>Empire, Rebel, Underworld, Pirates, Hostile, Sarlacc, Hutts, CIS, Republic, CSA, Sith, Warlords, Extremists, Calamari, Hapan, Mandalorians, Consortium, BlackSun, Moffs, Junta, Hand, DarkEmpire, Dummy_1, Dummy_2, Dummy_3, Dummy_4</Enemies>
+
+		<Icon_Name>i_button_command_bar_jabba_symbol.tga</Icon_Name>
+		<Alternate_Icon_Name>i_button_command_bar_jabba_symbol.tga</Alternate_Icon_Name>
+		<Ground_Base_Icon_Name>groundbase_icon.tga</Ground_Base_Icon_Name>
+		<Star_Base_Icon_Name>spacestation_icon.tga</Star_Base_Icon_Name>
+		<Ground_Transport_Icon_Name>trooper_icon.tga</Ground_Transport_Icon_Name>
+		<Fleet_Icon_Name>i_icon_fleet.tga</Fleet_Icon_Name>
+		<Ship_Icon_Name>g_fleet.tga</Ship_Icon_Name>
+		<Squadron_Icon_Name>g_squad.tga</Squadron_Icon_Name>
+		
+		<Color>112, 128, 89, 255</Color>
+		<No_Colorization_Color>112, 128, 89, 255</No_Colorization_Color>
+		<Display_Font_Color>112, 128, 89, 255</Display_Font_Color>
+		<Big_Fleet_Color>112, 128, 89, 150</Big_Fleet_Color>
+
+		<Credits_Accumulation_Factor>1</Credits_Accumulation_Factor>
+		<Strategic_Map_Music_Event></Strategic_Map_Music_Event>
+		<Hyperspace_Speed_Factor>0.05</Hyperspace_Speed_Factor>
+		<Maintenance_Cost>0.0</Maintenance_Cost>
+
+		<Planet_Icon_Scale>10</Planet_Icon_Scale>
+		<Planet_Icon_Offset>10, 10, -1.1</Planet_Icon_Offset>
+
+		<Selection_Blob_RGBA>255, 128, 0, 255</Selection_Blob_RGBA>
+		<Land_Mode_Selection_Blob_Material_Name>Selection_Rebel_Land</Land_Mode_Selection_Blob_Material_Name>
+		<Space_Mode_Selection_Blob_Material_Name>Selection_Rebel_Space</Space_Mode_Selection_Blob_Material_Name>
+		<Land_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Land_Mode_Garrison_Selection_Blob_Material_Name>
+		<Space_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Space_Mode_Garrison_Selection_Blob_Material_Name>
+
+		<Space_Retreat_Countdown_Seconds>30</Space_Retreat_Countdown_Seconds>
+		<Space_Retreat_Pursue_Max_Speed_Mod_Factor>1</Space_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Space_Retreat_Units_Damaged_Mod_Factor>1.0</Space_Retreat_Units_Damaged_Mod_Factor>
+		<Space_Retreat_Flight_Move_Increment>2000</Space_Retreat_Flight_Move_Increment>
+		<Space_Retreat_Unit_Increment_Wait_Frames>0.25</Space_Retreat_Unit_Increment_Wait_Frames>
+		<Space_Retreat_Off_Map_Dest_Pos>60000, 60000, 0.0</Space_Retreat_Off_Map_Dest_Pos>
+		<Space_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Space_Retreat_Countdown_Color_RGBA>
+		<Space_Retreat_Countdown_Text_ID>TEXT_RETREAT_SPACE_COUNTDOWN</Space_Retreat_Countdown_Text_ID>
+
+		<Space_Retreat_Begin_SFXEvent>UHD_Retreat_Started_Space</Space_Retreat_Begin_SFXEvent>
+		<Space_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Space_Retreat_Enemy_Begin_SFXEvent>
+		<Space_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Space_Retreat_Cancel_SFXEvent>
+		<Space_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Space_Retreat_Not_Allowed_SFXEvent>
+		<Space_Retreat_Not_Allowed_Reason_1_SFXEvent>UHD_Retreat_Interdictor</Space_Retreat_Not_Allowed_Reason_1_SFXEvent>
+		<Space_Forced_Retreat_Due_To_Superweapon>Unit_Victory_DS_Retreat_Rebel_Soldier</Space_Forced_Retreat_Due_To_Superweapon>
+
+		<Land_Retreat_Countdown_Seconds>15</Land_Retreat_Countdown_Seconds>
+		<Land_Retreat_Pursue_Max_Speed_Mod_Factor>1</Land_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Land_Retreat_Units_Damaged_Mod_Factor>2</Land_Retreat_Units_Damaged_Mod_Factor>
+		<Land_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Land_Retreat_Countdown_Color_RGBA>
+		<Land_Retreat_Countdown_Text_ID>TEXT_RETREAT_LAND_COUNTDOWN</Land_Retreat_Countdown_Text_ID>
+
+		<Land_Retreat_Begin_SFXEvent>UHD_Retreat_Started_land</Land_Retreat_Begin_SFXEvent>
+		<Land_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Land_Retreat_Enemy_Begin_SFXEvent>
+		<Land_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Land_Retreat_Cancel_SFXEvent>
+		<Land_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Land_Retreat_Not_Allowed_SFXEvent>
+
+		<SFXEvent_Arrive_From_Hyperspace>Unit_Ship_Hyperspace_Enter</SFXEvent_Arrive_From_Hyperspace>
+		<SFXEvent_Exit_Into_Hyperspace>Unit_Ship_Hyperspace_Exit</SFXEvent_Exit_Into_Hyperspace>
+
+		<Benefits_From_Corruption>No</Benefits_From_Corruption>
+		<SFXEvent_Planet_Corrupted>GUI_Corruption</SFXEvent_Planet_Corrupted>
+		<SFXEvent_Corruption_Removed>EHD_Corruption_Removed</SFXEvent_Corruption_Removed>
+		<Corruption_Galactic_Production_Time_Multipliers>1.0, 1.2</Corruption_Galactic_Production_Time_Multipliers>
+		<Corruption_Galactic_Production_Price_Multipliers>1.0, 0.9</Corruption_Galactic_Production_Price_Multipliers>
+		<Corruption_Tactical_Production_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Time_Multipliers>
+		<Corruption_Tactical_Production_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Price_Multipliers>
+		<Corruption_Tactical_Build_Pad_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Time_Multipliers>
+		<Corruption_Tactical_Build_Pad_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Price_Multipliers>
+		<Easily_Bribed>No</Easily_Bribed>
+
+		<Automatic_Planetary_Corruption_Upgrade_Type>
+			Generic_Intimidation_Corruption_Upgrade,
+			Generic_Piracy_Corruption_Upgrade,
+			Generic_Kidnapping_Corruption_Upgrade,
+			Generic_Bonded_Citizens_Corruption_Upgrade,
+			Generic_Corrupt_Militia_Corruption_Upgrade,
+			Generic_Bribery_Corruption_Upgrade,
+			Generic_Black_Market_Corruption_Upgrade,
+			Generic_Racketeering_Corruption_Upgrade, 
+		</Automatic_Planetary_Corruption_Upgrade_Type>
+
+		<Standalone_Space_Maps_Special_Weapon_A></Standalone_Space_Maps_Special_Weapon_A>
+		<Skirmish_Land_Bomber>Y-Wing_Bombing_Run</Skirmish_Land_Bomber>
+
+		<Bombardment_Shadow_Blob_Material_Name>Bombing_Run_Rebel</Bombardment_Shadow_Blob_Material_Name>
+		<Bombardment_Blob_Size> 300 </Bombardment_Blob_Size>
+		<Bombardment_Required_Orbital_Ships>
+		Popara_Minstrel,
+		Hutt_Capital_HC,
+		Hutt_Destroyer_HC,
+		Hutt_MRCruiser_HC
+		</Bombardment_Required_Orbital_Ships>
+		<Bombardment_Projectile>Proj_Rebel_Bombardment_Turbolaser</Bombardment_Projectile>
+		<Bombardment_Number_Of_Salvos> 1 </Bombardment_Number_Of_Salvos>
+		<Bombardment_Shots_Per_Salvo>8</Bombardment_Shots_Per_Salvo>
+		<Bombardment_Shot_Delay> 0.15 </Bombardment_Shot_Delay>
+		<Bombardment_Salvo_Delay> 3 </Bombardment_Salvo_Delay>
+		<Bombardment_Initial_Delay> 10.0 </Bombardment_Initial_Delay>
+	</Faction>
+
+	<Faction Name="BlackSun">
+		<Text_ID>TEXT_FACTION_BLACKSUN</Text_ID>
+		<Is_Debug_Switchable_To>Yes</Is_Debug_Switchable_To>
+		<Create_Player_In_Multiplayer_Games>No</Create_Player_In_Multiplayer_Games>
+		<Scatters_From_Crushers>true</Scatters_From_Crushers>
+		<Can_Control_Planets>true</Can_Control_Planets>
+		<Force_Alignment>Neutral</Force_Alignment>
+		<Is_Playable>False</Is_Playable>
+		<Primary_Enemy></Primary_Enemy>
+		<Is_Neutral>No</Is_Neutral>
+
+		<Basic_AI>SkirmishAi</Basic_AI>
+		<Space_Tactical_Unit_Cap>150</Space_Tactical_Unit_Cap>
+		<Minimum_Visible_Base_Level>1</Minimum_Visible_Base_Level>
+		<Enemies>Empire, Rebel, Underworld, Pirates, Hostile, Sarlacc, Hutts, CIS, Republic, CSA, Sith, Warlords, Extremists, Calamari, Hapan, Mandalorians, Consortium, Cartels, Moffs, Junta, Hand, DarkEmpire, Dummy_1, Dummy_2, Dummy_3, Dummy_4</Enemies>
+
+		<Icon_Name>i_button_command_bar_jabba_symbol.tga</Icon_Name>
+		<Alternate_Icon_Name>i_button_command_bar_jabba_symbol.tga</Alternate_Icon_Name>
+		<Ground_Base_Icon_Name>groundbase_icon.tga</Ground_Base_Icon_Name>
+		<Star_Base_Icon_Name>spacestation_icon.tga</Star_Base_Icon_Name>
+		<Ground_Transport_Icon_Name>trooper_icon.tga</Ground_Transport_Icon_Name>
+		<Fleet_Icon_Name>i_icon_fleet.tga</Fleet_Icon_Name>
+		<Ship_Icon_Name>g_fleet.tga</Ship_Icon_Name>
+		<Squadron_Icon_Name>g_squad.tga</Squadron_Icon_Name>
+
+		<Color>255, 128, 0, 255</Color>
+		<No_Colorization_Color>231, 221, 67, 255</No_Colorization_Color>
+		<Display_Font_Color>255, 128, 0, 255</Display_Font_Color>
+		<Big_Fleet_Color>255, 128, 0, 150</Big_Fleet_Color>
+
+		<Credits_Accumulation_Factor>1</Credits_Accumulation_Factor>
+		<Strategic_Map_Music_Event></Strategic_Map_Music_Event>
+		<Hyperspace_Speed_Factor>0.05</Hyperspace_Speed_Factor>
+		<Maintenance_Cost>0.0</Maintenance_Cost>
+
+		<Planet_Icon_Scale>10</Planet_Icon_Scale>
+		<Planet_Icon_Offset>10, 10, -1.1</Planet_Icon_Offset>
+
+		<Selection_Blob_RGBA>255, 128, 0, 255</Selection_Blob_RGBA>
+		<Land_Mode_Selection_Blob_Material_Name>Selection_Rebel_Land</Land_Mode_Selection_Blob_Material_Name>
+		<Space_Mode_Selection_Blob_Material_Name>Selection_Rebel_Space</Space_Mode_Selection_Blob_Material_Name>
+		<Land_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Land_Mode_Garrison_Selection_Blob_Material_Name>
+		<Space_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Space_Mode_Garrison_Selection_Blob_Material_Name>
+
+		<Space_Retreat_Countdown_Seconds>30</Space_Retreat_Countdown_Seconds>
+		<Space_Retreat_Pursue_Max_Speed_Mod_Factor>1</Space_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Space_Retreat_Units_Damaged_Mod_Factor>1.0</Space_Retreat_Units_Damaged_Mod_Factor>
+		<Space_Retreat_Flight_Move_Increment>2000</Space_Retreat_Flight_Move_Increment>
+		<Space_Retreat_Unit_Increment_Wait_Frames>0.25</Space_Retreat_Unit_Increment_Wait_Frames>
+		<Space_Retreat_Off_Map_Dest_Pos>60000, 60000, 0.0</Space_Retreat_Off_Map_Dest_Pos>
+		<Space_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Space_Retreat_Countdown_Color_RGBA>
+		<Space_Retreat_Countdown_Text_ID>TEXT_RETREAT_SPACE_COUNTDOWN</Space_Retreat_Countdown_Text_ID>
+
+		<Space_Retreat_Begin_SFXEvent>UHD_Retreat_Started_Space</Space_Retreat_Begin_SFXEvent>
+		<Space_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Space_Retreat_Enemy_Begin_SFXEvent>
+		<Space_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Space_Retreat_Cancel_SFXEvent>
+		<Space_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Space_Retreat_Not_Allowed_SFXEvent>
+		<Space_Retreat_Not_Allowed_Reason_1_SFXEvent>UHD_Retreat_Interdictor</Space_Retreat_Not_Allowed_Reason_1_SFXEvent>
+		<Space_Forced_Retreat_Due_To_Superweapon>Unit_Victory_DS_Retreat_Rebel_Soldier</Space_Forced_Retreat_Due_To_Superweapon>
+
+		<Land_Retreat_Countdown_Seconds>15</Land_Retreat_Countdown_Seconds>
+		<Land_Retreat_Pursue_Max_Speed_Mod_Factor>1</Land_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Land_Retreat_Units_Damaged_Mod_Factor>2</Land_Retreat_Units_Damaged_Mod_Factor>
+		<Land_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Land_Retreat_Countdown_Color_RGBA>
+		<Land_Retreat_Countdown_Text_ID>TEXT_RETREAT_LAND_COUNTDOWN</Land_Retreat_Countdown_Text_ID>
+
+		<Land_Retreat_Begin_SFXEvent>UHD_Retreat_Started_land</Land_Retreat_Begin_SFXEvent>
+		<Land_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Land_Retreat_Enemy_Begin_SFXEvent>
+		<Land_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Land_Retreat_Cancel_SFXEvent>
+		<Land_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Land_Retreat_Not_Allowed_SFXEvent>
+
+		<SFXEvent_Arrive_From_Hyperspace>Unit_Ship_Hyperspace_Enter</SFXEvent_Arrive_From_Hyperspace>
+		<SFXEvent_Exit_Into_Hyperspace>Unit_Ship_Hyperspace_Exit</SFXEvent_Exit_Into_Hyperspace>
+
+		<Benefits_From_Corruption>No</Benefits_From_Corruption>
+		<SFXEvent_Planet_Corrupted>GUI_Corruption</SFXEvent_Planet_Corrupted>
+		<SFXEvent_Corruption_Removed>EHD_Corruption_Removed</SFXEvent_Corruption_Removed>
+		<Corruption_Galactic_Production_Time_Multipliers>1.0, 1.2</Corruption_Galactic_Production_Time_Multipliers>
+		<Corruption_Galactic_Production_Price_Multipliers>1.0, 0.9</Corruption_Galactic_Production_Price_Multipliers>
+		<Corruption_Tactical_Production_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Time_Multipliers>
+		<Corruption_Tactical_Production_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Price_Multipliers>
+		<Corruption_Tactical_Build_Pad_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Time_Multipliers>
+		<Corruption_Tactical_Build_Pad_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Price_Multipliers>
+		<Easily_Bribed>No</Easily_Bribed>
+
+		<Automatic_Planetary_Corruption_Upgrade_Type>
+			Generic_Intimidation_Corruption_Upgrade,
+			Generic_Piracy_Corruption_Upgrade,
+			Generic_Kidnapping_Corruption_Upgrade,
+			Generic_Bonded_Citizens_Corruption_Upgrade,
+			Generic_Corrupt_Militia_Corruption_Upgrade,
+			Generic_Bribery_Corruption_Upgrade,
+			Generic_Black_Market_Corruption_Upgrade,
+			Generic_Racketeering_Corruption_Upgrade, 
+		</Automatic_Planetary_Corruption_Upgrade_Type>
+
+		<Standalone_Space_Maps_Special_Weapon_A></Standalone_Space_Maps_Special_Weapon_A>
+		<Skirmish_Land_Bomber>Y-Wing_Bombing_Run</Skirmish_Land_Bomber>
+
+		<Bombardment_Shadow_Blob_Material_Name>Bombing_Run_Rebel</Bombardment_Shadow_Blob_Material_Name>
+		<Bombardment_Blob_Size> 300 </Bombardment_Blob_Size>
+		<Bombardment_Required_Orbital_Ships>
+
+		</Bombardment_Required_Orbital_Ships>
+		<Bombardment_Projectile>Proj_Empire_Bombardment_Turbolaser</Bombardment_Projectile>
+		<Bombardment_Number_Of_Salvos> 1 </Bombardment_Number_Of_Salvos>
+		<Bombardment_Shots_Per_Salvo>8</Bombardment_Shots_Per_Salvo>
+		<Bombardment_Shot_Delay> 0.15 </Bombardment_Shot_Delay>
+		<Bombardment_Salvo_Delay> 3 </Bombardment_Salvo_Delay>
+		<Bombardment_Initial_Delay> 10.0 </Bombardment_Initial_Delay>
+	</Faction>
+
+<!-- Imperial Breakaway Factions-->
+	<Faction Name="Moffs">
+		<Text_ID>TEXT_FACTION_MOFFS</Text_ID>
+		<Is_Debug_Switchable_To>Yes</Is_Debug_Switchable_To>
+		<Create_Player_In_Multiplayer_Games>No</Create_Player_In_Multiplayer_Games>
+		<Scatters_From_Crushers>true</Scatters_From_Crushers>
+		<Can_Control_Planets>true</Can_Control_Planets>
+		<Force_Alignment>Neutral</Force_Alignment>
+		<Is_Playable>False</Is_Playable>
+		<Primary_Enemy></Primary_Enemy>
+		<Is_Neutral>No</Is_Neutral>
+
+		<Basic_AI>SkirmishAi</Basic_AI>
+		<Space_Tactical_Unit_Cap>150</Space_Tactical_Unit_Cap>
+		<Minimum_Visible_Base_Level>1</Minimum_Visible_Base_Level>
+		<Enemies>Empire, Rebel, Underworld, Pirates, Hostile, Sarlacc, Hutts, CIS, Republic, CSA, Sith, Warlords, Extremists, Calamari, Hapan, Mandalorians, Consortium, Cartels, BlackSun, Junta, Hand, DarkEmpire, Dummy_1, Dummy_2, Dummy_3, Dummy_4</Enemies>
+
+		<Icon_Name>i_button_command_bar_jabba_symbol.tga</Icon_Name>
+		<Alternate_Icon_Name>i_button_command_bar_jabba_symbol.tga</Alternate_Icon_Name>
+		<Ground_Base_Icon_Name>groundbase_icon.tga</Ground_Base_Icon_Name>
+		<Star_Base_Icon_Name>spacestation_icon.tga</Star_Base_Icon_Name>
+		<Ground_Transport_Icon_Name>trooper_icon.tga</Ground_Transport_Icon_Name>
+		<Fleet_Icon_Name>i_icon_fleet.tga</Fleet_Icon_Name>
+		<Ship_Icon_Name>g_fleet.tga</Ship_Icon_Name>
+		<Squadron_Icon_Name>g_squad.tga</Squadron_Icon_Name>
+		
+		<Color>0,128,128, 255</Color>
+		<No_Colorization_Color>231, 221, 67, 255</No_Colorization_Color>
+		<Display_Font_Color>0,128,0, 255</Display_Font_Color>
+		<Big_Fleet_Color>255, 128, 0, 150</Big_Fleet_Color>
+
+		<Credits_Accumulation_Factor>1</Credits_Accumulation_Factor>
+		<Strategic_Map_Music_Event></Strategic_Map_Music_Event>
+		<Hyperspace_Speed_Factor>0.05</Hyperspace_Speed_Factor>
+		<Maintenance_Cost>0.0</Maintenance_Cost>
+
+		<Planet_Icon_Scale>10</Planet_Icon_Scale>
+		<Planet_Icon_Offset>10, 10, -1.1</Planet_Icon_Offset>
+
+		<Selection_Blob_RGBA>255, 128, 0, 255</Selection_Blob_RGBA>
+		<Land_Mode_Selection_Blob_Material_Name>Selection_Rebel_Land</Land_Mode_Selection_Blob_Material_Name>
+		<Space_Mode_Selection_Blob_Material_Name>Selection_Rebel_Space</Space_Mode_Selection_Blob_Material_Name>
+		<Land_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Land_Mode_Garrison_Selection_Blob_Material_Name>
+		<Space_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Space_Mode_Garrison_Selection_Blob_Material_Name>
+
+		<Space_Retreat_Countdown_Seconds>30</Space_Retreat_Countdown_Seconds>
+		<Space_Retreat_Pursue_Max_Speed_Mod_Factor>1</Space_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Space_Retreat_Units_Damaged_Mod_Factor>1.0</Space_Retreat_Units_Damaged_Mod_Factor>
+		<Space_Retreat_Flight_Move_Increment>2000</Space_Retreat_Flight_Move_Increment>
+		<Space_Retreat_Unit_Increment_Wait_Frames>0.25</Space_Retreat_Unit_Increment_Wait_Frames>
+		<Space_Retreat_Off_Map_Dest_Pos>60000, 60000, 0.0</Space_Retreat_Off_Map_Dest_Pos>
+		<Space_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Space_Retreat_Countdown_Color_RGBA>
+		<Space_Retreat_Countdown_Text_ID>TEXT_RETREAT_SPACE_COUNTDOWN</Space_Retreat_Countdown_Text_ID>
+
+		<Space_Retreat_Begin_SFXEvent>UHD_Retreat_Started_Space</Space_Retreat_Begin_SFXEvent>
+		<Space_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Space_Retreat_Enemy_Begin_SFXEvent>
+		<Space_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Space_Retreat_Cancel_SFXEvent>
+		<Space_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Space_Retreat_Not_Allowed_SFXEvent>
+		<Space_Retreat_Not_Allowed_Reason_1_SFXEvent>UHD_Retreat_Interdictor</Space_Retreat_Not_Allowed_Reason_1_SFXEvent>
+		<Space_Forced_Retreat_Due_To_Superweapon>Unit_Victory_DS_Retreat_Rebel_Soldier</Space_Forced_Retreat_Due_To_Superweapon>
+
+		<Land_Retreat_Countdown_Seconds>15</Land_Retreat_Countdown_Seconds>
+		<Land_Retreat_Pursue_Max_Speed_Mod_Factor>1</Land_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Land_Retreat_Units_Damaged_Mod_Factor>2</Land_Retreat_Units_Damaged_Mod_Factor>
+		<Land_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Land_Retreat_Countdown_Color_RGBA>
+		<Land_Retreat_Countdown_Text_ID>TEXT_RETREAT_LAND_COUNTDOWN</Land_Retreat_Countdown_Text_ID>
+
+		<Land_Retreat_Begin_SFXEvent>UHD_Retreat_Started_land</Land_Retreat_Begin_SFXEvent>
+		<Land_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Land_Retreat_Enemy_Begin_SFXEvent>
+		<Land_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Land_Retreat_Cancel_SFXEvent>
+		<Land_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Land_Retreat_Not_Allowed_SFXEvent>
+
+		<SFXEvent_Arrive_From_Hyperspace>Unit_Ship_Hyperspace_Enter</SFXEvent_Arrive_From_Hyperspace>
+		<SFXEvent_Exit_Into_Hyperspace>Unit_Ship_Hyperspace_Exit</SFXEvent_Exit_Into_Hyperspace>
+
+		<Benefits_From_Corruption>No</Benefits_From_Corruption>
+		<SFXEvent_Planet_Corrupted>GUI_Corruption</SFXEvent_Planet_Corrupted>
+		<SFXEvent_Corruption_Removed>EHD_Corruption_Removed</SFXEvent_Corruption_Removed>
+		<Corruption_Galactic_Production_Time_Multipliers>1.0, 1.2</Corruption_Galactic_Production_Time_Multipliers>
+		<Corruption_Galactic_Production_Price_Multipliers>1.0, 0.9</Corruption_Galactic_Production_Price_Multipliers>
+		<Corruption_Tactical_Production_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Time_Multipliers>
+		<Corruption_Tactical_Production_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Price_Multipliers>
+		<Corruption_Tactical_Build_Pad_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Time_Multipliers>
+		<Corruption_Tactical_Build_Pad_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Price_Multipliers>
+		<Easily_Bribed>No</Easily_Bribed>
+
+		<Automatic_Planetary_Corruption_Upgrade_Type>
+			Generic_Intimidation_Corruption_Upgrade,
+			Generic_Piracy_Corruption_Upgrade,
+			Generic_Kidnapping_Corruption_Upgrade,
+			Generic_Bonded_Citizens_Corruption_Upgrade,
+			Generic_Corrupt_Militia_Corruption_Upgrade,
+			Generic_Bribery_Corruption_Upgrade,
+			Generic_Black_Market_Corruption_Upgrade,
+			Generic_Racketeering_Corruption_Upgrade, 
+		</Automatic_Planetary_Corruption_Upgrade_Type>
+
+		<Standalone_Space_Maps_Special_Weapon_A></Standalone_Space_Maps_Special_Weapon_A>
+		<Skirmish_Land_Bomber>Y-Wing_Bombing_Run</Skirmish_Land_Bomber>
+
+		<Bombardment_Shadow_Blob_Material_Name>Bombing_Run_Rebel</Bombardment_Shadow_Blob_Material_Name>
+		<Bombardment_Blob_Size> 300 </Bombardment_Blob_Size>
+		<Bombardment_Required_Orbital_Ships>
+
+		</Bombardment_Required_Orbital_Ships>
+		<Bombardment_Projectile>Proj_Empire_Bombardment_Turbolaser</Bombardment_Projectile>
+		<Bombardment_Number_Of_Salvos> 1 </Bombardment_Number_Of_Salvos>
+		<Bombardment_Shots_Per_Salvo>8</Bombardment_Shots_Per_Salvo>
+		<Bombardment_Shot_Delay> 0.15 </Bombardment_Shot_Delay>
+		<Bombardment_Salvo_Delay> 3 </Bombardment_Salvo_Delay>
+		<Bombardment_Initial_Delay> 10.0 </Bombardment_Initial_Delay>
+	</Faction>
+
+	<Faction Name="Junta">
+		<Text_ID>TEXT_FACTION_JUNTA</Text_ID>
+		<Is_Debug_Switchable_To>Yes</Is_Debug_Switchable_To>
+		<Create_Player_In_Multiplayer_Games>No</Create_Player_In_Multiplayer_Games>
+		<Scatters_From_Crushers>true</Scatters_From_Crushers>
+		<Can_Control_Planets>true</Can_Control_Planets>
+		<Force_Alignment>Neutral</Force_Alignment>
+		<Is_Playable>False</Is_Playable>
+		<Primary_Enemy></Primary_Enemy>
+		<Is_Neutral>No</Is_Neutral>
+
+		<Basic_AI>SkirmishAi</Basic_AI>
+		<Space_Tactical_Unit_Cap>150</Space_Tactical_Unit_Cap>
+		<Minimum_Visible_Base_Level>1</Minimum_Visible_Base_Level>
+		<Enemies>Empire, Rebel, Underworld, Pirates, Hostile, Sarlacc, Hutts, CIS, Republic, CSA, Sith, Warlords, Extremists, Calamari, Hapan, Mandalorians, Consortium, Cartels, BlackSun, Moffs, Hand, DarkEmpire, Dummy_1, Dummy_2, Dummy_3, Dummy_4</Enemies>
+
+		<Icon_Name>i_button_command_bar_jabba_symbol.tga</Icon_Name>
+		<Alternate_Icon_Name>i_button_command_bar_jabba_symbol.tga</Alternate_Icon_Name>
+		<Ground_Base_Icon_Name>groundbase_icon.tga</Ground_Base_Icon_Name>
+		<Star_Base_Icon_Name>spacestation_icon.tga</Star_Base_Icon_Name>
+		<Ground_Transport_Icon_Name>trooper_icon.tga</Ground_Transport_Icon_Name>
+		<Fleet_Icon_Name>i_icon_fleet.tga</Fleet_Icon_Name>
+		<Ship_Icon_Name>g_fleet.tga</Ship_Icon_Name>
+		<Squadron_Icon_Name>g_squad.tga</Squadron_Icon_Name>
+		
+		<Color>0,128,128, 255</Color>
+		<No_Colorization_Color>231, 221, 67, 255</No_Colorization_Color>
+		<Display_Font_Color>0,128,0, 255</Display_Font_Color>
+		<Big_Fleet_Color>255, 128, 0, 150</Big_Fleet_Color>
+
+		<Credits_Accumulation_Factor>1</Credits_Accumulation_Factor>
+		<Strategic_Map_Music_Event></Strategic_Map_Music_Event>
+		<Hyperspace_Speed_Factor>0.05</Hyperspace_Speed_Factor>
+		<Maintenance_Cost>0.0</Maintenance_Cost>
+
+		<Planet_Icon_Scale>10</Planet_Icon_Scale>
+		<Planet_Icon_Offset>10, 10, -1.1</Planet_Icon_Offset>
+
+		<Selection_Blob_RGBA>255, 128, 0, 255</Selection_Blob_RGBA>
+		<Land_Mode_Selection_Blob_Material_Name>Selection_Rebel_Land</Land_Mode_Selection_Blob_Material_Name>
+		<Space_Mode_Selection_Blob_Material_Name>Selection_Rebel_Space</Space_Mode_Selection_Blob_Material_Name>
+		<Land_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Land_Mode_Garrison_Selection_Blob_Material_Name>
+		<Space_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Space_Mode_Garrison_Selection_Blob_Material_Name>
+
+		<Space_Retreat_Countdown_Seconds>30</Space_Retreat_Countdown_Seconds>
+		<Space_Retreat_Pursue_Max_Speed_Mod_Factor>1</Space_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Space_Retreat_Units_Damaged_Mod_Factor>1.0</Space_Retreat_Units_Damaged_Mod_Factor>
+		<Space_Retreat_Flight_Move_Increment>2000</Space_Retreat_Flight_Move_Increment>
+		<Space_Retreat_Unit_Increment_Wait_Frames>0.25</Space_Retreat_Unit_Increment_Wait_Frames>
+		<Space_Retreat_Off_Map_Dest_Pos>60000, 60000, 0.0</Space_Retreat_Off_Map_Dest_Pos>
+		<Space_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Space_Retreat_Countdown_Color_RGBA>
+		<Space_Retreat_Countdown_Text_ID>TEXT_RETREAT_SPACE_COUNTDOWN</Space_Retreat_Countdown_Text_ID>
+
+		<Space_Retreat_Begin_SFXEvent>UHD_Retreat_Started_Space</Space_Retreat_Begin_SFXEvent>
+		<Space_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Space_Retreat_Enemy_Begin_SFXEvent>
+		<Space_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Space_Retreat_Cancel_SFXEvent>
+		<Space_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Space_Retreat_Not_Allowed_SFXEvent>
+		<Space_Retreat_Not_Allowed_Reason_1_SFXEvent>UHD_Retreat_Interdictor</Space_Retreat_Not_Allowed_Reason_1_SFXEvent>
+		<Space_Forced_Retreat_Due_To_Superweapon>Unit_Victory_DS_Retreat_Rebel_Soldier</Space_Forced_Retreat_Due_To_Superweapon>
+
+		<Land_Retreat_Countdown_Seconds>15</Land_Retreat_Countdown_Seconds>
+		<Land_Retreat_Pursue_Max_Speed_Mod_Factor>1</Land_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Land_Retreat_Units_Damaged_Mod_Factor>2</Land_Retreat_Units_Damaged_Mod_Factor>
+		<Land_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Land_Retreat_Countdown_Color_RGBA>
+		<Land_Retreat_Countdown_Text_ID>TEXT_RETREAT_LAND_COUNTDOWN</Land_Retreat_Countdown_Text_ID>
+
+		<Land_Retreat_Begin_SFXEvent>UHD_Retreat_Started_land</Land_Retreat_Begin_SFXEvent>
+		<Land_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Land_Retreat_Enemy_Begin_SFXEvent>
+		<Land_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Land_Retreat_Cancel_SFXEvent>
+		<Land_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Land_Retreat_Not_Allowed_SFXEvent>
+
+		<SFXEvent_Arrive_From_Hyperspace>Unit_Ship_Hyperspace_Enter</SFXEvent_Arrive_From_Hyperspace>
+		<SFXEvent_Exit_Into_Hyperspace>Unit_Ship_Hyperspace_Exit</SFXEvent_Exit_Into_Hyperspace>
+
+		<Benefits_From_Corruption>No</Benefits_From_Corruption>
+		<SFXEvent_Planet_Corrupted>GUI_Corruption</SFXEvent_Planet_Corrupted>
+		<SFXEvent_Corruption_Removed>EHD_Corruption_Removed</SFXEvent_Corruption_Removed>
+		<Corruption_Galactic_Production_Time_Multipliers>1.0, 1.2</Corruption_Galactic_Production_Time_Multipliers>
+		<Corruption_Galactic_Production_Price_Multipliers>1.0, 0.9</Corruption_Galactic_Production_Price_Multipliers>
+		<Corruption_Tactical_Production_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Time_Multipliers>
+		<Corruption_Tactical_Production_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Price_Multipliers>
+		<Corruption_Tactical_Build_Pad_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Time_Multipliers>
+		<Corruption_Tactical_Build_Pad_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Price_Multipliers>
+		<Easily_Bribed>No</Easily_Bribed>
+
+		<Automatic_Planetary_Corruption_Upgrade_Type>
+			Generic_Intimidation_Corruption_Upgrade,
+			Generic_Piracy_Corruption_Upgrade,
+			Generic_Kidnapping_Corruption_Upgrade,
+			Generic_Bonded_Citizens_Corruption_Upgrade,
+			Generic_Corrupt_Militia_Corruption_Upgrade,
+			Generic_Bribery_Corruption_Upgrade,
+			Generic_Black_Market_Corruption_Upgrade,
+			Generic_Racketeering_Corruption_Upgrade, 
+		</Automatic_Planetary_Corruption_Upgrade_Type>
+
+		<Standalone_Space_Maps_Special_Weapon_A></Standalone_Space_Maps_Special_Weapon_A>
+		<Skirmish_Land_Bomber>Y-Wing_Bombing_Run</Skirmish_Land_Bomber>
+
+		<Bombardment_Shadow_Blob_Material_Name>Bombing_Run_Rebel</Bombardment_Shadow_Blob_Material_Name>
+		<Bombardment_Blob_Size> 300 </Bombardment_Blob_Size>
+		<Bombardment_Required_Orbital_Ships>
+
+		</Bombardment_Required_Orbital_Ships>
+		<Bombardment_Projectile>Proj_Empire_Bombardment_Turbolaser</Bombardment_Projectile>
+		<Bombardment_Number_Of_Salvos> 1 </Bombardment_Number_Of_Salvos>
+		<Bombardment_Shots_Per_Salvo>8</Bombardment_Shots_Per_Salvo>
+		<Bombardment_Shot_Delay> 0.15 </Bombardment_Shot_Delay>
+		<Bombardment_Salvo_Delay> 3 </Bombardment_Salvo_Delay>
+		<Bombardment_Initial_Delay> 10.0 </Bombardment_Initial_Delay>
+	</Faction>
+
+	<Faction Name="Hand">
+		<Text_ID>TEXT_FACTION_HAND</Text_ID>
+		<Is_Debug_Switchable_To>Yes</Is_Debug_Switchable_To>
+		<Create_Player_In_Multiplayer_Games>No</Create_Player_In_Multiplayer_Games>
+		<Scatters_From_Crushers>true</Scatters_From_Crushers>
+		<Can_Control_Planets>true</Can_Control_Planets>
+		<Force_Alignment>Neutral</Force_Alignment>
+		<Is_Playable>False</Is_Playable>
+		<Primary_Enemy></Primary_Enemy>
+		<Is_Neutral>No</Is_Neutral>
+
+		<Basic_AI>SkirmishAi</Basic_AI>
+		<Space_Tactical_Unit_Cap>150</Space_Tactical_Unit_Cap>
+		<Minimum_Visible_Base_Level>1</Minimum_Visible_Base_Level>
+		<Enemies>Empire, Rebel, Underworld, Pirates, Hostile, Sarlacc, Hutts, CIS, Republic, CSA, Sith, Warlords, Extremists, Calamari, Hapan, Mandalorians, Consortium, Cartels, BlackSun, Moffs, Junta, DarkEmpire, Dummy_1, Dummy_2, Dummy_3, Dummy_4</Enemies>
+
+		<Icon_Name>i_button_command_bar_jabba_symbol.tga</Icon_Name>
+		<Alternate_Icon_Name>i_button_command_bar_jabba_symbol.tga</Alternate_Icon_Name>
+		<Ground_Base_Icon_Name>groundbase_icon.tga</Ground_Base_Icon_Name>
+		<Star_Base_Icon_Name>spacestation_icon.tga</Star_Base_Icon_Name>
+		<Ground_Transport_Icon_Name>trooper_icon.tga</Ground_Transport_Icon_Name>
+		<Fleet_Icon_Name>i_icon_fleet.tga</Fleet_Icon_Name>
+		<Ship_Icon_Name>g_fleet.tga</Ship_Icon_Name>
+		<Squadron_Icon_Name>g_squad.tga</Squadron_Icon_Name>
+
+		<Color>0,128,128, 255</Color>
+		<No_Colorization_Color>231, 221, 67, 255</No_Colorization_Color>
+		<Display_Font_Color>0,128,0, 255</Display_Font_Color>
+		<Big_Fleet_Color>255, 128, 0, 150</Big_Fleet_Color>
+
+		<Credits_Accumulation_Factor>1</Credits_Accumulation_Factor>
+		<Strategic_Map_Music_Event></Strategic_Map_Music_Event>
+		<Hyperspace_Speed_Factor>0.05</Hyperspace_Speed_Factor>
+		<Maintenance_Cost>0.0</Maintenance_Cost>
+
+		<Planet_Icon_Scale>10</Planet_Icon_Scale>
+		<Planet_Icon_Offset>10, 10, -1.1</Planet_Icon_Offset>
+
+		<Selection_Blob_RGBA>255, 128, 0, 255</Selection_Blob_RGBA>
+		<Land_Mode_Selection_Blob_Material_Name>Selection_Rebel_Land</Land_Mode_Selection_Blob_Material_Name>
+		<Space_Mode_Selection_Blob_Material_Name>Selection_Rebel_Space</Space_Mode_Selection_Blob_Material_Name>
+		<Land_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Land_Mode_Garrison_Selection_Blob_Material_Name>
+		<Space_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Space_Mode_Garrison_Selection_Blob_Material_Name>
+
+		<Space_Retreat_Countdown_Seconds>30</Space_Retreat_Countdown_Seconds>
+		<Space_Retreat_Pursue_Max_Speed_Mod_Factor>1</Space_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Space_Retreat_Units_Damaged_Mod_Factor>1.0</Space_Retreat_Units_Damaged_Mod_Factor>
+		<Space_Retreat_Flight_Move_Increment>2000</Space_Retreat_Flight_Move_Increment>
+		<Space_Retreat_Unit_Increment_Wait_Frames>0.25</Space_Retreat_Unit_Increment_Wait_Frames>
+		<Space_Retreat_Off_Map_Dest_Pos>60000, 60000, 0.0</Space_Retreat_Off_Map_Dest_Pos>
+		<Space_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Space_Retreat_Countdown_Color_RGBA>
+		<Space_Retreat_Countdown_Text_ID>TEXT_RETREAT_SPACE_COUNTDOWN</Space_Retreat_Countdown_Text_ID>
+
+		<Space_Retreat_Begin_SFXEvent>UHD_Retreat_Started_Space</Space_Retreat_Begin_SFXEvent>
+		<Space_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Space_Retreat_Enemy_Begin_SFXEvent>
+		<Space_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Space_Retreat_Cancel_SFXEvent>
+		<Space_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Space_Retreat_Not_Allowed_SFXEvent>
+		<Space_Retreat_Not_Allowed_Reason_1_SFXEvent>UHD_Retreat_Interdictor</Space_Retreat_Not_Allowed_Reason_1_SFXEvent>
+		<Space_Forced_Retreat_Due_To_Superweapon>Unit_Victory_DS_Retreat_Rebel_Soldier</Space_Forced_Retreat_Due_To_Superweapon>
+
+		<Land_Retreat_Countdown_Seconds>15</Land_Retreat_Countdown_Seconds>
+		<Land_Retreat_Pursue_Max_Speed_Mod_Factor>1</Land_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Land_Retreat_Units_Damaged_Mod_Factor>2</Land_Retreat_Units_Damaged_Mod_Factor>
+		<Land_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Land_Retreat_Countdown_Color_RGBA>
+		<Land_Retreat_Countdown_Text_ID>TEXT_RETREAT_LAND_COUNTDOWN</Land_Retreat_Countdown_Text_ID>
+
+		<Land_Retreat_Begin_SFXEvent>UHD_Retreat_Started_land</Land_Retreat_Begin_SFXEvent>
+		<Land_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Land_Retreat_Enemy_Begin_SFXEvent>
+		<Land_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Land_Retreat_Cancel_SFXEvent>
+		<Land_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Land_Retreat_Not_Allowed_SFXEvent>
+
+		<SFXEvent_Arrive_From_Hyperspace>Unit_Ship_Hyperspace_Enter</SFXEvent_Arrive_From_Hyperspace>
+		<SFXEvent_Exit_Into_Hyperspace>Unit_Ship_Hyperspace_Exit</SFXEvent_Exit_Into_Hyperspace>
+
+		<Benefits_From_Corruption>No</Benefits_From_Corruption>
+		<SFXEvent_Planet_Corrupted>GUI_Corruption</SFXEvent_Planet_Corrupted>
+		<SFXEvent_Corruption_Removed>EHD_Corruption_Removed</SFXEvent_Corruption_Removed>
+		<Corruption_Galactic_Production_Time_Multipliers>1.0, 1.2</Corruption_Galactic_Production_Time_Multipliers>
+		<Corruption_Galactic_Production_Price_Multipliers>1.0, 0.9</Corruption_Galactic_Production_Price_Multipliers>
+		<Corruption_Tactical_Production_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Time_Multipliers>
+		<Corruption_Tactical_Production_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Price_Multipliers>
+		<Corruption_Tactical_Build_Pad_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Time_Multipliers>
+		<Corruption_Tactical_Build_Pad_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Price_Multipliers>
+		<Easily_Bribed>No</Easily_Bribed>
+
+		<Automatic_Planetary_Corruption_Upgrade_Type>
+			Generic_Intimidation_Corruption_Upgrade,
+			Generic_Piracy_Corruption_Upgrade,
+			Generic_Kidnapping_Corruption_Upgrade,
+			Generic_Bonded_Citizens_Corruption_Upgrade,
+			Generic_Corrupt_Militia_Corruption_Upgrade,
+			Generic_Bribery_Corruption_Upgrade,
+			Generic_Black_Market_Corruption_Upgrade,
+			Generic_Racketeering_Corruption_Upgrade, 
+		</Automatic_Planetary_Corruption_Upgrade_Type>
+
+		<Standalone_Space_Maps_Special_Weapon_A></Standalone_Space_Maps_Special_Weapon_A>
+		<Skirmish_Land_Bomber>Y-Wing_Bombing_Run</Skirmish_Land_Bomber>
+
+		<Bombardment_Shadow_Blob_Material_Name>Bombing_Run_Rebel</Bombardment_Shadow_Blob_Material_Name>
+		<Bombardment_Blob_Size> 300 </Bombardment_Blob_Size>
+		<Bombardment_Required_Orbital_Ships>
+
+		</Bombardment_Required_Orbital_Ships>
+		<Bombardment_Projectile>Proj_Empire_Bombardment_Turbolaser</Bombardment_Projectile>
+		<Bombardment_Number_Of_Salvos> 1 </Bombardment_Number_Of_Salvos>
+		<Bombardment_Shots_Per_Salvo>8</Bombardment_Shots_Per_Salvo>
+		<Bombardment_Shot_Delay> 0.15 </Bombardment_Shot_Delay>
+		<Bombardment_Salvo_Delay> 3 </Bombardment_Salvo_Delay>
+		<Bombardment_Initial_Delay> 10.0 </Bombardment_Initial_Delay>
+	</Faction>
+
+	<Faction Name="DarkEmpire">
+		<Text_ID>TEXT_FACTION_DARKEMPIRE</Text_ID>
+		<Is_Debug_Switchable_To>Yes</Is_Debug_Switchable_To>
+		<Create_Player_In_Multiplayer_Games>No</Create_Player_In_Multiplayer_Games>
+		<Scatters_From_Crushers>true</Scatters_From_Crushers>
+		<Can_Control_Planets>true</Can_Control_Planets>
+		<Force_Alignment>Neutral</Force_Alignment>
+		<Is_Playable>False</Is_Playable>
+		<Primary_Enemy></Primary_Enemy>
+		<Is_Neutral>No</Is_Neutral>
+
+		<Basic_AI>SkirmishAi</Basic_AI>
+		<Space_Tactical_Unit_Cap>150</Space_Tactical_Unit_Cap>
+		<Minimum_Visible_Base_Level>1</Minimum_Visible_Base_Level>
+		<Enemies>Empire, Rebel, Underworld, Pirates, Hostile, Sarlacc, Hutts, CIS, Republic, CSA, Sith, Warlords, Extremists, Calamari, Hapan, Mandalorians, Consortium, Cartels, BlackSun, Moffs, Junta, Hand, Dummy_1, Dummy_2, Dummy_3, Dummy_4</Enemies>
+
+		<Icon_Name>i_button_command_bar_jabba_symbol.tga</Icon_Name>
+		<Alternate_Icon_Name>i_button_command_bar_jabba_symbol.tga</Alternate_Icon_Name>
+		<Ground_Base_Icon_Name>groundbase_icon.tga</Ground_Base_Icon_Name>
+		<Star_Base_Icon_Name>spacestation_icon.tga</Star_Base_Icon_Name>
+		<Ground_Transport_Icon_Name>trooper_icon.tga</Ground_Transport_Icon_Name>
+		<Fleet_Icon_Name>i_icon_fleet.tga</Fleet_Icon_Name>
+		<Ship_Icon_Name>g_fleet.tga</Ship_Icon_Name>
+		<Squadron_Icon_Name>g_squad.tga</Squadron_Icon_Name>
+
+		<Color>0,128,128, 255</Color>
+		<No_Colorization_Color>231, 221, 67, 255</No_Colorization_Color>
+		<Display_Font_Color>0,128,0, 255</Display_Font_Color>
+		<Big_Fleet_Color>255, 128, 0, 150</Big_Fleet_Color>
+
+		<Credits_Accumulation_Factor>1</Credits_Accumulation_Factor>
+		<Strategic_Map_Music_Event></Strategic_Map_Music_Event>
+		<Hyperspace_Speed_Factor>0.05</Hyperspace_Speed_Factor>
+		<Maintenance_Cost>0.0</Maintenance_Cost>
+
+		<Planet_Icon_Scale>10</Planet_Icon_Scale>
+		<Planet_Icon_Offset>10, 10, -1.1</Planet_Icon_Offset>
+
+		<Selection_Blob_RGBA>255, 128, 0, 255</Selection_Blob_RGBA>
+		<Land_Mode_Selection_Blob_Material_Name>Selection_Rebel_Land</Land_Mode_Selection_Blob_Material_Name>
+		<Space_Mode_Selection_Blob_Material_Name>Selection_Rebel_Space</Space_Mode_Selection_Blob_Material_Name>
+		<Land_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Land_Mode_Garrison_Selection_Blob_Material_Name>
+		<Space_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Space_Mode_Garrison_Selection_Blob_Material_Name>
+
+		<Space_Retreat_Countdown_Seconds>30</Space_Retreat_Countdown_Seconds>
+		<Space_Retreat_Pursue_Max_Speed_Mod_Factor>1</Space_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Space_Retreat_Units_Damaged_Mod_Factor>1.0</Space_Retreat_Units_Damaged_Mod_Factor>
+		<Space_Retreat_Flight_Move_Increment>2000</Space_Retreat_Flight_Move_Increment>
+		<Space_Retreat_Unit_Increment_Wait_Frames>0.25</Space_Retreat_Unit_Increment_Wait_Frames>
+		<Space_Retreat_Off_Map_Dest_Pos>60000, 60000, 0.0</Space_Retreat_Off_Map_Dest_Pos>
+		<Space_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Space_Retreat_Countdown_Color_RGBA>
+		<Space_Retreat_Countdown_Text_ID>TEXT_RETREAT_SPACE_COUNTDOWN</Space_Retreat_Countdown_Text_ID>
+
+		<Space_Retreat_Begin_SFXEvent>UHD_Retreat_Started_Space</Space_Retreat_Begin_SFXEvent>
+		<Space_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Space_Retreat_Enemy_Begin_SFXEvent>
+		<Space_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Space_Retreat_Cancel_SFXEvent>
+		<Space_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Space_Retreat_Not_Allowed_SFXEvent>
+		<Space_Retreat_Not_Allowed_Reason_1_SFXEvent>UHD_Retreat_Interdictor</Space_Retreat_Not_Allowed_Reason_1_SFXEvent>
+		<Space_Forced_Retreat_Due_To_Superweapon>Unit_Victory_DS_Retreat_Rebel_Soldier</Space_Forced_Retreat_Due_To_Superweapon>
+
+		<Land_Retreat_Countdown_Seconds>15</Land_Retreat_Countdown_Seconds>
+		<Land_Retreat_Pursue_Max_Speed_Mod_Factor>1</Land_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Land_Retreat_Units_Damaged_Mod_Factor>2</Land_Retreat_Units_Damaged_Mod_Factor>
+		<Land_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Land_Retreat_Countdown_Color_RGBA>
+		<Land_Retreat_Countdown_Text_ID>TEXT_RETREAT_LAND_COUNTDOWN</Land_Retreat_Countdown_Text_ID>
+
+		<Land_Retreat_Begin_SFXEvent>UHD_Retreat_Started_land</Land_Retreat_Begin_SFXEvent>
+		<Land_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Land_Retreat_Enemy_Begin_SFXEvent>
+		<Land_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Land_Retreat_Cancel_SFXEvent>
+		<Land_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Land_Retreat_Not_Allowed_SFXEvent>
+
+		<SFXEvent_Arrive_From_Hyperspace>Unit_Ship_Hyperspace_Enter</SFXEvent_Arrive_From_Hyperspace>
+		<SFXEvent_Exit_Into_Hyperspace>Unit_Ship_Hyperspace_Exit</SFXEvent_Exit_Into_Hyperspace>
+
+		<Benefits_From_Corruption>No</Benefits_From_Corruption>
+		<SFXEvent_Planet_Corrupted>GUI_Corruption</SFXEvent_Planet_Corrupted>
+		<SFXEvent_Corruption_Removed>EHD_Corruption_Removed</SFXEvent_Corruption_Removed>
+		<Corruption_Galactic_Production_Time_Multipliers>1.0, 1.2</Corruption_Galactic_Production_Time_Multipliers>
+		<Corruption_Galactic_Production_Price_Multipliers>1.0, 0.9</Corruption_Galactic_Production_Price_Multipliers>
+		<Corruption_Tactical_Production_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Time_Multipliers>
+		<Corruption_Tactical_Production_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Price_Multipliers>
+		<Corruption_Tactical_Build_Pad_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Time_Multipliers>
+		<Corruption_Tactical_Build_Pad_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Price_Multipliers>
+		<Easily_Bribed>No</Easily_Bribed>
+
+		<Automatic_Planetary_Corruption_Upgrade_Type>
+			Generic_Intimidation_Corruption_Upgrade,
+			Generic_Piracy_Corruption_Upgrade,
+			Generic_Kidnapping_Corruption_Upgrade,
+			Generic_Bonded_Citizens_Corruption_Upgrade,
+			Generic_Corrupt_Militia_Corruption_Upgrade,
+			Generic_Bribery_Corruption_Upgrade,
+			Generic_Black_Market_Corruption_Upgrade,
+			Generic_Racketeering_Corruption_Upgrade, 
+		</Automatic_Planetary_Corruption_Upgrade_Type>
+
+		<Standalone_Space_Maps_Special_Weapon_A></Standalone_Space_Maps_Special_Weapon_A>
+		<Skirmish_Land_Bomber>Y-Wing_Bombing_Run</Skirmish_Land_Bomber>
+
+		<Bombardment_Shadow_Blob_Material_Name>Bombing_Run_Rebel</Bombardment_Shadow_Blob_Material_Name>
+		<Bombardment_Blob_Size> 300 </Bombardment_Blob_Size>
+		<Bombardment_Required_Orbital_Ships>
+
+		</Bombardment_Required_Orbital_Ships>
+		<Bombardment_Projectile>Proj_Empire_Bombardment_Turbolaser</Bombardment_Projectile>
+		<Bombardment_Number_Of_Salvos> 1 </Bombardment_Number_Of_Salvos>
+		<Bombardment_Shots_Per_Salvo>8</Bombardment_Shots_Per_Salvo>
+		<Bombardment_Shot_Delay> 0.15 </Bombardment_Shot_Delay>
+		<Bombardment_Salvo_Delay> 3 </Bombardment_Salvo_Delay>
+		<Bombardment_Initial_Delay> 10.0 </Bombardment_Initial_Delay>
+	</Faction>
+
+	<Faction Name="Extremists">
+		<Text_ID>NA</Text_ID>
+		<Is_Debug_Switchable_To>Yes</Is_Debug_Switchable_To>
+		<Create_Player_In_Multiplayer_Games>No</Create_Player_In_Multiplayer_Games>
+		<Scatters_From_Crushers>true</Scatters_From_Crushers>
+		<Can_Control_Planets>true</Can_Control_Planets>
+		<Force_Alignment>Neutral</Force_Alignment>
+		<Is_Playable>False</Is_Playable>
+		<Primary_Enemy></Primary_Enemy>
+		<Is_Neutral>No</Is_Neutral>
+
+		<Basic_AI>SkirmishAi</Basic_AI>
+		<Space_Tactical_Unit_Cap>150</Space_Tactical_Unit_Cap>
+		<Minimum_Visible_Base_Level>1</Minimum_Visible_Base_Level>
+		<Enemies>Empire, Rebel, Underworld, Pirates, Hostile, Sarlacc, Hutts, CIS, Republic, CSA, Sith, Warlords, Calamari, Hapan, Mandalorians, Consortium, Cartels, BlackSun, Moffs, Junta, Hand, DarkEmpire, Dummy_1, Dummy_2, Dummy_3, Dummy_4</Enemies>
+
+		<Icon_Name>i_button_command_bar_jabba_symbol.tga</Icon_Name>
+		<Alternate_Icon_Name>i_button_command_bar_jabba_symbol.tga</Alternate_Icon_Name>
+		<Ground_Base_Icon_Name>groundbase_icon.tga</Ground_Base_Icon_Name>
+		<Star_Base_Icon_Name>spacestation_icon.tga</Star_Base_Icon_Name>
+		<Ground_Transport_Icon_Name>trooper_icon.tga</Ground_Transport_Icon_Name>
+		<Fleet_Icon_Name>i_icon_fleet.tga</Fleet_Icon_Name>
+		<Ship_Icon_Name>g_fleet.tga</Ship_Icon_Name>
+		<Squadron_Icon_Name>g_squad.tga</Squadron_Icon_Name>
+
+		<Color>0,128,128, 255</Color>
+		<No_Colorization_Color>231, 221, 67, 255</No_Colorization_Color>
+		<Display_Font_Color>0,128,0, 255</Display_Font_Color>
+		<Big_Fleet_Color>255, 128, 0, 150</Big_Fleet_Color>
+
+		<Credits_Accumulation_Factor>1</Credits_Accumulation_Factor>
+		<Strategic_Map_Music_Event></Strategic_Map_Music_Event>
+		<Hyperspace_Speed_Factor>0.05</Hyperspace_Speed_Factor>
+		<Maintenance_Cost>0.0</Maintenance_Cost>
+
+		<Planet_Icon_Scale>10</Planet_Icon_Scale>
+		<Planet_Icon_Offset>10, 10, -1.1</Planet_Icon_Offset>
+
+		<Selection_Blob_RGBA>255, 128, 0, 255</Selection_Blob_RGBA>
+		<Land_Mode_Selection_Blob_Material_Name>Selection_Rebel_Land</Land_Mode_Selection_Blob_Material_Name>
+		<Space_Mode_Selection_Blob_Material_Name>Selection_Rebel_Space</Space_Mode_Selection_Blob_Material_Name>
+		<Land_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Land_Mode_Garrison_Selection_Blob_Material_Name>
+		<Space_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Space_Mode_Garrison_Selection_Blob_Material_Name>
+
+		<Space_Retreat_Countdown_Seconds>30</Space_Retreat_Countdown_Seconds>
+		<Space_Retreat_Pursue_Max_Speed_Mod_Factor>1</Space_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Space_Retreat_Units_Damaged_Mod_Factor>1.0</Space_Retreat_Units_Damaged_Mod_Factor>
+		<Space_Retreat_Flight_Move_Increment>2000</Space_Retreat_Flight_Move_Increment>
+		<Space_Retreat_Unit_Increment_Wait_Frames>0.25</Space_Retreat_Unit_Increment_Wait_Frames>
+		<Space_Retreat_Off_Map_Dest_Pos>60000, 60000, 0.0</Space_Retreat_Off_Map_Dest_Pos>
+		<Space_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Space_Retreat_Countdown_Color_RGBA>
+		<Space_Retreat_Countdown_Text_ID>TEXT_RETREAT_SPACE_COUNTDOWN</Space_Retreat_Countdown_Text_ID>
+
+		<Space_Retreat_Begin_SFXEvent>UHD_Retreat_Started_Space</Space_Retreat_Begin_SFXEvent>
+		<Space_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Space_Retreat_Enemy_Begin_SFXEvent>
+		<Space_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Space_Retreat_Cancel_SFXEvent>
+		<Space_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Space_Retreat_Not_Allowed_SFXEvent>
+		<Space_Retreat_Not_Allowed_Reason_1_SFXEvent>UHD_Retreat_Interdictor</Space_Retreat_Not_Allowed_Reason_1_SFXEvent>
+		<Space_Forced_Retreat_Due_To_Superweapon>Unit_Victory_DS_Retreat_Rebel_Soldier</Space_Forced_Retreat_Due_To_Superweapon>
+
+		<Land_Retreat_Countdown_Seconds>15</Land_Retreat_Countdown_Seconds>
+		<Land_Retreat_Pursue_Max_Speed_Mod_Factor>1</Land_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Land_Retreat_Units_Damaged_Mod_Factor>2</Land_Retreat_Units_Damaged_Mod_Factor>
+		<Land_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Land_Retreat_Countdown_Color_RGBA>
+		<Land_Retreat_Countdown_Text_ID>TEXT_RETREAT_LAND_COUNTDOWN</Land_Retreat_Countdown_Text_ID>
+
+		<Land_Retreat_Begin_SFXEvent>UHD_Retreat_Started_land</Land_Retreat_Begin_SFXEvent>
+		<Land_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Land_Retreat_Enemy_Begin_SFXEvent>
+		<Land_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Land_Retreat_Cancel_SFXEvent>
+		<Land_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Land_Retreat_Not_Allowed_SFXEvent>
+
+		<SFXEvent_Arrive_From_Hyperspace>Unit_Ship_Hyperspace_Enter</SFXEvent_Arrive_From_Hyperspace>
+		<SFXEvent_Exit_Into_Hyperspace>Unit_Ship_Hyperspace_Exit</SFXEvent_Exit_Into_Hyperspace>
+
+		<Benefits_From_Corruption>No</Benefits_From_Corruption>
+		<SFXEvent_Planet_Corrupted>GUI_Corruption</SFXEvent_Planet_Corrupted>
+		<SFXEvent_Corruption_Removed>EHD_Corruption_Removed</SFXEvent_Corruption_Removed>
+		<Corruption_Galactic_Production_Time_Multipliers>1.0, 1.2</Corruption_Galactic_Production_Time_Multipliers>
+		<Corruption_Galactic_Production_Price_Multipliers>1.0, 0.9</Corruption_Galactic_Production_Price_Multipliers>
+		<Corruption_Tactical_Production_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Time_Multipliers>
+		<Corruption_Tactical_Production_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Price_Multipliers>
+		<Corruption_Tactical_Build_Pad_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Time_Multipliers>
+		<Corruption_Tactical_Build_Pad_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Price_Multipliers>
+		<Easily_Bribed>No</Easily_Bribed>
+
+		<Automatic_Planetary_Corruption_Upgrade_Type>
+			Generic_Intimidation_Corruption_Upgrade,
+			Generic_Piracy_Corruption_Upgrade,
+			Generic_Kidnapping_Corruption_Upgrade,
+			Generic_Bonded_Citizens_Corruption_Upgrade,
+			Generic_Corrupt_Militia_Corruption_Upgrade,
+			Generic_Bribery_Corruption_Upgrade,
+			Generic_Black_Market_Corruption_Upgrade,
+			Generic_Racketeering_Corruption_Upgrade, 
+		</Automatic_Planetary_Corruption_Upgrade_Type>
+
+		<Standalone_Space_Maps_Special_Weapon_A></Standalone_Space_Maps_Special_Weapon_A>
+		<Skirmish_Land_Bomber>Y-Wing_Bombing_Run</Skirmish_Land_Bomber>
+
+		<Bombardment_Shadow_Blob_Material_Name>Bombing_Run_Rebel</Bombardment_Shadow_Blob_Material_Name>
+		<Bombardment_Blob_Size> 300 </Bombardment_Blob_Size>
+		<Bombardment_Required_Orbital_Ships>
+
+		</Bombardment_Required_Orbital_Ships>
+		<Bombardment_Projectile>Proj_Empire_Bombardment_Turbolaser</Bombardment_Projectile>
+		<Bombardment_Number_Of_Salvos> 1 </Bombardment_Number_Of_Salvos>
+		<Bombardment_Shots_Per_Salvo>8</Bombardment_Shots_Per_Salvo>
+		<Bombardment_Shot_Delay> 0.15 </Bombardment_Shot_Delay>
+		<Bombardment_Salvo_Delay> 3 </Bombardment_Salvo_Delay>
+		<Bombardment_Initial_Delay> 10.0 </Bombardment_Initial_Delay>
+	</Faction>
+
+	<Faction Name="Calamari">
+		<Text_ID>NA</Text_ID>
+		<Is_Debug_Switchable_To>Yes</Is_Debug_Switchable_To>
+		<Create_Player_In_Multiplayer_Games>No</Create_Player_In_Multiplayer_Games>
+		<Scatters_From_Crushers>true</Scatters_From_Crushers>
+		<Can_Control_Planets>true</Can_Control_Planets>
+		<Force_Alignment>Neutral</Force_Alignment>
+		<Is_Playable>False</Is_Playable>
+		<Primary_Enemy></Primary_Enemy>
+		<Is_Neutral>No</Is_Neutral>
+
+		<Basic_AI>SkirmishAi</Basic_AI>
+		<Space_Tactical_Unit_Cap>150</Space_Tactical_Unit_Cap>
+		<Minimum_Visible_Base_Level>1</Minimum_Visible_Base_Level>
+		<Enemies>Empire, Rebel, Underworld, Pirates, Hostile, Sarlacc, Hutts, CIS, Republic, CSA, Sith, Warlords, Extremists, Hapan, Mandalorians, Consortium, Cartels, BlackSun, Moffs, Junta, Hand, DarkEmpire, Dummy_1, Dummy_2, Dummy_3, Dummy_4</Enemies>
+
+		<Icon_Name>i_button_command_bar_jabba_symbol.tga</Icon_Name>
+		<Alternate_Icon_Name>i_button_command_bar_jabba_symbol.tga</Alternate_Icon_Name>
+		<Ground_Base_Icon_Name>groundbase_icon.tga</Ground_Base_Icon_Name>
+		<Star_Base_Icon_Name>spacestation_icon.tga</Star_Base_Icon_Name>
+		<Ground_Transport_Icon_Name>trooper_icon.tga</Ground_Transport_Icon_Name>
+		<Fleet_Icon_Name>i_icon_fleet.tga</Fleet_Icon_Name>
+		<Ship_Icon_Name>g_fleet.tga</Ship_Icon_Name>
+		<Squadron_Icon_Name>g_squad.tga</Squadron_Icon_Name>
+
+		<Color>0,128,128, 255</Color>
+		<No_Colorization_Color>231, 221, 67, 255</No_Colorization_Color>
+		<Display_Font_Color>0,128,0, 255</Display_Font_Color>
+		<Big_Fleet_Color>255, 128, 0, 150</Big_Fleet_Color>
+
+		<Credits_Accumulation_Factor>1</Credits_Accumulation_Factor>
+		<Strategic_Map_Music_Event></Strategic_Map_Music_Event>
+		<Hyperspace_Speed_Factor>0.05</Hyperspace_Speed_Factor>
+		<Maintenance_Cost>0.0</Maintenance_Cost>
+
+		<Planet_Icon_Scale>10</Planet_Icon_Scale>
+		<Planet_Icon_Offset>10, 10, -1.1</Planet_Icon_Offset>
+
+		<Selection_Blob_RGBA>255, 128, 0, 255</Selection_Blob_RGBA>
+		<Land_Mode_Selection_Blob_Material_Name>Selection_Rebel_Land</Land_Mode_Selection_Blob_Material_Name>
+		<Space_Mode_Selection_Blob_Material_Name>Selection_Rebel_Space</Space_Mode_Selection_Blob_Material_Name>
+		<Land_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Land_Mode_Garrison_Selection_Blob_Material_Name>
+		<Space_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Space_Mode_Garrison_Selection_Blob_Material_Name>
+
+		<Space_Retreat_Countdown_Seconds>30</Space_Retreat_Countdown_Seconds>
+		<Space_Retreat_Pursue_Max_Speed_Mod_Factor>1</Space_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Space_Retreat_Units_Damaged_Mod_Factor>1.0</Space_Retreat_Units_Damaged_Mod_Factor>
+		<Space_Retreat_Flight_Move_Increment>2000</Space_Retreat_Flight_Move_Increment>
+		<Space_Retreat_Unit_Increment_Wait_Frames>0.25</Space_Retreat_Unit_Increment_Wait_Frames>
+		<Space_Retreat_Off_Map_Dest_Pos>60000, 60000, 0.0</Space_Retreat_Off_Map_Dest_Pos>
+		<Space_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Space_Retreat_Countdown_Color_RGBA>
+		<Space_Retreat_Countdown_Text_ID>TEXT_RETREAT_SPACE_COUNTDOWN</Space_Retreat_Countdown_Text_ID>
+
+		<Space_Retreat_Begin_SFXEvent>UHD_Retreat_Started_Space</Space_Retreat_Begin_SFXEvent>
+		<Space_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Space_Retreat_Enemy_Begin_SFXEvent>
+		<Space_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Space_Retreat_Cancel_SFXEvent>
+		<Space_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Space_Retreat_Not_Allowed_SFXEvent>
+		<Space_Retreat_Not_Allowed_Reason_1_SFXEvent>UHD_Retreat_Interdictor</Space_Retreat_Not_Allowed_Reason_1_SFXEvent>
+		<Space_Forced_Retreat_Due_To_Superweapon>Unit_Victory_DS_Retreat_Rebel_Soldier</Space_Forced_Retreat_Due_To_Superweapon>
+
+		<Land_Retreat_Countdown_Seconds>15</Land_Retreat_Countdown_Seconds>
+		<Land_Retreat_Pursue_Max_Speed_Mod_Factor>1</Land_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Land_Retreat_Units_Damaged_Mod_Factor>2</Land_Retreat_Units_Damaged_Mod_Factor>
+		<Land_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Land_Retreat_Countdown_Color_RGBA>
+		<Land_Retreat_Countdown_Text_ID>TEXT_RETREAT_LAND_COUNTDOWN</Land_Retreat_Countdown_Text_ID>
+
+		<Land_Retreat_Begin_SFXEvent>UHD_Retreat_Started_land</Land_Retreat_Begin_SFXEvent>
+		<Land_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Land_Retreat_Enemy_Begin_SFXEvent>
+		<Land_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Land_Retreat_Cancel_SFXEvent>
+		<Land_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Land_Retreat_Not_Allowed_SFXEvent>
+
+		<SFXEvent_Arrive_From_Hyperspace>Unit_Ship_Hyperspace_Enter</SFXEvent_Arrive_From_Hyperspace>
+		<SFXEvent_Exit_Into_Hyperspace>Unit_Ship_Hyperspace_Exit</SFXEvent_Exit_Into_Hyperspace>
+
+		<Benefits_From_Corruption>No</Benefits_From_Corruption>
+		<SFXEvent_Planet_Corrupted>GUI_Corruption</SFXEvent_Planet_Corrupted>
+		<SFXEvent_Corruption_Removed>EHD_Corruption_Removed</SFXEvent_Corruption_Removed>
+		<Corruption_Galactic_Production_Time_Multipliers>1.0, 1.2</Corruption_Galactic_Production_Time_Multipliers>
+		<Corruption_Galactic_Production_Price_Multipliers>1.0, 0.9</Corruption_Galactic_Production_Price_Multipliers>
+		<Corruption_Tactical_Production_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Time_Multipliers>
+		<Corruption_Tactical_Production_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Price_Multipliers>
+		<Corruption_Tactical_Build_Pad_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Time_Multipliers>
+		<Corruption_Tactical_Build_Pad_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Price_Multipliers>
+		<Easily_Bribed>No</Easily_Bribed>
+
+		<Automatic_Planetary_Corruption_Upgrade_Type>
+			Generic_Intimidation_Corruption_Upgrade,
+			Generic_Piracy_Corruption_Upgrade,
+			Generic_Kidnapping_Corruption_Upgrade,
+			Generic_Bonded_Citizens_Corruption_Upgrade,
+			Generic_Corrupt_Militia_Corruption_Upgrade,
+			Generic_Bribery_Corruption_Upgrade,
+			Generic_Black_Market_Corruption_Upgrade,
+			Generic_Racketeering_Corruption_Upgrade, 
+		</Automatic_Planetary_Corruption_Upgrade_Type>
+
+		<Standalone_Space_Maps_Special_Weapon_A></Standalone_Space_Maps_Special_Weapon_A>
+		<Skirmish_Land_Bomber>Y-Wing_Bombing_Run</Skirmish_Land_Bomber>
+
+		<Bombardment_Shadow_Blob_Material_Name>Bombing_Run_Rebel</Bombardment_Shadow_Blob_Material_Name>
+		<Bombardment_Blob_Size> 300 </Bombardment_Blob_Size>
+		<Bombardment_Required_Orbital_Ships>
+
+		</Bombardment_Required_Orbital_Ships>
+		<Bombardment_Projectile>Proj_Empire_Bombardment_Turbolaser</Bombardment_Projectile>
+		<Bombardment_Number_Of_Salvos> 1 </Bombardment_Number_Of_Salvos>
+		<Bombardment_Shots_Per_Salvo>8</Bombardment_Shots_Per_Salvo>
+		<Bombardment_Shot_Delay> 0.15 </Bombardment_Shot_Delay>
+		<Bombardment_Salvo_Delay> 3 </Bombardment_Salvo_Delay>
+		<Bombardment_Initial_Delay> 10.0 </Bombardment_Initial_Delay>
+	</Faction>
+
+	<Faction Name="Dummy_4">
+		<Text_ID>NA</Text_ID>
+		<Is_Debug_Switchable_To>No</Is_Debug_Switchable_To>
+		<Create_Player_In_Multiplayer_Games>No</Create_Player_In_Multiplayer_Games>
+		<Scatters_From_Crushers>true</Scatters_From_Crushers>
+		<Can_Control_Planets>true</Can_Control_Planets>
+		<Force_Alignment>Neutral</Force_Alignment>
+		<Is_Playable>true</Is_Playable>
+		<Primary_Enemy></Primary_Enemy>
+		<Is_Neutral>No</Is_Neutral>
+
+		<Basic_AI>SkirmishAi</Basic_AI>
+		<Space_Tactical_Unit_Cap>150</Space_Tactical_Unit_Cap>
+		<Minimum_Visible_Base_Level>1</Minimum_Visible_Base_Level>
+		<Enemies>Empire, Rebel, Underworld, Pirates, Hostile, Sarlacc, Hutts, CIS, Republic, CSA, Sith, Warlords, Extremists, Calamari, Hapan, Mandalorians, Consortium, Cartels, BlackSun, Moffs, Junta, Hand, DarkEmpire, Dummy_1, Dummy_2, Dummy_3</Enemies>
+
+		<Icon_Name>i_button_command_bar_jabba_symbol.tga</Icon_Name>
+		<Alternate_Icon_Name>i_button_command_bar_jabba_symbol.tga</Alternate_Icon_Name>
+		<Ground_Base_Icon_Name>groundbase_icon.tga</Ground_Base_Icon_Name>
+		<Star_Base_Icon_Name>spacestation_icon.tga</Star_Base_Icon_Name>
+		<Ground_Transport_Icon_Name>trooper_icon.tga</Ground_Transport_Icon_Name>
+		<Fleet_Icon_Name>i_icon_fleet.tga</Fleet_Icon_Name>
+		<Ship_Icon_Name>g_fleet.tga</Ship_Icon_Name>
+		<Squadron_Icon_Name>g_squad.tga</Squadron_Icon_Name>
+
+		<Color>0,128,128, 255</Color>
+		<No_Colorization_Color>231, 221, 67, 255</No_Colorization_Color>
+		<Display_Font_Color>0,128,0, 255</Display_Font_Color>
+		<Big_Fleet_Color>255, 128, 0, 150</Big_Fleet_Color>
+
+		<Credits_Accumulation_Factor>1</Credits_Accumulation_Factor>
+		<Strategic_Map_Music_Event></Strategic_Map_Music_Event>
+		<Hyperspace_Speed_Factor>0.05</Hyperspace_Speed_Factor>
+		<Maintenance_Cost>0.0</Maintenance_Cost>
+
+		<Planet_Icon_Scale>10</Planet_Icon_Scale>
+		<Planet_Icon_Offset>10, 10, -1.1</Planet_Icon_Offset>
+
+		<Selection_Blob_RGBA>255, 128, 0, 255</Selection_Blob_RGBA>
+		<Land_Mode_Selection_Blob_Material_Name>Selection_Rebel_Land</Land_Mode_Selection_Blob_Material_Name>
+		<Space_Mode_Selection_Blob_Material_Name>Selection_Rebel_Space</Space_Mode_Selection_Blob_Material_Name>
+		<Land_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Land_Mode_Garrison_Selection_Blob_Material_Name>
+		<Space_Mode_Garrison_Selection_Blob_Material_Name>Selection_Garrison_Land</Space_Mode_Garrison_Selection_Blob_Material_Name>
+
+		<Space_Retreat_Countdown_Seconds>30</Space_Retreat_Countdown_Seconds>
+		<Space_Retreat_Pursue_Max_Speed_Mod_Factor>1</Space_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Space_Retreat_Units_Damaged_Mod_Factor>1.0</Space_Retreat_Units_Damaged_Mod_Factor>
+		<Space_Retreat_Flight_Move_Increment>2000</Space_Retreat_Flight_Move_Increment>
+		<Space_Retreat_Unit_Increment_Wait_Frames>0.25</Space_Retreat_Unit_Increment_Wait_Frames>
+		<Space_Retreat_Off_Map_Dest_Pos>60000, 60000, 0.0</Space_Retreat_Off_Map_Dest_Pos>
+		<Space_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Space_Retreat_Countdown_Color_RGBA>
+		<Space_Retreat_Countdown_Text_ID>TEXT_RETREAT_SPACE_COUNTDOWN</Space_Retreat_Countdown_Text_ID>
+
+		<Space_Retreat_Begin_SFXEvent>UHD_Retreat_Started_Space</Space_Retreat_Begin_SFXEvent>
+		<Space_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Space_Retreat_Enemy_Begin_SFXEvent>
+		<Space_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Space_Retreat_Cancel_SFXEvent>
+		<Space_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Space_Retreat_Not_Allowed_SFXEvent>
+		<Space_Retreat_Not_Allowed_Reason_1_SFXEvent>UHD_Retreat_Interdictor</Space_Retreat_Not_Allowed_Reason_1_SFXEvent>
+		<Space_Forced_Retreat_Due_To_Superweapon>Unit_Victory_DS_Retreat_Rebel_Soldier</Space_Forced_Retreat_Due_To_Superweapon>
+
+		<Land_Retreat_Countdown_Seconds>15</Land_Retreat_Countdown_Seconds>
+		<Land_Retreat_Pursue_Max_Speed_Mod_Factor>1</Land_Retreat_Pursue_Max_Speed_Mod_Factor>
+		<Land_Retreat_Units_Damaged_Mod_Factor>2</Land_Retreat_Units_Damaged_Mod_Factor>
+		<Land_Retreat_Countdown_Color_RGBA>255, 255, 255, 255</Land_Retreat_Countdown_Color_RGBA>
+		<Land_Retreat_Countdown_Text_ID>TEXT_RETREAT_LAND_COUNTDOWN</Land_Retreat_Countdown_Text_ID>
+
+		<Land_Retreat_Begin_SFXEvent>UHD_Retreat_Started_land</Land_Retreat_Begin_SFXEvent>
+		<Land_Retreat_Enemy_Begin_SFXEvent>Unit_Enemy_Retreat_Rebel_Soldier</Land_Retreat_Enemy_Begin_SFXEvent>
+		<Land_Retreat_Cancel_SFXEvent>UHD_Retreat_Cancelled</Land_Retreat_Cancel_SFXEvent>
+		<Land_Retreat_Not_Allowed_SFXEvent>UHD_Retreat_Not_Allowed</Land_Retreat_Not_Allowed_SFXEvent>
+
+		<SFXEvent_Arrive_From_Hyperspace>Unit_Ship_Hyperspace_Enter</SFXEvent_Arrive_From_Hyperspace>
+		<SFXEvent_Exit_Into_Hyperspace>Unit_Ship_Hyperspace_Exit</SFXEvent_Exit_Into_Hyperspace>
+
+		<Benefits_From_Corruption>No</Benefits_From_Corruption>
+		<SFXEvent_Planet_Corrupted>GUI_Corruption</SFXEvent_Planet_Corrupted>
+		<SFXEvent_Corruption_Removed>EHD_Corruption_Removed</SFXEvent_Corruption_Removed>
+		<Corruption_Galactic_Production_Time_Multipliers>1.0, 1.2</Corruption_Galactic_Production_Time_Multipliers>
+		<Corruption_Galactic_Production_Price_Multipliers>1.0, 0.9</Corruption_Galactic_Production_Price_Multipliers>
+		<Corruption_Tactical_Production_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Time_Multipliers>
+		<Corruption_Tactical_Production_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Production_Price_Multipliers>
+		<Corruption_Tactical_Build_Pad_Time_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Time_Multipliers>
+		<Corruption_Tactical_Build_Pad_Price_Multipliers>1.0, 1.0</Corruption_Tactical_Build_Pad_Price_Multipliers>
+		<Easily_Bribed>No</Easily_Bribed>
+
+		<Automatic_Planetary_Corruption_Upgrade_Type>
+			Generic_Intimidation_Corruption_Upgrade,
+			Generic_Piracy_Corruption_Upgrade,
+			Generic_Kidnapping_Corruption_Upgrade,
+			Generic_Bonded_Citizens_Corruption_Upgrade,
+			Generic_Corrupt_Militia_Corruption_Upgrade,
+			Generic_Bribery_Corruption_Upgrade,
+			Generic_Black_Market_Corruption_Upgrade,
+			Generic_Racketeering_Corruption_Upgrade, 
+		</Automatic_Planetary_Corruption_Upgrade_Type>
+
+		<Standalone_Space_Maps_Special_Weapon_A></Standalone_Space_Maps_Special_Weapon_A>
+		<Skirmish_Land_Bomber>Y-Wing_Bombing_Run</Skirmish_Land_Bomber>
+
+		<Bombardment_Shadow_Blob_Material_Name>Bombing_Run_Rebel</Bombardment_Shadow_Blob_Material_Name>
+		<Bombardment_Blob_Size> 300 </Bombardment_Blob_Size>
+		<Bombardment_Required_Orbital_Ships>
+
+		</Bombardment_Required_Orbital_Ships>
+		<Bombardment_Projectile>Proj_Empire_Bombardment_Turbolaser</Bombardment_Projectile>
+		<Bombardment_Number_Of_Salvos> 1 </Bombardment_Number_Of_Salvos>
+		<Bombardment_Shots_Per_Salvo>8</Bombardment_Shots_Per_Salvo>
+		<Bombardment_Shot_Delay> 0.15 </Bombardment_Shot_Delay>
+		<Bombardment_Salvo_Delay> 3 </Bombardment_Salvo_Delay>
+		<Bombardment_Initial_Delay> 10.0 </Bombardment_Initial_Delay>
+	</Faction>
+
+</Factions>
