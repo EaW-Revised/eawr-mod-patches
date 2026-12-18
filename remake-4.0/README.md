@@ -20,6 +20,9 @@ The unit filter buttons become a per-player view in Revised (no pause, no unit l
 filter). It also adds two missing multiplayer plot files, fixes a missing brace in the Rebel unit table, and adds
 three script functions without which the AI built nothing on asteroids. Large ships guard and follow closer: `Space_Guard_Range` 2000 -> 750 in GameConstants.xml (stock
 Forces of Corruption's value; the owner may adjust it there).
+The multiplayer lobbies show eight player rows instead of three: `Guidialogs.rc` (the Holdout submod's copy) has rows 4-8
+of `IDD_LAN_STAGING_DIALOG` and `IDD_INTERNET_STAGING_DIALOG` uncommented (name, faction, color, team, accept, and the
+status icons of the internet lobby; the mods ship them commented out).
 
 ## Install
 

@@ -12,7 +12,9 @@ Beside the filter block appended to the filter scripts, three data fixes the per
   - PGBase.lua: the newest submod's copy, which the chain loads, gets the three count functions that only the older
     submod's copy has. That submod's asteroid build evaluation calls one of them, and the AI built nothing on
     asteroids without it (#10503);
-  - GameConstants.xml: the winning copy with Space_Guard_Range 2000 -> 750, stock's value (#10815)."""
+  - GameConstants.xml: the winning copy with Space_Guard_Range 2000 -> 750, stock's value (#10815);
+  - Guidialogs.rc: the Holdout submod's copy with the player rows 4-8 of the LAN and the internet lobby uncommented (the
+    mods ship them commented out, so the lobbies show three rows)."""
 import argparse, hashlib, re, shutil, sys
 from pathlib import Path
 
@@ -29,7 +31,7 @@ def chain_files(*parts):
     for mod in CHAIN:
         folder = WORKSHOP / mod
         for part in parts:
-            folder = next((p for p in folder.iterdir() if p.name.lower() == part), folder / part)
+            folder = next((p for p in folder.iterdir() if p.name.lower() == part), folder / part) if folder.is_dir() else folder / part
         found.update(lower_map(folder))
     return found
 
@@ -134,6 +136,44 @@ def shorten_guard_range(out):
     print(f"{path.name:32s} Space_Guard_Range {GUARD_RANGE_OLD.decode()} -> {GUARD_RANGE_NEW.decode()}"
           f" (from {'the patch' if own else path.parent.parent.parent.name})")
 
+LOBBY_ROW_IDS = re.compile(rb"IDC_(?:PLAYER_(?:NAME|FACTION|COLOR|TEAM)|ACCEPT_PLAYER|STATUS_PLAYER)_[4-8]\b")
+LOBBY_DIALOGS = {b"IDD_LAN_STAGING_DIALOG": 25, b"IDD_INTERNET_STAGING_DIALOG": 30}   # dialog -> commented row controls (the internet one also has the status icons)
+LOBBY_ROW_KINDS = (b"COMBOBOX", b"CONTROL", b"LTEXT", b"RTEXT", b"CTEXT", b"PUSHBUTTON", b"EDITTEXT", b"DEFPUSHBUTTON", b"GROUPBOX")
+
+def restore_lobby_rows(out):
+    """Guidialogs.rc with the multiplayer lobby's player rows 4-8 live again. The Remake mods ship the name, faction,
+    color, team and accept controls of those rows commented out, so the lobby shows three rows. Only the controls of
+    rows 4-8 are uncommented (// and one space removed, continuation lines too); every other byte stays. Starts from
+    the chain's winner (the Holdout submod's copy), never from the patch's own copy."""
+    folder = out / "Data" / "Resources" / "Guidialog"
+    path = chain_files("data", "resources", "guidialog")["guidialogs.rc"]   # always the mods' own, so a rebuild is repeatable
+    lines = path.read_bytes().split(b"\n")
+    restored, live, inside, per_dialog = 0, False, None, {}
+    for i, line in enumerate(lines):
+        bare = line.rstrip(b"\r")
+        head = re.match(rb"^(IDD_\w+)\s+DIALOGEX\b", bare)
+        if head:
+            inside = head.group(1) if head.group(1) in LOBBY_DIALOGS else None
+        if inside is None:
+            continue
+        match = re.match(rb"^(\s*)// (\s*)(\S.*)$", bare)
+        if match and match.group(2) == b"" and match.group(3).split(None, 1)[0] in LOBBY_ROW_KINDS:
+            live = bool(LOBBY_ROW_IDS.search(match.group(3)))   # a control line starts here
+            if live:
+                lines[i] = match.group(1) + match.group(3) + line[len(bare):]
+                restored += 1
+                per_dialog[inside] = per_dialog.get(inside, 0) + 1
+        elif live and bare.lstrip().startswith(b"//"):          # its continuation line
+            lines[i] = re.sub(rb"^(\s*)// ?", rb"\1", bare, count=1) + line[len(bare):]
+        else:
+            live = False
+    if per_dialog != LOBBY_DIALOGS:
+        sys.exit(f"{path}: expected commented lobby row controls {LOBBY_DIALOGS} (5 rows x name, faction, color, team, accept"
+                 f"{', status' if len(LOBBY_DIALOGS) > 1 else ''}), found {per_dialog}")
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / "Guidialogs.rc").write_bytes(b"\n".join(lines))
+    print(f"{path.name:32s} lobby player rows 4-8 restored in {len(per_dialog)} dialogs ({restored} controls, from {path.parents[3].name})")
+
 def without_tray_block(data):
     """A script of an already built patch without the appended filter block, so that a rebuild adds it once."""
     found = re.search(rb"(?m)^-- -{20,}\r?\n-- EAWR build-tray filter", data)
@@ -177,6 +217,7 @@ def main():
     fix_rebel_table(out)
     add_library_functions(out)
     shorten_guard_range(out)
+    restore_lobby_rows(out)
     info = out / "modinfo.json"
     info.write_text('{\n  "name": "EAWR Remake 4.0 Patch",\n  "description": "Fixes for revised for Remake 4.0; the unit filters are a per-player view (EawrTray): no pause, no unit locks, co-op partners keep their own filter."\n}\n', encoding="utf-8")
 
