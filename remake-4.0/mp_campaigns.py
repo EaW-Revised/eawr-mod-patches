@@ -11,8 +11,9 @@ Every single-player file has one entry per human faction ("start"). The human's 
     never win a planet from a faction.
   * Credits: each faction keeps the highest value any start where it is not the human gives it. Underworld, CIS and
     Republic are raised to at least MAJOR_FLOOR. The minor factions and Pirates are left as the mods give them.
-  * Every faction that has a start in the file is a lobby seat (SandboxHuman, its human story plot, as in the mods'
-    own multiplayer campaign). Every other faction runs its normal AI and normal story plot from the Grand campaign,
+  * Every faction that has a start in the file is a lobby seat (its human story plot, as in the mods' own multiplayer
+    campaign). A seat set to AI in the lobby runs the AI the faction has where it is not the human (GC_EmpireAi, ...);
+    the mods' SandboxHuman is inert, so those seats would never build or move. Every other faction runs its normal AI and normal story plot from the Grand campaign,
     also where the single-player file switches it off (GC_PiratesAi, missing plots).
   * Everything else (planet list, trade routes, home planets, victory conditions) is the base entry unchanged.
 """
@@ -164,11 +165,23 @@ def build_entry(entries, minor_ref, name, report, seat_plot_of=lambda plot, carr
     seat_plot = {e.human: e.story.get(e.human) for e in entries}
     carrier = min(seat_plot, key=order)              # the one seat that runs the once-only galaxy scripts
     story_block, ai_block = [], []
+
+    def seat_ai(f):
+        """The AI a seat runs when its lobby slot is set to AI: what the faction has in the starts where it is not the
+        human. SandboxHuman is inert (no economy, build or attack goals), so it is never used."""
+        for e in entries:
+            ai = e.ai.get(f)
+            if e.human != f and ai and ai not in ("SandboxHuman", "GC_PiratesAi"):
+                return ai
+        ai = minor_ref["ai"].get(f)
+        if ai and ai not in ("SandboxHuman", "GC_PiratesAi"):
+            return ai
+        sys.exit("mp_campaigns: %s: no working AI for seat %s" % (name, f))
     for f in sorted(set(base.ai) | set(base.story) | set(seat_plot), key=order):
         if f == "Pirates":
             continue
         if f in seat_plot and seat_plot[f]:
-            plot, ai = seat_plot_of(seat_plot[f], f == carrier), "SandboxHuman"
+            plot, ai = seat_plot_of(seat_plot[f], f == carrier), seat_ai(f)
         else:
             plot, ai = minor_ref["story"].get(f), minor_ref["ai"].get(f)
             if plot is None or ai is None:

@@ -118,11 +118,11 @@
 		<Story_Name>CSA, Story_Plots_Minors_CSA_WW.xml </Story_Name>
 		<Story_Name>Warlords, Story_Plots_Minors_Warlords_WW.xml </Story_Name>
 
-		<AI_Player_Control> Rebel, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Empire, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Underworld, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> CIS, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Republic, SandboxHuman </AI_Player_Control>
+		<AI_Player_Control> Rebel, GC_RebelAi </AI_Player_Control>
+		<AI_Player_Control> Empire, GC_EmpireAi </AI_Player_Control>
+		<AI_Player_Control> Underworld, GC_UnderworldAi </AI_Player_Control>
+		<AI_Player_Control> CIS, GC_MinorAi </AI_Player_Control>
+		<AI_Player_Control> Republic, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Sith, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Mandalorians, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Hapan, GC_MinorAi </AI_Player_Control>
@@ -941,12 +941,12 @@
 		<Story_Name>CSA, Story_Plots_Minors_CSA_WW.xml </Story_Name>
 		<Story_Name>Warlords, Story_Plots_Minors_Warlords_WW.xml </Story_Name>
 
-		<AI_Player_Control> Rebel, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Empire, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Underworld, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> CIS, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Republic, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Sith, SandboxHuman </AI_Player_Control>
+		<AI_Player_Control> Rebel, GC_RebelAi </AI_Player_Control>
+		<AI_Player_Control> Empire, GC_EmpireAi </AI_Player_Control>
+		<AI_Player_Control> Underworld, GC_UnderworldAi </AI_Player_Control>
+		<AI_Player_Control> CIS, GC_MinorAi </AI_Player_Control>
+		<AI_Player_Control> Republic, GC_MinorAi </AI_Player_Control>
+		<AI_Player_Control> Sith, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Mandalorians, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Hapan, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Cartels, GC_MinorAi </AI_Player_Control>
@@ -1869,11 +1869,11 @@
 		<Story_Name>CSA, Story_Plots_Minors_CSA_WW.xml </Story_Name>
 		<Story_Name>Warlords, Story_Plots_Minors_Warlords_WW.xml </Story_Name>
 
-		<AI_Player_Control> Rebel, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Empire, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Underworld, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> CIS, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Republic, SandboxHuman </AI_Player_Control>
+		<AI_Player_Control> Rebel, GC_RebelAi </AI_Player_Control>
+		<AI_Player_Control> Empire, GC_EmpireAi </AI_Player_Control>
+		<AI_Player_Control> Underworld, GC_UnderworldAi </AI_Player_Control>
+		<AI_Player_Control> CIS, GC_MinorAi </AI_Player_Control>
+		<AI_Player_Control> Republic, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Sith, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Mandalorians, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Hapan, GC_MinorAi </AI_Player_Control>
@@ -3824,8 +3824,8 @@
 		<Story_Name>CSA, Story_Plots_Minors_CSA_WW.xml </Story_Name>
 		<Story_Name>Warlords, Story_Plots_Minors_Warlords_WW.xml </Story_Name>
 		<AI_Player_Control> Underworld, GC_UnderworldAi </AI_Player_Control>
-		<AI_Player_Control> CIS, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Republic, SandboxHuman </AI_Player_Control>
+		<AI_Player_Control> CIS, GC_CISAi </AI_Player_Control>
+		<AI_Player_Control> Republic, GC_RepublicAi </AI_Player_Control>
 		<AI_Player_Control> Sith, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Mandalorians, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Hapan, GC_MinorAi </AI_Player_Control>
@@ -4773,8 +4773,8 @@
 		<Story_Name>CSA, Story_Plots_Minors_CSA_WW.xml </Story_Name>
 		<Story_Name>Warlords, Story_Plots_Minors_Warlords_WW.xml </Story_Name>
 		<AI_Player_Control> Underworld, GC_UnderworldAi </AI_Player_Control>
-		<AI_Player_Control> CIS, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Republic, SandboxHuman </AI_Player_Control>
+		<AI_Player_Control> CIS, GC_CISAi </AI_Player_Control>
+		<AI_Player_Control> Republic, GC_RepublicAi </AI_Player_Control>
 		<AI_Player_Control> Sith, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Mandalorians, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Hapan, GC_MinorAi </AI_Player_Control>
@@ -5691,8 +5691,8 @@
 		<Story_Name>CSA, Story_Plots_Minors_CSA_WW.xml </Story_Name>
 		<Story_Name>Warlords, Story_Plots_Minors_Warlords_WW.xml </Story_Name>
 		<AI_Player_Control> Underworld, GC_UnderworldAi </AI_Player_Control>
-		<AI_Player_Control> CIS, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Republic, SandboxHuman </AI_Player_Control>
+		<AI_Player_Control> CIS, GC_CISAi </AI_Player_Control>
+		<AI_Player_Control> Republic, GC_RepublicAi </AI_Player_Control>
 		<AI_Player_Control> Sith, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Mandalorians, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Hapan, GC_MinorAi </AI_Player_Control>
@@ -5847,11 +5847,11 @@
 		<Story_Name>CSA, Story_Plots_Minors_CSA_WW.xml </Story_Name>
 		<Story_Name>Warlords, Story_Plots_Minors_Warlords_WW.xml </Story_Name>
 
-		<AI_Player_Control> Rebel, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Empire, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Underworld, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> CIS, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Republic, SandboxHuman </AI_Player_Control>
+		<AI_Player_Control> Rebel, GC_RebelAi </AI_Player_Control>
+		<AI_Player_Control> Empire, GC_EmpireAi </AI_Player_Control>
+		<AI_Player_Control> Underworld, GC_UnderworldAi </AI_Player_Control>
+		<AI_Player_Control> CIS, GC_CISAi </AI_Player_Control>
+		<AI_Player_Control> Republic, GC_RepublicAi </AI_Player_Control>
 		<AI_Player_Control> Sith, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Mandalorians, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Hapan, GC_MinorAi </AI_Player_Control>
@@ -7055,11 +7055,11 @@
 		<Story_Name>CSA, Story_Plots_Minors_CSA_WW.xml </Story_Name>
 		<Story_Name>Warlords, Story_Plots_Minors_Warlords_WW.xml </Story_Name>
 
-		<AI_Player_Control> Rebel, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Empire, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Underworld, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> CIS, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Republic, SandboxHuman </AI_Player_Control>
+		<AI_Player_Control> Rebel, GC_RebelAi </AI_Player_Control>
+		<AI_Player_Control> Empire, GC_EmpireAi </AI_Player_Control>
+		<AI_Player_Control> Underworld, GC_UnderworldAi </AI_Player_Control>
+		<AI_Player_Control> CIS, GC_MinorAi </AI_Player_Control>
+		<AI_Player_Control> Republic, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Sith, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Mandalorians, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Hapan, GC_MinorAi </AI_Player_Control>
@@ -8205,11 +8205,11 @@
 		<Story_Name>CSA, Story_Plots_Minors_CSA_WW.xml </Story_Name>
 		<Story_Name>Warlords, Story_Plots_Minors_Warlords_WW.xml </Story_Name>
 
-		<AI_Player_Control> Rebel, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Empire, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Underworld, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> CIS, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Republic, SandboxHuman </AI_Player_Control>
+		<AI_Player_Control> Rebel, GC_RebelAi </AI_Player_Control>
+		<AI_Player_Control> Empire, GC_EmpireAi </AI_Player_Control>
+		<AI_Player_Control> Underworld, GC_UnderworldAi </AI_Player_Control>
+		<AI_Player_Control> CIS, GC_MinorAi </AI_Player_Control>
+		<AI_Player_Control> Republic, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Sith, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Mandalorians, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Hapan, GC_MinorAi </AI_Player_Control>
@@ -10178,11 +10178,11 @@
 		<Story_Name>Mandalorians, Story_Plots_Minors_Mandalorians_WW.xml </Story_Name>
 		<Story_Name>Hapan, Story_Plots_Minors_Hapan_WW.xml </Story_Name>
 		<Story_Name>Warlords, Story_Plots_Minors_Warlords_WW.xml </Story_Name>
-		<AI_Player_Control> Rebel, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Empire, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Underworld, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> CIS, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Republic, SandboxHuman </AI_Player_Control>
+		<AI_Player_Control> Rebel, GC_RebelAi </AI_Player_Control>
+		<AI_Player_Control> Empire, GC_EmpireAi </AI_Player_Control>
+		<AI_Player_Control> Underworld, GC_UnderworldAi </AI_Player_Control>
+		<AI_Player_Control> CIS, GC_CISAi </AI_Player_Control>
+		<AI_Player_Control> Republic, GC_RepublicAi </AI_Player_Control>
 		<AI_Player_Control> Mandalorians, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Hapan, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Warlords, GC_MinorAi </AI_Player_Control>
@@ -10333,11 +10333,11 @@
 		<Story_Name>CSA, Story_Plots_Minors_CSA_WW.xml </Story_Name>
 		<Story_Name>Warlords, Story_Plots_Minors_Warlords_WW.xml </Story_Name>
 
-		<AI_Player_Control> Rebel, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Empire, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Underworld, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> CIS, SandboxHuman </AI_Player_Control>
-		<AI_Player_Control> Republic, SandboxHuman </AI_Player_Control>
+		<AI_Player_Control> Rebel, GC_RebelAi </AI_Player_Control>
+		<AI_Player_Control> Empire, GC_EmpireAi </AI_Player_Control>
+		<AI_Player_Control> Underworld, GC_UnderworldAi </AI_Player_Control>
+		<AI_Player_Control> CIS, GC_MinorAi </AI_Player_Control>
+		<AI_Player_Control> Republic, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Sith, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Mandalorians, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Hapan, GC_MinorAi </AI_Player_Control>

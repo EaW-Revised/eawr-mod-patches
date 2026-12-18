@@ -37,8 +37,10 @@ out. Rules:
   a planet from a faction.
 - Credits: the highest value a faction gets in a start where it is not the human. Underworld, CIS and Republic are
   raised to at least 30,000. The minor factions are left as the mods give them.
-- Every faction that has a start in the file is a lobby seat (SandboxHuman, its human story plot). The others run
-  their normal AI and story plot, also where the single-player campaign switches them off.
+- Every faction that has a start in the file is a lobby seat (its human story plot). A seat set to AI in the lobby runs
+  the AI the faction has where it is not the human (GC_RebelAi, GC_EmpireAi, GC_UnderworldAi, ...); the mods'
+  SandboxHuman has no economy or attack goals, so a seat with it never moves. The other factions run their normal AI
+  and story plot, also where the single-player campaign switches them off.
 - Once-only scripts: `Spawn_Starting_Forces_*` seeds the whole galaxy at the start and the five `Story_SSD_*_Damage` scripts
   are not per faction. Every seat plot loads them, so in a multiplayer match they would run once per seat. One seat (the
   carrier: the first of Rebel, Empire, Underworld, CIS, Republic that the campaign has) keeps them; the other seats' plots
