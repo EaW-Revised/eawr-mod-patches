@@ -8,7 +8,7 @@ Forces of Corruption and these Steam Workshop mods (app 32470), in the versions 
 | --- | --- | --- |
 | 1770851727 | Empire at War: Remake 4.0 [OFFICIAL] | 2023-08-19 |
 | 2794270450 | Empire at War Remake: Clone Wars Holdout Factions Submod | 2026-10-10 |
-| 3229239424 | French Fried Taters EAW Remake + CW Holdouts SubMod | 2026-12-14 |
+| 3229239424 | French Fried Taters EAW Remake + CW Holdouts SubMod | 2026-12-21 |
 
 ## Load order
 

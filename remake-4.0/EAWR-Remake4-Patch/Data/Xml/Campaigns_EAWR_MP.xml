@@ -5,23 +5,23 @@
 	<!-- 2lite: starts Rebel, Empire, Underworld, CIS, Republic -->
 	<Campaign Name="GC_Mini_Web_Way_MP">
 
-		<Campaign_Set> Web_Way2_MP </Campaign_Set>
+		<Campaign_Set>Web_Way2_MP</Campaign_Set>
 		<Sort_Order>6</Sort_Order>
 
-		<Text_ID> GC_WEB_WAY_MINI </Text_ID>
-		<Description_Text> 
+		<Text_ID>GC_WEB_WAY_MINI</Text_ID>
+		<Description_Text>
 		GC_WEB_WAY_MINI_DISC
 		</Description_Text>
 
-		<Camera_Shift_X> 600.0 </Camera_Shift_X>
-		<Camera_Shift_Y> -320.0 </Camera_Shift_Y>
-		<Camera_Distance> 1200.0 </Camera_Distance>
+		<Camera_Shift_X>600.0</Camera_Shift_X>
+		<Camera_Shift_Y>-320.0</Camera_Shift_Y>
+		<Camera_Distance>1200.0</Camera_Distance>
 
 		<Human_Victory_Conditions>
 			Galactic_Control_Named_Planets
 		</Human_Victory_Conditions>
 
-		<Human_Victory_Planet_Names> Etti_IV_WW, Endor_WW, Hapes_WW, SJWorlds_WW, Csilla_WW, Kaas_WW, MonCalamari_WW </Human_Victory_Planet_Names>
+		<Human_Victory_Planet_Names>Etti_IV_WW, Endor_WW, Hapes_WW, SJWorlds_WW, Csilla_WW, Kaas_WW, MonCalamari_WW</Human_Victory_Planet_Names>
 
 		<AI_Victory_Conditions>
 			Galactic_All_Planets_Controlled
@@ -91,17 +91,17 @@
 			<!--, WW_SR1-->
 		</Trade_Routes>
 
-		<Home_Location> Rebel, Yavin_WW </Home_Location>
-		<Home_Location> Empire, Coruscant_WW </Home_Location>
-		<Home_Location> Underworld, Ryloth_WW </Home_Location>
-		<Home_Location> Mandalorians, Mandalore_WW </Home_Location>
-		<Home_Location> Hapan, Hapes_WW </Home_Location>
-		<Home_Location> CIS, Mustafar_WW </Home_Location>
-		<Home_Location> CSA, Etti_IV_WW </Home_Location>
-		<Home_Location> Republic, Kamino_WW </Home_Location>
-		<Home_Location> Warlords, Csilla_WW </Home_Location>
-		<Home_Location> Cartels, NalHutta_WW </Home_Location>
-		<Home_Location> Sith, Kaas_WW </Home_Location>
+		<Home_Location>Rebel, Yavin_WW</Home_Location>
+		<Home_Location>Empire, Coruscant_WW</Home_Location>
+		<Home_Location>Underworld, Ryloth_WW</Home_Location>
+		<Home_Location>Mandalorians, Mandalore_WW</Home_Location>
+		<Home_Location>Hapan, Hapes_WW</Home_Location>
+		<Home_Location>CIS, Mustafar_WW</Home_Location>
+		<Home_Location>CSA, Etti_IV_WW</Home_Location>
+		<Home_Location>Republic, Kamino_WW</Home_Location>
+		<Home_Location>Warlords, Csilla_WW</Home_Location>
+		<Home_Location>Cartels, NalHutta_WW</Home_Location>
+		<Home_Location>Sith, Kaas_WW</Home_Location>
 
 		<Starting_Active_Player>Hostile</Starting_Active_Player>
 		<Is_Multiplayer>Yes</Is_Multiplayer>
@@ -131,18 +131,18 @@
 		<AI_Player_Control> Warlords, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Pirates, GC_PiratesAi </AI_Player_Control>
 
-		<Markup_Filename>Empire, RemakeHints </Markup_Filename>
-		<Markup_Filename>Pirates, RemakeHints </Markup_Filename>
-		<Markup_Filename>Rebel, RemakeHints </Markup_Filename>
-		<Markup_Filename>Underworld, RemakeHints </Markup_Filename>
-		<Markup_Filename>Mandalorians, RemakeHints </Markup_Filename>
-		<Markup_Filename>Hapan, RemakeHints </Markup_Filename>
-		<Markup_Filename>CIS, RemakeHints </Markup_Filename>
-		<Markup_Filename>CSA, RemakeHints </Markup_Filename>
-		<Markup_Filename>Republic, RemakeHints </Markup_Filename>
-		<Markup_Filename>Warlords, RemakeHints </Markup_Filename>
-		<Markup_Filename>Cartels, RemakeHints </Markup_Filename>
-		<Markup_Filename>Sith, RemakeHints </Markup_Filename>
+		<Markup_Filename>Empire, RemakeHints</Markup_Filename>
+		<Markup_Filename>Pirates, RemakeHints</Markup_Filename>
+		<Markup_Filename>Rebel, RemakeHints</Markup_Filename>
+		<Markup_Filename>Underworld, RemakeHints</Markup_Filename>
+		<Markup_Filename>Mandalorians, RemakeHints</Markup_Filename>
+		<Markup_Filename>Hapan, RemakeHints</Markup_Filename>
+		<Markup_Filename>CIS, RemakeHints</Markup_Filename>
+		<Markup_Filename>CSA, RemakeHints</Markup_Filename>
+		<Markup_Filename>Republic, RemakeHints</Markup_Filename>
+		<Markup_Filename>Warlords, RemakeHints</Markup_Filename>
+		<Markup_Filename>Cartels, RemakeHints</Markup_Filename>
+		<Markup_Filename>Sith, RemakeHints</Markup_Filename>
 
 		<Supports_Custom_Settings>True</Supports_Custom_Settings>
 		<Show_Completed_Tab>True</Show_Completed_Tab>
@@ -459,7 +459,7 @@
 		<Starting_Forces>Underworld, Teth_WW, Mercenary_TD_Regiment</Starting_Forces>
 		<Starting_Forces>Underworld, Utegetu_Nebula_WW, Underworld_Star_Base_2</Starting_Forces>
 		<Starting_Forces>Underworld, Utegetu_Nebula_WW, U_Satellite_Defence_Grid</Starting_Forces>
-		<!-- CIS: 25 lines, from the start where CIS is not the human (Rebel) -->
+		<!-- CIS: 27 lines, from the start where CIS is not the human (Rebel) -->
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Star_Base_3</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Shipyard_1</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Shipyard_2</Starting_Forces>
@@ -473,6 +473,7 @@
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Tank_Regiment</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Assault_Regiment</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, Intemptor</Starting_Forces>
+		<Starting_Forces>CIS, Mustafar_WW, Lucrehulk_Junker_CIS</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, CIS_Star_Base_3</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, CIS_Shipyard_1</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, CIS_Shipyard_2</Starting_Forces>
@@ -485,6 +486,7 @@
 		<Starting_Forces>CIS, Muunilinst_WW, Munificent_Frigate_CIS</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, Munificent_Frigate_CIS</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, Defiance_Banner</Starting_Forces>
+		<Starting_Forces>CIS, Muunilinst_WW, Lucrehulk_Junker_CIS</Starting_Forces>
 		<!-- Republic: 63 lines, from the start where Republic is not the human (Rebel) -->
 		<Starting_Forces>Republic, Corellia_WW, Republic_Star_Base_2</Starting_Forces>
 		<Starting_Forces>Republic, Corellia_WW, Republic_Shipyard_1</Starting_Forces>
@@ -724,7 +726,7 @@
 		<Starting_Forces>Warlords, Ilum_WW, Minor_Starbase_Warlords</Starting_Forces>
 		<Starting_Forces>Warlords, Ilum_WW, Minor_Outpost_Warlords</Starting_Forces>
 		<Starting_Forces>Warlords, Ilum_WW, Army_Mixed_Regiment</Starting_Forces>
-		<!-- Pirates: 102 lines, from the start where Pirates is not the human (Rebel) -->
+		<!-- Pirates: 129 lines, from the start where Pirates is not the human (Rebel) -->
 		<Starting_Forces>Pirates, Daalang_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, SJWorlds_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, SJWorlds_WW, Supa_Fighter_Squadron</Starting_Forces>
@@ -771,7 +773,15 @@
 		<Starting_Forces>Pirates, Felucia_WW, Acclamator</Starting_Forces>
 		<Starting_Forces>Pirates, Felucia_WW, Acclamator</Starting_Forces>
 		<Starting_Forces>Pirates, Zeltros_WW, Pirate_Starbase_Lv1</Starting_Forces>
-		<Starting_Forces>Pirates, Bothawui_WW, Pirate_Starbase_Lv1</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Pirate_Starbase_Lv2</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Quasar_Carrier</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Quasar_Carrier</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, U571_CHG_Export_U</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, U571_CHG_Export_U</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
 		<Starting_Forces>Pirates, Mimban_WW, Pirate_Starbase_Lv2</Starting_Forces>
 		<Starting_Forces>Pirates, Mimban_WW, Minor_Outpost_Cartels</Starting_Forces>
 		<Starting_Forces>Pirates, Mimban_WW, Savage_Destroyer_Crimson_Dawn</Starting_Forces>
@@ -803,7 +813,23 @@
 		<Starting_Forces>Pirates, Malastare_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Shola_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Saleucami_WW, Pirate_Starbase_Lv1</Starting_Forces>
-		<Starting_Forces>Pirates, Agamar_WW, Pirate_Starbase_Lv1</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Pirate_Starbase_Lv2</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Commerce_Guild_Light_Cruiser_Anto_Kreegyr</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Fantail_Destroyer</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Fantail_Destroyer</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Munificent_Frigate</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Munificent_Frigate</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Quasar_Carrier</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, U571_CHG_Export_U</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Raxus_Corvette_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Raxus_Corvette_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, XX_777_Droid_Frigate_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, XX_777_Droid_Frigate_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Hardcell_Battle_Refit_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Hardcell_Battle_Refit_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Diamond_U</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Diamond_U</Starting_Forces>
 		<Starting_Forces>Pirates, Ringo_Vinda_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Ringo_Vinda_WW, Acclamator_II_Wack</Starting_Forces>
 		<Starting_Forces>Pirates, Sluis_Van_WW, Pirate_Starbase_Lv1</Starting_Forces>
@@ -823,6 +849,9 @@
 		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Ratboy</Starting_Forces>
 		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Phil</Starting_Forces>
 		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Gemma</Starting_Forces>
+		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Tara</Starting_Forces>
+		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Kozik</Starting_Forces>
+		<Starting_Forces>Pirates, Ord_Mantell_WW, Lucrehulk_Junker</Starting_Forces>
 		<Starting_Forces>Pirates, Ithor_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Borosk_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Columex_WW, Pirate_Starbase_Lv1</Starting_Forces>
@@ -832,23 +861,23 @@
 	<!-- 3standard: starts Rebel, Empire, Underworld, CIS, Republic, Sith -->
 	<Campaign Name="GC_Standard_Web_Way_MP">
 
-		<Campaign_Set> Web_Way3_MP </Campaign_Set>
+		<Campaign_Set>Web_Way3_MP</Campaign_Set>
 		<Sort_Order>7</Sort_Order>
 
-		<Text_ID> GC_WEB_WAY_STANDARD </Text_ID>
-		<Description_Text> 
+		<Text_ID>GC_WEB_WAY_STANDARD</Text_ID>
+		<Description_Text>
 		GC_WEB_WAY_STANDARD_DISC
 		</Description_Text>
 
-		<Camera_Shift_X> 600.0 </Camera_Shift_X>
-		<Camera_Shift_Y> -320.0 </Camera_Shift_Y>
-		<Camera_Distance> 1200.0 </Camera_Distance>
+		<Camera_Shift_X>600.0</Camera_Shift_X>
+		<Camera_Shift_Y>-320.0</Camera_Shift_Y>
+		<Camera_Distance>1200.0</Camera_Distance>
 
 		<Human_Victory_Conditions>
 			Galactic_Control_Named_Planets
 		</Human_Victory_Conditions>
 
-		<Human_Victory_Planet_Names> Etti_IV_WW, Endor_WW, Hapes_WW, SJWorlds_WW, Csilla_WW, Kaas_WW, MonCalamari_WW </Human_Victory_Planet_Names>
+		<Human_Victory_Planet_Names>Etti_IV_WW, Endor_WW, Hapes_WW, SJWorlds_WW, Csilla_WW, Kaas_WW, MonCalamari_WW</Human_Victory_Planet_Names>
 
 		<AI_Victory_Conditions>
 			Galactic_All_Planets_Controlled
@@ -914,17 +943,17 @@
 			<!--, WW_SR1, WW_SR2-->
 		</Trade_Routes>
 
-		<Home_Location> Rebel, Yavin_WW </Home_Location>
-		<Home_Location> Empire, Coruscant_WW </Home_Location>
-		<Home_Location> Underworld, Ryloth_WW </Home_Location>
-		<Home_Location> Mandalorians, Mandalore_WW </Home_Location>
-		<Home_Location> Hapan, Hapes_WW </Home_Location>
-		<Home_Location> CIS, Mustafar_WW </Home_Location>
-		<Home_Location> CSA, Etti_IV_WW </Home_Location>
-		<Home_Location> Republic, Kamino_WW </Home_Location>
-		<Home_Location> Warlords, Csilla_WW </Home_Location>
-		<Home_Location> Cartels, NalHutta_WW </Home_Location>
-		<Home_Location> Sith, Kaas_WW </Home_Location>
+		<Home_Location>Rebel, Yavin_WW</Home_Location>
+		<Home_Location>Empire, Coruscant_WW</Home_Location>
+		<Home_Location>Underworld, Ryloth_WW</Home_Location>
+		<Home_Location>Mandalorians, Mandalore_WW</Home_Location>
+		<Home_Location>Hapan, Hapes_WW</Home_Location>
+		<Home_Location>CIS, Mustafar_WW</Home_Location>
+		<Home_Location>CSA, Etti_IV_WW</Home_Location>
+		<Home_Location>Republic, Kamino_WW</Home_Location>
+		<Home_Location>Warlords, Csilla_WW</Home_Location>
+		<Home_Location>Cartels, NalHutta_WW</Home_Location>
+		<Home_Location>Sith, Kaas_WW</Home_Location>
 
 		<Starting_Active_Player>Hostile</Starting_Active_Player>
 		<Is_Multiplayer>Yes</Is_Multiplayer>
@@ -954,18 +983,18 @@
 		<AI_Player_Control> Warlords, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Pirates, GC_PiratesAi </AI_Player_Control>
 
-		<Markup_Filename>Empire, RemakeHints </Markup_Filename>
-		<Markup_Filename>Pirates, RemakeHints </Markup_Filename>
-		<Markup_Filename>Rebel, RemakeHints </Markup_Filename>
-		<Markup_Filename>Underworld, RemakeHints </Markup_Filename>
-		<Markup_Filename>Mandalorians, RemakeHints </Markup_Filename>
-		<Markup_Filename>Hapan, RemakeHints </Markup_Filename>
-		<Markup_Filename>CIS, RemakeHints </Markup_Filename>
-		<Markup_Filename>CSA, RemakeHints </Markup_Filename>
-		<Markup_Filename>Republic, RemakeHints </Markup_Filename>
-		<Markup_Filename>Warlords, RemakeHints </Markup_Filename>
-		<Markup_Filename>Cartels, RemakeHints </Markup_Filename>
-		<Markup_Filename>Sith, RemakeHints </Markup_Filename>
+		<Markup_Filename>Empire, RemakeHints</Markup_Filename>
+		<Markup_Filename>Pirates, RemakeHints</Markup_Filename>
+		<Markup_Filename>Rebel, RemakeHints</Markup_Filename>
+		<Markup_Filename>Underworld, RemakeHints</Markup_Filename>
+		<Markup_Filename>Mandalorians, RemakeHints</Markup_Filename>
+		<Markup_Filename>Hapan, RemakeHints</Markup_Filename>
+		<Markup_Filename>CIS, RemakeHints</Markup_Filename>
+		<Markup_Filename>CSA, RemakeHints</Markup_Filename>
+		<Markup_Filename>Republic, RemakeHints</Markup_Filename>
+		<Markup_Filename>Warlords, RemakeHints</Markup_Filename>
+		<Markup_Filename>Cartels, RemakeHints</Markup_Filename>
+		<Markup_Filename>Sith, RemakeHints</Markup_Filename>
 
 		<Supports_Custom_Settings>True</Supports_Custom_Settings>
 		<Show_Completed_Tab>True</Show_Completed_Tab>
@@ -1320,7 +1349,7 @@
 		<Starting_Forces>Underworld, Teth_WW, Mercenary_TD_Regiment</Starting_Forces>
 		<Starting_Forces>Underworld, Utegetu_Nebula_WW, Underworld_Star_Base_2</Starting_Forces>
 		<Starting_Forces>Underworld, Utegetu_Nebula_WW, U_Satellite_Defence_Grid</Starting_Forces>
-		<!-- CIS: 35 lines, from the start where CIS is not the human (Rebel) -->
+		<!-- CIS: 37 lines, from the start where CIS is not the human (Rebel) -->
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Star_Base_3</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Shipyard_1</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Shipyard_2</Starting_Forces>
@@ -1334,6 +1363,7 @@
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Tank_Regiment</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Assault_Regiment</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, Intemptor</Starting_Forces>
+		<Starting_Forces>CIS, Mustafar_WW, Lucrehulk_Junker_CIS</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, CIS_Star_Base_3</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, CIS_Shipyard_1</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, CIS_Shipyard_2</Starting_Forces>
@@ -1345,6 +1375,7 @@
 		<Starting_Forces>CIS, Muunilinst_WW, Munificent_Frigate_CIS</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, Munificent_Frigate_CIS</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, Ventress_Fanblade_GCW</Starting_Forces>
+		<Starting_Forces>CIS, Muunilinst_WW, Lucrehulk_Junker_CIS</Starting_Forces>
 		<Starting_Forces>CIS, Saleucami_WW, CIS_Star_Base_2</Starting_Forces>
 		<Starting_Forces>CIS, Saleucami_WW, CIS_Shipyard_1</Starting_Forces>
 		<Starting_Forces>CIS, Saleucami_WW, CIS_Shipyard_2</Starting_Forces>
@@ -1630,7 +1661,7 @@
 		<Starting_Forces>Warlords, Eriadu_WW, Minor_Shipyard_Warlords</Starting_Forces>
 		<Starting_Forces>Warlords, Eriadu_WW, Minor_Outpost_Warlords</Starting_Forces>
 		<Starting_Forces>Warlords, Eriadu_WW, Army_Mixed_Regiment</Starting_Forces>
-		<!-- Pirates: 130 lines, from the start where Pirates is not the human (Rebel) -->
+		<!-- Pirates: 157 lines, from the start where Pirates is not the human (Rebel) -->
 		<Starting_Forces>Pirates, Daalang_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, SJWorlds_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, SJWorlds_WW, Supa_Fighter_Squadron</Starting_Forces>
@@ -1679,7 +1710,15 @@
 		<Starting_Forces>Pirates, Felucia_WW, Acclamator</Starting_Forces>
 		<Starting_Forces>Pirates, Zeltros_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Syvris_WW, Pirate_Starbase_Lv1</Starting_Forces>
-		<Starting_Forces>Pirates, Bothawui_WW, Pirate_Starbase_Lv1</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Pirate_Starbase_Lv2</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Quasar_Carrier</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Quasar_Carrier</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, U571_CHG_Export_U</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, U571_CHG_Export_U</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
 		<Starting_Forces>Pirates, Mimban_WW, Pirate_Starbase_Lv2</Starting_Forces>
 		<Starting_Forces>Pirates, Mimban_WW, Minor_Outpost_Cartels</Starting_Forces>
 		<Starting_Forces>Pirates, Mimban_WW, Savage_Destroyer_Crimson_Dawn</Starting_Forces>
@@ -1729,7 +1768,23 @@
 		<Starting_Forces>Pirates, Malastare_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Thyferra_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Shola_WW, Pirate_Starbase_Lv1</Starting_Forces>
-		<Starting_Forces>Pirates, Agamar_WW, Pirate_Starbase_Lv1</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Pirate_Starbase_Lv2</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Commerce_Guild_Light_Cruiser_Anto_Kreegyr</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Fantail_Destroyer</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Fantail_Destroyer</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Munificent_Frigate</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Munificent_Frigate</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Quasar_Carrier</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, U571_CHG_Export_U</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Raxus_Corvette_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Raxus_Corvette_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, XX_777_Droid_Frigate_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, XX_777_Droid_Frigate_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Hardcell_Battle_Refit_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Hardcell_Battle_Refit_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Diamond_U</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Diamond_U</Starting_Forces>
 		<Starting_Forces>Pirates, Ringo_Vinda_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Sluis_Van_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Kinyen_WW, Pirate_Starbase_Lv1</Starting_Forces>
@@ -1748,6 +1803,9 @@
 		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Ratboy</Starting_Forces>
 		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Phil</Starting_Forces>
 		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Gemma</Starting_Forces>
+		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Tara</Starting_Forces>
+		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Kozik</Starting_Forces>
+		<Starting_Forces>Pirates, Ord_Mantell_WW, Lucrehulk_Junker</Starting_Forces>
 		<Starting_Forces>Pirates, Ithor_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Borosk_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Ord_Trasi_WW, Pirate_Starbase_Lv1</Starting_Forces>
@@ -1766,23 +1824,23 @@
 	<!-- 4grand: starts Rebel, Empire, Underworld, CIS, Republic -->
 	<Campaign Name="GC_Full_Web_Way_MP">
 
-		<Campaign_Set> Web_Way4_MP </Campaign_Set>
+		<Campaign_Set>Web_Way4_MP</Campaign_Set>
 		<Sort_Order>8</Sort_Order>
 
-		<Text_ID> GC_WEB_WAY_FULL </Text_ID>
-		<Description_Text> 
+		<Text_ID>GC_WEB_WAY_FULL</Text_ID>
+		<Description_Text>
 		GC_WEB_WAY_FULL_DISC
 		</Description_Text>
 
-		<Camera_Shift_X> 600.0 </Camera_Shift_X>
-		<Camera_Shift_Y> -320.0 </Camera_Shift_Y>
-		<Camera_Distance> 1200.0 </Camera_Distance>
+		<Camera_Shift_X>600.0</Camera_Shift_X>
+		<Camera_Shift_Y>-320.0</Camera_Shift_Y>
+		<Camera_Distance>1200.0</Camera_Distance>
 
 		<Human_Victory_Conditions>
 			Galactic_Control_Named_Planets
 		</Human_Victory_Conditions>
 
-		<Human_Victory_Planet_Names> Etti_IV_WW, Endor_WW, Hapes_WW, SJWorlds_WW, Csilla_WW, Kaas_WW, MonCalamari_WW </Human_Victory_Planet_Names>
+		<Human_Victory_Planet_Names>Etti_IV_WW, Endor_WW, Hapes_WW, SJWorlds_WW, Csilla_WW, Kaas_WW, MonCalamari_WW</Human_Victory_Planet_Names>
 
 		<AI_Victory_Conditions>
 			Galactic_All_Planets_Controlled
@@ -1842,17 +1900,17 @@
 			<!--, WW_SR1, WW_SR2, WW_SR3, WW_SR4-->
 		</Trade_Routes>
 
-		<Home_Location> Rebel, Yavin_WW </Home_Location>
-		<Home_Location> Empire, Coruscant_WW </Home_Location>
-		<Home_Location> Underworld, Ryloth_WW </Home_Location>
-		<Home_Location> Mandalorians, Mandalore_WW </Home_Location>
-		<Home_Location> Hapan, Hapes_WW </Home_Location>
-		<Home_Location> CIS, Mustafar_WW </Home_Location>
-		<Home_Location> CSA, Etti_IV_WW </Home_Location>
-		<Home_Location> Republic, Kamino_WW </Home_Location>
-		<Home_Location> Warlords, Csilla_WW </Home_Location>
-		<Home_Location> Cartels, NalHutta_WW </Home_Location>
-		<Home_Location> Sith, Kaas_WW </Home_Location>
+		<Home_Location>Rebel, Yavin_WW</Home_Location>
+		<Home_Location>Empire, Coruscant_WW</Home_Location>
+		<Home_Location>Underworld, Ryloth_WW</Home_Location>
+		<Home_Location>Mandalorians, Mandalore_WW</Home_Location>
+		<Home_Location>Hapan, Hapes_WW</Home_Location>
+		<Home_Location>CIS, Mustafar_WW</Home_Location>
+		<Home_Location>CSA, Etti_IV_WW</Home_Location>
+		<Home_Location>Republic, Kamino_WW</Home_Location>
+		<Home_Location>Warlords, Csilla_WW</Home_Location>
+		<Home_Location>Cartels, NalHutta_WW</Home_Location>
+		<Home_Location>Sith, Kaas_WW</Home_Location>
 
 		<Starting_Active_Player>Hostile</Starting_Active_Player>
 		<Is_Multiplayer>Yes</Is_Multiplayer>
@@ -1882,18 +1940,18 @@
 		<AI_Player_Control> Warlords, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Pirates, GC_PiratesAi </AI_Player_Control>
 
-		<Markup_Filename>Empire, RemakeHints </Markup_Filename>
-		<Markup_Filename>Pirates, RemakeHints </Markup_Filename>
-		<Markup_Filename>Rebel, RemakeHints </Markup_Filename>
-		<Markup_Filename>Underworld, RemakeHints </Markup_Filename>
-		<Markup_Filename>Mandalorians, RemakeHints </Markup_Filename>
-		<Markup_Filename>Hapan, RemakeHints </Markup_Filename>
-		<Markup_Filename>CIS, RemakeHints </Markup_Filename>
-		<Markup_Filename>CSA, RemakeHints </Markup_Filename>
-		<Markup_Filename>Republic, RemakeHints </Markup_Filename>
-		<Markup_Filename>Warlords, RemakeHints </Markup_Filename>
-		<Markup_Filename>Cartels, RemakeHints </Markup_Filename>
-		<Markup_Filename>Sith, RemakeHints </Markup_Filename>
+		<Markup_Filename>Empire, RemakeHints</Markup_Filename>
+		<Markup_Filename>Pirates, RemakeHints</Markup_Filename>
+		<Markup_Filename>Rebel, RemakeHints</Markup_Filename>
+		<Markup_Filename>Underworld, RemakeHints</Markup_Filename>
+		<Markup_Filename>Mandalorians, RemakeHints</Markup_Filename>
+		<Markup_Filename>Hapan, RemakeHints</Markup_Filename>
+		<Markup_Filename>CIS, RemakeHints</Markup_Filename>
+		<Markup_Filename>CSA, RemakeHints</Markup_Filename>
+		<Markup_Filename>Republic, RemakeHints</Markup_Filename>
+		<Markup_Filename>Warlords, RemakeHints</Markup_Filename>
+		<Markup_Filename>Cartels, RemakeHints</Markup_Filename>
+		<Markup_Filename>Sith, RemakeHints</Markup_Filename>
 
 		<Supports_Custom_Settings>True</Supports_Custom_Settings>
 		<Show_Completed_Tab>True</Show_Completed_Tab>
@@ -2291,7 +2349,7 @@
 		<Starting_Forces>Underworld, Teth_WW, Mercenary_TD_Regiment</Starting_Forces>
 		<Starting_Forces>Underworld, Utegetu_Nebula_WW, Underworld_Star_Base_2</Starting_Forces>
 		<Starting_Forces>Underworld, Utegetu_Nebula_WW, U_Satellite_Defence_Grid</Starting_Forces>
-		<!-- CIS: 35 lines, from the start where CIS is not the human (Rebel) -->
+		<!-- CIS: 37 lines, from the start where CIS is not the human (Rebel) -->
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Star_Base_3</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Shipyard_1</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Shipyard_2</Starting_Forces>
@@ -2305,6 +2363,7 @@
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Tank_Regiment</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Assault_Regiment</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, Intemptor</Starting_Forces>
+		<Starting_Forces>CIS, Mustafar_WW, Lucrehulk_Junker_CIS</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, CIS_Star_Base_3</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, CIS_Shipyard_1</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, CIS_Shipyard_2</Starting_Forces>
@@ -2316,6 +2375,7 @@
 		<Starting_Forces>CIS, Muunilinst_WW, Munificent_Frigate_CIS</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, Munificent_Frigate_CIS</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, Ventress_Fanblade_GCW</Starting_Forces>
+		<Starting_Forces>CIS, Muunilinst_WW, Lucrehulk_Junker_CIS</Starting_Forces>
 		<Starting_Forces>CIS, Saleucami_WW, CIS_Star_Base_2</Starting_Forces>
 		<Starting_Forces>CIS, Saleucami_WW, CIS_Shipyard_1</Starting_Forces>
 		<Starting_Forces>CIS, Saleucami_WW, CIS_Shipyard_2</Starting_Forces>
@@ -2602,7 +2662,7 @@
 		<Starting_Forces>Warlords, Eriadu_WW, Minor_Shipyard_Warlords</Starting_Forces>
 		<Starting_Forces>Warlords, Eriadu_WW, Minor_Outpost_Warlords</Starting_Forces>
 		<Starting_Forces>Warlords, Eriadu_WW, Army_Mixed_Regiment</Starting_Forces>
-		<!-- Pirates: 321 lines, from the start where Pirates is not the human (Rebel) -->
+		<!-- Pirates: 348 lines, from the start where Pirates is not the human (Rebel) -->
 		<Starting_Forces>Pirates, Serenno_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, SJWorlds_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, SJWorlds_WW, Supa_Fighter_Squadron</Starting_Forces>
@@ -2658,7 +2718,15 @@
 		<Starting_Forces>Pirates, Felucia_WW, Acclamator</Starting_Forces>
 		<Starting_Forces>Pirates, Zeltros_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Syvris_WW, Pirate_Starbase_Lv1</Starting_Forces>
-		<Starting_Forces>Pirates, Bothawui_WW, Pirate_Starbase_Lv1</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Pirate_Starbase_Lv2</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Quasar_Carrier</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Quasar_Carrier</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, U571_CHG_Export_U</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, U571_CHG_Export_U</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
 		<Starting_Forces>Pirates, Mimban_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Mimban_WW, Minor_Outpost_Cartels</Starting_Forces>
 		<Starting_Forces>Pirates, Mimban_WW, Mining_Facility_Minor_Barren</Starting_Forces>
@@ -2713,7 +2781,23 @@
 		<Starting_Forces>Pirates, Malastare_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Thyferra_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Shola_WW, Pirate_Starbase_Lv1</Starting_Forces>
-		<Starting_Forces>Pirates, Agamar_WW, Pirate_Starbase_Lv1</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Pirate_Starbase_Lv2</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Commerce_Guild_Light_Cruiser_Anto_Kreegyr</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Fantail_Destroyer</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Fantail_Destroyer</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Munificent_Frigate</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Munificent_Frigate</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Quasar_Carrier</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, U571_CHG_Export_U</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Raxus_Corvette_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Raxus_Corvette_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, XX_777_Droid_Frigate_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, XX_777_Droid_Frigate_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Hardcell_Battle_Refit_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Hardcell_Battle_Refit_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Diamond_U</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Diamond_U</Starting_Forces>
 		<Starting_Forces>Pirates, Ringo_Vinda_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Arkania_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Mechis_WW, Pirate_Starbase_Lv1</Starting_Forces>
@@ -2906,6 +2990,9 @@
 		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Ratboy</Starting_Forces>
 		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Phil</Starting_Forces>
 		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Gemma</Starting_Forces>
+		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Tara</Starting_Forces>
+		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Kozik</Starting_Forces>
+		<Starting_Forces>Pirates, Ord_Mantell_WW, Lucrehulk_Junker</Starting_Forces>
 		<Starting_Forces>Pirates, Ithor_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Borosk_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Garqi_WW, Pirate_Starbase_Lv1</Starting_Forces>
@@ -3063,14 +3150,25 @@
 		<Starting_Forces>Underworld, Teth_WW, Droid_Tank_Regiment</Starting_Forces>
 		<Starting_Forces>Underworld, Utegetu_Nebula_WW, Underworld_Star_Base_2</Starting_Forces>
 		<Starting_Forces>Underworld, Utegetu_Nebula_WW, U_Satellite_Defence_Grid</Starting_Forces>
-		<!-- CIS: 263 lines, from the start where CIS is not the human (Republic) -->
+		<!-- CIS: 274 lines, from the start where CIS is not the human (Republic) -->
 		<Starting_Forces>CIS, Hypori_WW, CIS_Star_Base_2</Starting_Forces>
+		<Starting_Forces>CIS, Hypori_WW, CIS_Fleet_Commander_Captain</Starting_Forces>
+		<Starting_Forces>CIS, Hypori_WW, CIS_Fleet_Commander_Admiral</Starting_Forces>
 		<Starting_Forces>CIS, Hypori_WW, CIS_Outpost_Barren</Starting_Forces>
 		<Starting_Forces>CIS, Hypori_WW, CIS_Base_Core_Barren</Starting_Forces>
 		<Starting_Forces>CIS, Hypori_WW, Barracks_Base_Barren_CIS</Starting_Forces>
 		<Starting_Forces>CIS, Hypori_WW, Factory_Base_Barren_CIS</Starting_Forces>
 		<Starting_Forces>CIS, Hypori_WW, Trireme_Gunship</Starting_Forces>
 		<Starting_Forces>CIS, Hypori_WW, Trireme_Gunship</Starting_Forces>
+		<Starting_Forces>CIS, Hypori_WW, Trireme_Gunship</Starting_Forces>
+		<Starting_Forces>CIS, Hypori_WW, Trireme_Gunship</Starting_Forces>
+		<Starting_Forces>CIS, Hypori_WW, Trireme_Gunship</Starting_Forces>
+		<Starting_Forces>CIS, Hypori_WW, Trireme_Gunship</Starting_Forces>
+		<Starting_Forces>CIS, Hypori_WW, Trireme_Gunship</Starting_Forces>
+		<Starting_Forces>CIS, Hypori_WW, Trireme_Gunship</Starting_Forces>
+		<Starting_Forces>CIS, Hypori_WW, Munificent_Frigate_CIS</Starting_Forces>
+		<Starting_Forces>CIS, Hypori_WW, Munificent_Frigate_CIS</Starting_Forces>
+		<Starting_Forces>CIS, Hypori_WW, Munificent_Frigate_CIS</Starting_Forces>
 		<Starting_Forces>CIS, Hypori_WW, Munificent_Frigate_CIS</Starting_Forces>
 		<Starting_Forces>CIS, Hypori_WW, CIS_Assault_Regiment</Starting_Forces>
 		<Starting_Forces>CIS, Hypori_WW, CIS_Tank_Regiment</Starting_Forces>
@@ -3327,7 +3425,7 @@
 		<Starting_Forces>CIS, Boz_Pity_WW, CIS_Star_Base_3</Starting_Forces>
 		<Starting_Forces>CIS, Boz_Pity_WW, CIS_Satellite_Defence_Grid</Starting_Forces>
 		<Starting_Forces>CIS, Boz_Pity_WW, CIS_Outpost_Barren</Starting_Forces>
-		<!-- Republic: 196 lines, from the start where Republic is not the human (CIS) -->
+		<!-- Republic: 198 lines, from the start where Republic is not the human (CIS) -->
 		<Starting_Forces>Republic, Coruscant_WW, Republic_Star_Base_3</Starting_Forces>
 		<Starting_Forces>Republic, Coruscant_WW, Republic_Satellite_Defence_Grid</Starting_Forces>
 		<Starting_Forces>Republic, Coruscant_WW, Republic_Admin_Offices</Starting_Forces>
@@ -3503,6 +3601,8 @@
 		<Starting_Forces>Republic, Rothana_WW, Mining_Facility_2_Republic_Barren</Starting_Forces>
 		<Starting_Forces>Republic, Rothana_WW, Republic_Tank_Regiment</Starting_Forces>
 		<Starting_Forces>Republic, Naboo_WW, Republic_Star_Base_2</Starting_Forces>
+		<Starting_Forces>Republic, Naboo_WW, Republic_Fleet_Commander_Captain</Starting_Forces>
+		<Starting_Forces>Republic, Naboo_WW, Republic_Fleet_Commander_Admiral</Starting_Forces>
 		<Starting_Forces>Republic, Naboo_WW, Republic_Shipyard_1</Starting_Forces>
 		<Starting_Forces>Republic, Naboo_WW, Acclamator_Rep</Starting_Forces>
 		<Starting_Forces>Republic, Naboo_WW, Republic_Outpost_Temperate</Starting_Forces>
@@ -5744,23 +5844,23 @@
 	<!-- finaldestination: starts Rebel, Empire, Underworld, CIS, Republic -->
 	<Campaign Name="GC_Final_Destination_MP">
 
-		<Campaign_Set> Web_Way56_MP </Campaign_Set>
+		<Campaign_Set>Web_Way56_MP</Campaign_Set>
 		<Sort_Order>23</Sort_Order>
 
-		<Text_ID> GC_FINAL_DESTINATION_NAME </Text_ID>
-		<Description_Text> 
+		<Text_ID>GC_FINAL_DESTINATION_NAME</Text_ID>
+		<Description_Text>
 		GC_FINAL_DESTINATION_DESC
 		</Description_Text>
 
-		<Camera_Shift_X> 600.0 </Camera_Shift_X>
-		<Camera_Shift_Y> -320.0 </Camera_Shift_Y>
-		<Camera_Distance> 1200.0 </Camera_Distance>
+		<Camera_Shift_X>600.0</Camera_Shift_X>
+		<Camera_Shift_Y>-320.0</Camera_Shift_Y>
+		<Camera_Distance>1200.0</Camera_Distance>
 
 		<Human_Victory_Conditions>
 			Galactic_Control_Named_Planets
 		</Human_Victory_Conditions>
 
-		<Human_Victory_Planet_Names> Etti_IV_WW, Endor_WW, Hapes_WW, SJWorlds_WW, Csilla_WW, Kaas_WW, MonCalamari_WW </Human_Victory_Planet_Names>
+		<Human_Victory_Planet_Names>Etti_IV_WW, Endor_WW, Hapes_WW, SJWorlds_WW, Csilla_WW, Kaas_WW, MonCalamari_WW</Human_Victory_Planet_Names>
 
 		<AI_Victory_Conditions>
 			Galactic_All_Planets_Controlled
@@ -5820,17 +5920,17 @@
 			<!--, WW_SR1, WW_SR2, WW_SR3, WW_SR4-->
 		</Trade_Routes>
 
-		<Home_Location> Rebel, Yavin_WW </Home_Location>
-		<Home_Location> Empire, Coruscant_WW </Home_Location>
-		<Home_Location> Underworld, Ryloth_WW </Home_Location>
-		<Home_Location> Mandalorians, Mandalore_WW </Home_Location>
-		<Home_Location> Hapan, Hapes_WW </Home_Location>
-		<Home_Location> CIS, Mustafar_WW </Home_Location>
-		<Home_Location> CSA, Etti_IV_WW </Home_Location>
-		<Home_Location> Republic, Kamino_WW </Home_Location>
-		<Home_Location> Warlords, Csilla_WW </Home_Location>
-		<Home_Location> Cartels, NalHutta_WW </Home_Location>
-		<Home_Location> Sith, Kaas_WW </Home_Location>
+		<Home_Location>Rebel, Yavin_WW</Home_Location>
+		<Home_Location>Empire, Coruscant_WW</Home_Location>
+		<Home_Location>Underworld, Ryloth_WW</Home_Location>
+		<Home_Location>Mandalorians, Mandalore_WW</Home_Location>
+		<Home_Location>Hapan, Hapes_WW</Home_Location>
+		<Home_Location>CIS, Mustafar_WW</Home_Location>
+		<Home_Location>CSA, Etti_IV_WW</Home_Location>
+		<Home_Location>Republic, Kamino_WW</Home_Location>
+		<Home_Location>Warlords, Csilla_WW</Home_Location>
+		<Home_Location>Cartels, NalHutta_WW</Home_Location>
+		<Home_Location>Sith, Kaas_WW</Home_Location>
 
 		<Starting_Active_Player>Hostile</Starting_Active_Player>
 		<Is_Multiplayer>Yes</Is_Multiplayer>
@@ -5860,18 +5960,18 @@
 		<AI_Player_Control> Warlords, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Pirates, GC_PiratesAi </AI_Player_Control>
 
-		<Markup_Filename>Empire, RemakeHints </Markup_Filename>
-		<Markup_Filename>Pirates, RemakeHints </Markup_Filename>
-		<Markup_Filename>Rebel, RemakeHints </Markup_Filename>
-		<Markup_Filename>Underworld, RemakeHints </Markup_Filename>
-		<Markup_Filename>Mandalorians, RemakeHints </Markup_Filename>
-		<Markup_Filename>Hapan, RemakeHints </Markup_Filename>
-		<Markup_Filename>CIS, RemakeHints </Markup_Filename>
-		<Markup_Filename>CSA, RemakeHints </Markup_Filename>
-		<Markup_Filename>Republic, RemakeHints </Markup_Filename>
-		<Markup_Filename>Warlords, RemakeHints </Markup_Filename>
-		<Markup_Filename>Cartels, RemakeHints </Markup_Filename>
-		<Markup_Filename>Sith, RemakeHints </Markup_Filename>
+		<Markup_Filename>Empire, RemakeHints</Markup_Filename>
+		<Markup_Filename>Pirates, RemakeHints</Markup_Filename>
+		<Markup_Filename>Rebel, RemakeHints</Markup_Filename>
+		<Markup_Filename>Underworld, RemakeHints</Markup_Filename>
+		<Markup_Filename>Mandalorians, RemakeHints</Markup_Filename>
+		<Markup_Filename>Hapan, RemakeHints</Markup_Filename>
+		<Markup_Filename>CIS, RemakeHints</Markup_Filename>
+		<Markup_Filename>CSA, RemakeHints</Markup_Filename>
+		<Markup_Filename>Republic, RemakeHints</Markup_Filename>
+		<Markup_Filename>Warlords, RemakeHints</Markup_Filename>
+		<Markup_Filename>Cartels, RemakeHints</Markup_Filename>
+		<Markup_Filename>Sith, RemakeHints</Markup_Filename>
 
 		<Supports_Custom_Settings>True</Supports_Custom_Settings>
 		<Show_Completed_Tab>True</Show_Completed_Tab>
@@ -6271,8 +6371,9 @@
 		<Starting_Forces>Underworld, Teth_WW, Mercenary_TD_Regiment</Starting_Forces>
 		<Starting_Forces>Underworld, Utegetu_Nebula_WW, Underworld_Star_Base_2</Starting_Forces>
 		<Starting_Forces>Underworld, Utegetu_Nebula_WW, U_Satellite_Defence_Grid</Starting_Forces>
-		<!-- CIS: 37 lines, from the start where CIS is not the human (Rebel) -->
+		<!-- CIS: 39 lines, from the start where CIS is not the human (Rebel) -->
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Star_Base_3</Starting_Forces>
+		<Starting_Forces>CIS, Mustafar_WW, Lucrehulk_Junker_CIS</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Shipyard_1</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Shipyard_2</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Shipyard_3</Starting_Forces>
@@ -6287,6 +6388,7 @@
 		<Starting_Forces>CIS, Mustafar_WW, Allocator_Destroyer_CIS</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, Intemptor</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, CIS_Star_Base_3</Starting_Forces>
+		<Starting_Forces>CIS, Muunilinst_WW, Lucrehulk_Junker_CIS</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, CIS_Shipyard_1</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, CIS_Shipyard_2</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, CIS_Outpost_Urban</Starting_Forces>
@@ -6585,7 +6687,7 @@
 		<Starting_Forces>Warlords, Eriadu_WW, Minor_Shipyard_Warlords</Starting_Forces>
 		<Starting_Forces>Warlords, Eriadu_WW, Minor_Outpost_Warlords</Starting_Forces>
 		<Starting_Forces>Warlords, Eriadu_WW, Army_Mixed_Regiment</Starting_Forces>
-		<!-- Pirates: 361 lines, from the start where Pirates is not the human (Underworld) -->
+		<!-- Pirates: 389 lines, from the start where Pirates is not the human (Underworld) -->
 		<Starting_Forces>Pirates, Serenno_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, SJWorlds_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, SJWorlds_WW, Supa_Fighter_Squadron</Starting_Forces>
@@ -6672,7 +6774,15 @@
 		<Starting_Forces>Pirates, Felucia_WW, Marauder_Missile_Cruiser</Starting_Forces>
 		<Starting_Forces>Pirates, Zeltros_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Syvris_WW, Pirate_Starbase_Lv1</Starting_Forces>
-		<Starting_Forces>Pirates, Bothawui_WW, Pirate_Starbase_Lv1</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Pirate_Starbase_Lv2</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Quasar_Carrier</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Quasar_Carrier</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, U571_CHG_Export_U</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, U571_CHG_Export_U</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
 		<Starting_Forces>Pirates, Mimban_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Mimban_WW, Minor_Outpost_Cartels</Starting_Forces>
 		<Starting_Forces>Pirates, Mimban_WW, Mining_Facility_Minor_Barren</Starting_Forces>
@@ -6728,7 +6838,23 @@
 		<Starting_Forces>Pirates, Malastare_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Thyferra_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Shola_WW, Pirate_Starbase_Lv1</Starting_Forces>
-		<Starting_Forces>Pirates, Agamar_WW, Pirate_Starbase_Lv1</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Pirate_Starbase_Lv2</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Commerce_Guild_Light_Cruiser_Anto_Kreegyr</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Fantail_Destroyer</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Fantail_Destroyer</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Munificent_Frigate</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Munificent_Frigate</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Quasar_Carrier</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, U571_CHG_Export_U</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Raxus_Corvette_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Raxus_Corvette_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, XX_777_Droid_Frigate_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, XX_777_Droid_Frigate_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Hardcell_Battle_Refit_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Hardcell_Battle_Refit_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Diamond_U</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Diamond_U</Starting_Forces>
 		<Starting_Forces>Pirates, Ringo_Vinda_WW, Pirate_Starbase_Lv2</Starting_Forces>
 		<Starting_Forces>Pirates, Ringo_Vinda_WW, SOA_Orbital_HQ</Starting_Forces>
 		<Starting_Forces>Pirates, Ringo_Vinda_WW, Nebulon_B_Frigate_SOA_Clay</Starting_Forces>
@@ -6743,6 +6869,10 @@
 		<Starting_Forces>Pirates, Ringo_Vinda_WW, CR-90_Corvette_SOA_Ratboy</Starting_Forces>
 		<Starting_Forces>Pirates, Ringo_Vinda_WW, CR-90_Corvette_SOA_Phil</Starting_Forces>
 		<Starting_Forces>Pirates, Ringo_Vinda_WW, CR-90_Corvette_SOA_Gemma</Starting_Forces>
+		<Starting_Forces>Pirates, Ringo_Vinda_WW, CR-90_Corvette_SOA_Tara</Starting_Forces>
+		<Starting_Forces>Pirates, Ringo_Vinda_WW, CR-90_Corvette_SOA_Kozik</Starting_Forces>
+		<Starting_Forces>Pirates, Ringo_Vinda_WW, Neutron_Star_Bulk_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Ringo_Vinda_WW, Neutron_Star_Bulk_Cruiser</Starting_Forces>
 		<Starting_Forces>Pirates, Arkania_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Mechis_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Nkllon_WW, Pirate_Starbase_Lv2</Starting_Forces>
@@ -7495,8 +7625,9 @@
 		<Starting_Forces>Underworld, Teth_WW, Mercenary_TD_Regiment</Starting_Forces>
 		<Starting_Forces>Underworld, Utegetu_Nebula_WW, Underworld_Star_Base_2</Starting_Forces>
 		<Starting_Forces>Underworld, Utegetu_Nebula_WW, U_Satellite_Defence_Grid</Starting_Forces>
-		<!-- CIS: 13 lines, from the start where CIS is not the human (Rebel) -->
+		<!-- CIS: 14 lines, from the start where CIS is not the human (Rebel) -->
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Star_Base_3</Starting_Forces>
+		<Starting_Forces>CIS, Mustafar_WW, Lucrehulk_Junker_CIS</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Shipyard_1</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Shipyard_2</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Shipyard_3</Starting_Forces>
@@ -7742,7 +7873,7 @@
 		<Starting_Forces>Warlords, Ansion_WW, Minor_Shipyard_Warlords</Starting_Forces>
 		<Starting_Forces>Warlords, Ansion_WW, Minor_Outpost_Warlords</Starting_Forces>
 		<Starting_Forces>Warlords, Ansion_WW, Vindicator_Cruiser_Warlords</Starting_Forces>
-		<!-- Pirates: 357 lines, from the start where Pirates is not the human (Rebel) -->
+		<!-- Pirates: 384 lines, from the start where Pirates is not the human (Rebel) -->
 		<Starting_Forces>Pirates, Geonosis_WW, Pirate_Starbase_Lv2</Starting_Forces>
 		<Starting_Forces>Pirates, Geonosis_WW, Lucrehulk_Battleship_CIS</Starting_Forces>
 		<Starting_Forces>Pirates, Geonosis_WW, DH-OMNI_Supplyship_CIS</Starting_Forces>
@@ -7828,7 +7959,15 @@
 		<Starting_Forces>Pirates, Felucia_WW, Acclamator</Starting_Forces>
 		<Starting_Forces>Pirates, Zeltros_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Syvris_WW, Pirate_Starbase_Lv1</Starting_Forces>
-		<Starting_Forces>Pirates, Bothawui_WW, Pirate_Starbase_Lv1</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Pirate_Starbase_Lv2</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Quasar_Carrier</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Quasar_Carrier</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, U571_CHG_Export_U</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, U571_CHG_Export_U</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
 		<Starting_Forces>Pirates, Mimban_WW, Pirate_Starbase_Lv2</Starting_Forces>
 		<Starting_Forces>Pirates, Mimban_WW, Minor_Outpost_Cartels</Starting_Forces>
 		<Starting_Forces>Pirates, Mimban_WW, Savage_Destroyer_Crimson_Dawn</Starting_Forces>
@@ -7890,7 +8029,23 @@
 		<Starting_Forces>Pirates, Thyferra_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Shola_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Saleucami_WW, Pirate_Starbase_Lv1</Starting_Forces>
-		<Starting_Forces>Pirates, Agamar_WW, Pirate_Starbase_Lv1</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Pirate_Starbase_Lv2</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Commerce_Guild_Light_Cruiser_Anto_Kreegyr</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Fantail_Destroyer</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Fantail_Destroyer</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Munificent_Frigate</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Munificent_Frigate</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Quasar_Carrier</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, U571_CHG_Export_U</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Raxus_Corvette_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Raxus_Corvette_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, XX_777_Droid_Frigate_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, XX_777_Droid_Frigate_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Hardcell_Battle_Refit_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Hardcell_Battle_Refit_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Diamond_U</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Diamond_U</Starting_Forces>
 		<Starting_Forces>Pirates, Ringo_Vinda_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Arkania_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Mechis_WW, Pirate_Starbase_Lv1</Starting_Forces>
@@ -8083,6 +8238,9 @@
 		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Ratboy</Starting_Forces>
 		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Phil</Starting_Forces>
 		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Gemma</Starting_Forces>
+		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Tara</Starting_Forces>
+		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Kozik</Starting_Forces>
+		<Starting_Forces>Pirates, Ord_Mantell_WW, Lucrehulk_Junker</Starting_Forces>
 		<Starting_Forces>Pirates, Ithor_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Borosk_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Garqi_WW, Pirate_Starbase_Lv1</Starting_Forces>
@@ -8843,7 +9001,7 @@
 		<Starting_Forces>Underworld, Rodia_WW, Trireme_Gunship</Starting_Forces>
 		<Starting_Forces>Underworld, Rodia_WW, Trireme_Gunship</Starting_Forces>
 		<Starting_Forces>Underworld, Rodia_WW, Trireme_Gunship</Starting_Forces>
-		<!-- CIS: 31 lines, from the start where CIS is not the human (Rebel) -->
+		<!-- CIS: 33 lines, from the start where CIS is not the human (Rebel) -->
 		<Starting_Forces>CIS, Geonosis_WW, CIS_Star_Base_2</Starting_Forces>
 		<Starting_Forces>CIS, Geonosis_WW, CIS_Shipyard_1</Starting_Forces>
 		<Starting_Forces>CIS, Geonosis_WW, CIS_Shipyard_2</Starting_Forces>
@@ -8865,6 +9023,7 @@
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Tank_Regiment</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Assault_Regiment</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, Intemptor</Starting_Forces>
+		<Starting_Forces>CIS, Mustafar_WW, Lucrehulk_Junker_CIS</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, CIS_Star_Base_3</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, CIS_Shipyard_1</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, CIS_Shipyard_2</Starting_Forces>
@@ -8875,6 +9034,7 @@
 		<Starting_Forces>CIS, Muunilinst_WW, Munificent_Frigate_CIS</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, Munificent_Frigate_CIS</Starting_Forces>
 		<Starting_Forces>CIS, Muunilinst_WW, Defiance_Banner</Starting_Forces>
+		<Starting_Forces>CIS, Muunilinst_WW, Lucrehulk_Junker_CIS</Starting_Forces>
 		<!-- Republic: 41 lines, from the start where Republic is not the human (Rebel) -->
 		<Starting_Forces>Republic, Alderaan_WW, Republic_Star_Base_1</Starting_Forces>
 		<Starting_Forces>Republic, Alderaan_WW, Republic_Outpost_Temperate</Starting_Forces>
@@ -9107,7 +9267,7 @@
 		<Starting_Forces>Warlords, AetenII_WW, Gladiator_Star_Destroyer_Warlords</Starting_Forces>
 		<Starting_Forces>Warlords, AetenII_WW, Nebulon_B_Frigate_Warlords</Starting_Forces>
 		<Starting_Forces>Warlords, AetenII_WW, Nebulon_B_Frigate_Warlords</Starting_Forces>
-		<!-- Pirates: 552 lines, from the start where Pirates is not the human (Rebel) -->
+		<!-- Pirates: 572 lines, from the start where Pirates is not the human (Rebel) -->
 		<Starting_Forces>Pirates, Serenno_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, SJWorlds_WW, Pirate_Starbase_Lv2</Starting_Forces>
 		<Starting_Forces>Pirates, SJWorlds_WW, Pirate_Golan_1_Orbital</Starting_Forces>
@@ -9402,6 +9562,22 @@
 		<Starting_Forces>Pirates, Saleucami_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Saleucami_WW, Lucrehulk_Junker</Starting_Forces>
 		<Starting_Forces>Pirates, Agamar_WW, Pirate_Starbase_Lv2</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Commerce_Guild_Light_Cruiser_Anto_Kreegyr</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Fantail_Destroyer</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Fantail_Destroyer</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Munificent_Frigate</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Munificent_Frigate</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Quasar_Carrier</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, U571_CHG_Export_U</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Raxus_Corvette_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Raxus_Corvette_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, XX_777_Droid_Frigate_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, XX_777_Droid_Frigate_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Hardcell_Battle_Refit_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Hardcell_Battle_Refit_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Diamond_U</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Diamond_U</Starting_Forces>
 		<Starting_Forces>Pirates, Ringo_Vinda_WW, Pirate_Starbase_Lv2</Starting_Forces>
 		<Starting_Forces>Pirates, Ringo_Vinda_WW, SOA_Orbital_HQ</Starting_Forces>
 		<Starting_Forces>Pirates, Ringo_Vinda_WW, Nebulon_B_Frigate_SOA_Clay</Starting_Forces>
@@ -9416,6 +9592,10 @@
 		<Starting_Forces>Pirates, Ringo_Vinda_WW, CR-90_Corvette_SOA_Ratboy</Starting_Forces>
 		<Starting_Forces>Pirates, Ringo_Vinda_WW, CR-90_Corvette_SOA_Phil</Starting_Forces>
 		<Starting_Forces>Pirates, Ringo_Vinda_WW, CR-90_Corvette_SOA_Gemma</Starting_Forces>
+		<Starting_Forces>Pirates, Ringo_Vinda_WW, CR-90_Corvette_SOA_Tara</Starting_Forces>
+		<Starting_Forces>Pirates, Ringo_Vinda_WW, CR-90_Corvette_SOA_Kozik</Starting_Forces>
+		<Starting_Forces>Pirates, Ringo_Vinda_WW, Neutron_Star_Bulk_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Ringo_Vinda_WW, Neutron_Star_Bulk_Cruiser</Starting_Forces>
 		<Starting_Forces>Pirates, Arkania_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Mechis_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Nkllon_WW, Pirate_Starbase_Lv2</Starting_Forces>
@@ -10227,23 +10407,23 @@
 	<!-- valhalla: starts Rebel, Empire, Underworld, CIS, Republic -->
 	<Campaign Name="GC_Standard_Valhalla_Web_Way_MP">
 
-		<Campaign_Set> Web_Way51_MP </Campaign_Set>
+		<Campaign_Set>Web_Way51_MP</Campaign_Set>
 		<Sort_Order>18</Sort_Order>
 
-		<Text_ID> GC_WEB_WAY_VALHALLA_STANDARD </Text_ID>
-		<Description_Text> 
+		<Text_ID>GC_WEB_WAY_VALHALLA_STANDARD</Text_ID>
+		<Description_Text>
 		GC_WEB_WAY_CASUAL_VALHALLA_DISC
 		</Description_Text>
 
-		<Camera_Shift_X> 600.0 </Camera_Shift_X>
-		<Camera_Shift_Y> -320.0 </Camera_Shift_Y>
-		<Camera_Distance> 1200.0 </Camera_Distance>
+		<Camera_Shift_X>600.0</Camera_Shift_X>
+		<Camera_Shift_Y>-320.0</Camera_Shift_Y>
+		<Camera_Distance>1200.0</Camera_Distance>
 
 		<Human_Victory_Conditions>
 			Galactic_Control_Named_Planets
 		</Human_Victory_Conditions>
 
-		<Human_Victory_Planet_Names> Etti_IV_WW, Endor_WW, Hapes_WW, SJWorlds_WW, Csilla_WW, Kaas_WW, MonCalamari_WW </Human_Victory_Planet_Names>
+		<Human_Victory_Planet_Names>Etti_IV_WW, Endor_WW, Hapes_WW, SJWorlds_WW, Csilla_WW, Kaas_WW, MonCalamari_WW</Human_Victory_Planet_Names>
 
 		<AI_Victory_Conditions>
 			Galactic_All_Planets_Controlled
@@ -10306,17 +10486,17 @@
 		WW_305, WW_306, WW_308, WW_309
 		</Trade_Routes>
 
-		<Home_Location> Rebel, Yavin_WW </Home_Location>
-		<Home_Location> Empire, Coruscant2_WW </Home_Location>
-		<Home_Location> Underworld, Tatooine2_WW </Home_Location>
-		<Home_Location> Mandalorians, Mandalore_WW </Home_Location>
-		<Home_Location> Hapan, Hapes_WW </Home_Location>
-		<Home_Location> CIS, Mustafar_WW </Home_Location>
-		<Home_Location> CSA, Etti_IV_WW </Home_Location>
-		<Home_Location> Republic, Kamino_WW </Home_Location>
-		<Home_Location> Warlords, Csilla_WW </Home_Location>
-		<Home_Location> Cartels, NalHutta_WW </Home_Location>
-		<Home_Location> Sith, Kaas_WW </Home_Location>
+		<Home_Location>Rebel, Yavin_WW</Home_Location>
+		<Home_Location>Empire, Coruscant2_WW</Home_Location>
+		<Home_Location>Underworld, Tatooine2_WW</Home_Location>
+		<Home_Location>Mandalorians, Mandalore_WW</Home_Location>
+		<Home_Location>Hapan, Hapes_WW</Home_Location>
+		<Home_Location>CIS, Mustafar_WW</Home_Location>
+		<Home_Location>CSA, Etti_IV_WW</Home_Location>
+		<Home_Location>Republic, Kamino_WW</Home_Location>
+		<Home_Location>Warlords, Csilla_WW</Home_Location>
+		<Home_Location>Cartels, NalHutta_WW</Home_Location>
+		<Home_Location>Sith, Kaas_WW</Home_Location>
 
 		<Starting_Active_Player>Hostile</Starting_Active_Player>
 		<Is_Multiplayer>Yes</Is_Multiplayer>
@@ -10346,18 +10526,18 @@
 		<AI_Player_Control> Warlords, GC_MinorAi </AI_Player_Control>
 		<AI_Player_Control> Pirates, GC_PiratesAi </AI_Player_Control>
 
-		<Markup_Filename>Empire, RemakeHints </Markup_Filename>
-		<Markup_Filename>Pirates, RemakeHints </Markup_Filename>
-		<Markup_Filename>Rebel, RemakeHints </Markup_Filename>
-		<Markup_Filename>Underworld, RemakeHints </Markup_Filename>
-		<Markup_Filename>Mandalorians, RemakeHints </Markup_Filename>
-		<Markup_Filename>Hapan, RemakeHints </Markup_Filename>
-		<Markup_Filename>CIS, RemakeHints </Markup_Filename>
-		<Markup_Filename>CSA, RemakeHints </Markup_Filename>
-		<Markup_Filename>Republic, RemakeHints </Markup_Filename>
-		<Markup_Filename>Warlords, RemakeHints </Markup_Filename>
-		<Markup_Filename>Cartels, RemakeHints </Markup_Filename>
-		<Markup_Filename>Sith, RemakeHints </Markup_Filename>
+		<Markup_Filename>Empire, RemakeHints</Markup_Filename>
+		<Markup_Filename>Pirates, RemakeHints</Markup_Filename>
+		<Markup_Filename>Rebel, RemakeHints</Markup_Filename>
+		<Markup_Filename>Underworld, RemakeHints</Markup_Filename>
+		<Markup_Filename>Mandalorians, RemakeHints</Markup_Filename>
+		<Markup_Filename>Hapan, RemakeHints</Markup_Filename>
+		<Markup_Filename>CIS, RemakeHints</Markup_Filename>
+		<Markup_Filename>CSA, RemakeHints</Markup_Filename>
+		<Markup_Filename>Republic, RemakeHints</Markup_Filename>
+		<Markup_Filename>Warlords, RemakeHints</Markup_Filename>
+		<Markup_Filename>Cartels, RemakeHints</Markup_Filename>
+		<Markup_Filename>Sith, RemakeHints</Markup_Filename>
 
 		<Supports_Custom_Settings>True</Supports_Custom_Settings>
 		<Show_Completed_Tab>True</Show_Completed_Tab>
@@ -10427,7 +10607,7 @@
 		<Starting_Forces>Underworld, Tatooine2_WW, Mercenary_TD_Regiment</Starting_Forces>
 		<Starting_Forces>Underworld, Tatooine2_WW, Mercenary_Tank_Regiment</Starting_Forces>
 		<Starting_Forces>Underworld, Tatooine2_WW, Droid_Armored_Infantry</Starting_Forces>
-		<!-- CIS: 15 lines, from the start where CIS is not the human (Underworld) -->
+		<!-- CIS: 16 lines, from the start where CIS is not the human (Underworld) -->
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Star_Base_3</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Shipyard_1</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, CIS_Shipyard_2</Starting_Forces>
@@ -10443,6 +10623,7 @@
 		<Starting_Forces>CIS, Mustafar_WW, Intemptor</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, Defiance_Banner</Starting_Forces>
 		<Starting_Forces>CIS, Mustafar_WW, Ventress_Fanblade_GCW</Starting_Forces>
+		<Starting_Forces>CIS, Mustafar_WW, Lucrehulk_Junker_CIS</Starting_Forces>
 		<!-- Republic: 10 lines, from the start where Republic is not the human (Rebel) -->
 		<Starting_Forces>Republic, Kamino_WW, Republic_Star_Base_3</Starting_Forces>
 		<Starting_Forces>Republic, Kamino_WW, Republic_Shipyard_1</Starting_Forces>
@@ -10499,7 +10680,7 @@
 		<Starting_Forces>CSA, Etti_IV_WW, Minor_Starbase_CSA_3</Starting_Forces>
 		<!-- Warlords: 1 lines, from the start where Warlords is not the human (Rebel) -->
 		<Starting_Forces>Warlords, Csilla_WW, Minor_Starbase_Warlords_3</Starting_Forces>
-		<!-- Pirates: 161 lines, from the start where Pirates is not the human (Rebel) -->
+		<!-- Pirates: 188 lines, from the start where Pirates is not the human (Rebel) -->
 		<Starting_Forces>Pirates, Muunilinst_WW, Pirate_Starbase_Lv2</Starting_Forces>
 		<Starting_Forces>Pirates, Cato_Neimoidia_WW, Pirate_Starbase_Lv2</Starting_Forces>
 		<Starting_Forces>Pirates, Rothana_WW, Pirate_Starbase_Lv2</Starting_Forces>
@@ -10527,7 +10708,23 @@
 		<Starting_Forces>Pirates, Shola_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Taris_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Telos_WW, Pirate_Starbase_Lv1</Starting_Forces>
-		<Starting_Forces>Pirates, Agamar_WW, Pirate_Starbase_Lv1</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Pirate_Starbase_Lv2</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Commerce_Guild_Light_Cruiser_Anto_Kreegyr</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Fantail_Destroyer</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Fantail_Destroyer</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Munificent_Frigate</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Munificent_Frigate</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Quasar_Carrier</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, U571_CHG_Export_U</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Raxus_Corvette_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Raxus_Corvette_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, XX_777_Droid_Frigate_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, XX_777_Droid_Frigate_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Hardcell_Battle_Refit_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Hardcell_Battle_Refit_CIS</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Diamond_U</Starting_Forces>
+		<Starting_Forces>Pirates, Agamar_WW, Diamond_U</Starting_Forces>
 		<Starting_Forces>Pirates, Anaxes_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Ansion_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Axxila_WW, Pirate_Starbase_Lv1</Starting_Forces>
@@ -10589,7 +10786,15 @@
 		<Starting_Forces>Pirates, YagDhul_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Zeltros_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Alderaan_WW, Pirate_Starbase_Lv1</Starting_Forces>
-		<Starting_Forces>Pirates, Bothawui_WW, Pirate_Starbase_Lv1</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Pirate_Starbase_Lv2</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Quasar_Carrier</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Quasar_Carrier</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, U571_CHG_Export_U</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, U571_CHG_Export_U</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
+		<Starting_Forces>Pirates, Bothawui_WW, Bothan_Assault_Cruiser</Starting_Forces>
 		<Starting_Forces>Pirates, Boz_Pity_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Brentaal_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, Champala_WW, Pirate_Starbase_Lv1</Starting_Forces>
@@ -10654,6 +10859,9 @@
 		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Ratboy</Starting_Forces>
 		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Phil</Starting_Forces>
 		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Gemma</Starting_Forces>
+		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Tara</Starting_Forces>
+		<Starting_Forces>Pirates, Ord_Mantell_WW, CR-90_Corvette_SOA_Kozik</Starting_Forces>
+		<Starting_Forces>Pirates, Ord_Mantell_WW, Lucrehulk_Junker</Starting_Forces>
 		<Starting_Forces>Pirates, The_Redoubt_WW, Pirate_Starbase_Lv1</Starting_Forces>
 		<Starting_Forces>Pirates, The_Redoubt_WW, Acclamator_II_Wack</Starting_Forces>
 		<Starting_Forces>Pirates, Abregado_Rae_WW, Pirate_Starbase_Lv1</Starting_Forces>
