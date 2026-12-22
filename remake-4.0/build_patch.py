@@ -221,7 +221,10 @@ def main():
     shutil.copytree(SHIPPED, out, ignore=shutil.ignore_patterns("UNIT_FILTER_*", "Unit_Filter_*",
                                                               # the friend's proof of concept; replaced by mp_campaigns.py
                                                               "Campaigns_Imperial_Web_Way_GCW.xml", "Story_Plots_*_Web_Way_Full_MP.xml",
-                                                              "Campaigns_EAWR_MP.xml"))
+                                                              "Campaigns_EAWR_MP.xml",
+                                                              # its comma fix is in the submod itself since 2026-12-21; never
+                                                              # carry the old copy over from an older patch folder
+                                                              "Conquer_Enemy_Planet.lua"))
     dest = out / "Data" / "Scripts" / "Story"; dest.mkdir(parents=True, exist_ok=True)
     for low, (path, mod) in sorted(winners.items()):
         data = without_tray_block(path.read_bytes())
