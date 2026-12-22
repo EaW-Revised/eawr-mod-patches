@@ -1,0 +1,7 @@
+<!-- Build queue limit of 15, and a smaller guard range for space units. -->
+<patch>
+  <file path="Xml/GameConstants.xml">
+    <set sel="/GameConstants/Max_Build_Queue" value="15" create="yes"/>
+    <set sel="/GameConstants/Space_Guard_Range" old="2000" value="750"/>
+  </file>
+</patch>

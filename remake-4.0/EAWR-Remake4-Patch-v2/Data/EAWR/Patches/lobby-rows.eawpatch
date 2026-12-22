@@ -1,0 +1,285 @@
+<!-- Lobby player rows 4 to 8, in the LAN and the internet dialog. The mod has them commented out. -->
+<patch>
+  <file path="Resources/GuiDialog/GuiDialogs.rc">
+    <edit>
+      <find>
+    // COMBOBOX        IDC_PLAYER_NAME_8,494,332,155,128,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_NAME_7,494,299,155,128,CBS_DROPDOWN | 
+    //              CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_NAME_6,494,266,155,128,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_NAME_5,494,233,155,128,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_NAME_4,494,200,155,128,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+      </find>
+      <put>
+    COMBOBOX        IDC_PLAYER_NAME_8,494,332,155,128,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_NAME_7,494,299,155,128,CBS_DROPDOWN | 
+                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_NAME_6,494,266,155,128,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_NAME_5,494,233,155,128,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_NAME_4,494,200,155,128,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+      </put>
+    </edit>
+    <edit>
+      <find>
+    // COMBOBOX        IDC_PLAYER_FACTION_8,653,332,115,120,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_FACTION_7,653,299,115,120,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_FACTION_6,653,266,115,120,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_FACTION_5,653,233,115,120,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_FACTION_4,653,200,115,120,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+      </find>
+      <put>
+    COMBOBOX        IDC_PLAYER_FACTION_8,653,332,115,120,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_FACTION_7,653,299,115,120,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_FACTION_6,653,266,115,120,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_FACTION_5,653,233,115,120,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_FACTION_4,653,200,115,120,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+      </put>
+    </edit>
+    <edit>
+      <find>
+    // COMBOBOX        IDC_PLAYER_COLOR_8,772,332,75,216,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_COLOR_7,772,299,75,216,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_COLOR_6,772,266,75,216,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_COLOR_5,772,233,75,216,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_COLOR_4,772,200,75,216,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+      </find>
+      <put>
+    COMBOBOX        IDC_PLAYER_COLOR_8,772,332,75,216,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_COLOR_7,772,299,75,216,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_COLOR_6,772,266,75,216,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_COLOR_5,772,233,75,216,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_COLOR_4,772,200,75,216,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+      </put>
+    </edit>
+    <edit>
+      <find>
+    // CONTROL         "Custom2",IDC_ACCEPT_PLAYER_4,"PETROGLYPH_DIALOG_IMAGE",
+    //                 WS_TABSTOP,472,202,20,20
+    // CONTROL         "Custom2",IDC_ACCEPT_PLAYER_5,"PETROGLYPH_DIALOG_IMAGE",
+    //                 WS_TABSTOP,472,235,20,20
+    // CONTROL         "Custom2",IDC_ACCEPT_PLAYER_6,"PETROGLYPH_DIALOG_IMAGE",
+    //                 WS_TABSTOP,472,268,20,20
+    // CONTROL         "Custom2",IDC_ACCEPT_PLAYER_7,"PETROGLYPH_DIALOG_IMAGE",
+    //                 WS_TABSTOP,472,301,20,20
+    // CONTROL         "Custom2",IDC_ACCEPT_PLAYER_8,"PETROGLYPH_DIALOG_IMAGE",
+    //                 WS_TABSTOP,472,334,20,20
+      </find>
+      <put>
+    CONTROL         "Custom2",IDC_ACCEPT_PLAYER_4,"PETROGLYPH_DIALOG_IMAGE",
+                    WS_TABSTOP,472,202,20,20
+    CONTROL         "Custom2",IDC_ACCEPT_PLAYER_5,"PETROGLYPH_DIALOG_IMAGE",
+                    WS_TABSTOP,472,235,20,20
+    CONTROL         "Custom2",IDC_ACCEPT_PLAYER_6,"PETROGLYPH_DIALOG_IMAGE",
+                    WS_TABSTOP,472,268,20,20
+    CONTROL         "Custom2",IDC_ACCEPT_PLAYER_7,"PETROGLYPH_DIALOG_IMAGE",
+                    WS_TABSTOP,472,301,20,20
+    CONTROL         "Custom2",IDC_ACCEPT_PLAYER_8,"PETROGLYPH_DIALOG_IMAGE",
+                    WS_TABSTOP,472,334,20,20
+      </put>
+    </edit>
+    <edit>
+      <find>
+    // CONTROL         "Custom2",IDC_STATUS_PLAYER_4,"PETROGLYPH_DIALOG_IMAGE",
+    //                 WS_TABSTOP,451,202,20,20
+    // CONTROL         "Custom2",IDC_STATUS_PLAYER_5,"PETROGLYPH_DIALOG_IMAGE",
+    //                 WS_TABSTOP,451,235,20,20
+    // CONTROL         "Custom2",IDC_STATUS_PLAYER_6,"PETROGLYPH_DIALOG_IMAGE",
+    //                 WS_TABSTOP,451,268,20,20
+    // CONTROL         "Custom2",IDC_STATUS_PLAYER_7,"PETROGLYPH_DIALOG_IMAGE",
+    //                 WS_TABSTOP,451,301,20,20
+    // CONTROL         "Custom2",IDC_STATUS_PLAYER_8,"PETROGLYPH_DIALOG_IMAGE",
+    //                 WS_TABSTOP,451,334,20,20
+      </find>
+      <put>
+    CONTROL         "Custom2",IDC_STATUS_PLAYER_4,"PETROGLYPH_DIALOG_IMAGE",
+                    WS_TABSTOP,451,202,20,20
+    CONTROL         "Custom2",IDC_STATUS_PLAYER_5,"PETROGLYPH_DIALOG_IMAGE",
+                    WS_TABSTOP,451,235,20,20
+    CONTROL         "Custom2",IDC_STATUS_PLAYER_6,"PETROGLYPH_DIALOG_IMAGE",
+                    WS_TABSTOP,451,268,20,20
+    CONTROL         "Custom2",IDC_STATUS_PLAYER_7,"PETROGLYPH_DIALOG_IMAGE",
+                    WS_TABSTOP,451,301,20,20
+    CONTROL         "Custom2",IDC_STATUS_PLAYER_8,"PETROGLYPH_DIALOG_IMAGE",
+                    WS_TABSTOP,451,334,20,20
+      </put>
+    </edit>
+    <edit>
+      <find>
+    // COMBOBOX        IDC_PLAYER_TEAM_8,853,332,95,192,CBS_DROPDOWN | CBS_SORT | 
+    //                 WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_TEAM_7,853,299,95,192,CBS_DROPDOWN | CBS_SORT | 
+    //                 WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_TEAM_6,853,266,95,192,CBS_DROPDOWN | CBS_SORT | 
+    //                 WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_TEAM_5,853,233,95,192,CBS_DROPDOWN | CBS_SORT | 
+    //                 WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_TEAM_4,853,200,95,192,CBS_DROPDOWN | CBS_SORT | 
+    //                 WS_VSCROLL | WS_TABSTOP
+      </find>
+      <put>
+    COMBOBOX        IDC_PLAYER_TEAM_8,853,332,95,192,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_TEAM_7,853,299,95,192,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_TEAM_6,853,266,95,192,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_TEAM_5,853,233,95,192,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_TEAM_4,853,200,95,192,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+      </put>
+    </edit>
+    <edit>
+      <find>
+    // COMBOBOX        IDC_PLAYER_NAME_8,495,332,155,128,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_NAME_7,495,299,155,128,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_NAME_6,495,266,155,128,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_NAME_5,495,233,155,128,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_NAME_4,495,200,155,128,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+      </find>
+      <put>
+    COMBOBOX        IDC_PLAYER_NAME_8,495,332,155,128,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_NAME_7,495,299,155,128,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_NAME_6,495,266,155,128,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_NAME_5,495,233,155,128,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_NAME_4,495,200,155,128,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+      </put>
+    </edit>
+    <edit>
+      <find>
+    // COMBOBOX        IDC_PLAYER_FACTION_8,654,332,115,120,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_FACTION_7,654,299,115,120,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_FACTION_6,654,266,115,120,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_FACTION_5,654,233,115,120,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_FACTION_4,654,200,115,120,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+      </find>
+      <put>
+    COMBOBOX        IDC_PLAYER_FACTION_8,654,332,115,120,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_FACTION_7,654,299,115,120,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_FACTION_6,654,266,115,120,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_FACTION_5,654,233,115,120,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_FACTION_4,654,200,115,120,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+      </put>
+    </edit>
+    <edit>
+      <find>
+    // COMBOBOX        IDC_PLAYER_COLOR_8,773,332,75,216,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_COLOR_7,773,299,75,216,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_COLOR_6,773,266,75,216,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_COLOR_5,773,233,75,216,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_COLOR_4,773,200,75,216,CBS_DROPDOWN | 
+    //                 CBS_SORT | WS_VSCROLL | WS_TABSTOP
+      </find>
+      <put>
+    COMBOBOX        IDC_PLAYER_COLOR_8,773,332,75,216,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_COLOR_7,773,299,75,216,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_COLOR_6,773,266,75,216,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_COLOR_5,773,233,75,216,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_COLOR_4,773,200,75,216,CBS_DROPDOWN | 
+                    CBS_SORT | WS_VSCROLL | WS_TABSTOP
+      </put>
+    </edit>
+    <edit>
+      <find>
+    // CONTROL         "Custom2",IDC_ACCEPT_PLAYER_4,"PETROGLYPH_DIALOG_IMAGE",
+    //                 WS_TABSTOP,473,203,20,20
+    // CONTROL         "Custom2",IDC_ACCEPT_PLAYER_5,"PETROGLYPH_DIALOG_IMAGE",
+    //                 WS_TABSTOP,473,235,20,20
+    // CONTROL         "Custom2",IDC_ACCEPT_PLAYER_6,"PETROGLYPH_DIALOG_IMAGE",
+    //                 WS_TABSTOP,473,268,20,20
+    // CONTROL         "Custom2",IDC_ACCEPT_PLAYER_7,"PETROGLYPH_DIALOG_IMAGE",
+    //                 WS_TABSTOP,473,301,20,20
+    // CONTROL         "Custom2",IDC_ACCEPT_PLAYER_8,"PETROGLYPH_DIALOG_IMAGE",
+    //                 WS_TABSTOP,473,334,20,20
+    // COMBOBOX        IDC_PLAYER_TEAM_8,854,332,95,192,CBS_DROPDOWN | CBS_SORT | 
+    //                 WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_TEAM_7,854,299,95,192,CBS_DROPDOWN | CBS_SORT | 
+    //                 WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_TEAM_6,854,266,95,192,CBS_DROPDOWN | CBS_SORT | 
+    //                 WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_TEAM_5,854,233,95,192,CBS_DROPDOWN | CBS_SORT | 
+    //                 WS_VSCROLL | WS_TABSTOP
+    // COMBOBOX        IDC_PLAYER_TEAM_4,854,200,95,192,CBS_DROPDOWN | CBS_SORT | 
+    //                 WS_VSCROLL | WS_TABSTOP
+      </find>
+      <put>
+    CONTROL         "Custom2",IDC_ACCEPT_PLAYER_4,"PETROGLYPH_DIALOG_IMAGE",
+                    WS_TABSTOP,473,203,20,20
+    CONTROL         "Custom2",IDC_ACCEPT_PLAYER_5,"PETROGLYPH_DIALOG_IMAGE",
+                    WS_TABSTOP,473,235,20,20
+    CONTROL         "Custom2",IDC_ACCEPT_PLAYER_6,"PETROGLYPH_DIALOG_IMAGE",
+                    WS_TABSTOP,473,268,20,20
+    CONTROL         "Custom2",IDC_ACCEPT_PLAYER_7,"PETROGLYPH_DIALOG_IMAGE",
+                    WS_TABSTOP,473,301,20,20
+    CONTROL         "Custom2",IDC_ACCEPT_PLAYER_8,"PETROGLYPH_DIALOG_IMAGE",
+                    WS_TABSTOP,473,334,20,20
+    COMBOBOX        IDC_PLAYER_TEAM_8,854,332,95,192,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_TEAM_7,854,299,95,192,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_TEAM_6,854,266,95,192,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_TEAM_5,854,233,95,192,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_PLAYER_TEAM_4,854,200,95,192,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+      </put>
+    </edit>
+  </file>
+</patch>

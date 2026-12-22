@@ -1,0 +1,20 @@
+<!-- A closing brace is missing after Kota_Redeemer, so the whole Rebel unit table fails to load. -->
+<patch>
+  <file path="Scripts/Library/LibUnitTable_WW_R.lua">
+    <edit>
+      <find>
+        UnitName = "Kota_Redeemer",
+        IsBuildable = false,
+        Category = "SpaceBuildings",
+        --**********SPACE CAPITALS***********
+      </find>
+      <put>
+        UnitName = "Kota_Redeemer",
+        IsBuildable = false,
+        Category = "SpaceBuildings",
+    },
+        --**********SPACE CAPITALS***********
+      </put>
+    </edit>
+  </file>
+</patch>

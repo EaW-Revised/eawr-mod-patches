@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" ?>
+
+
+<Story_Mode_Plots>
+
+	<Lua_Script></Lua_Script>
+	<Active_Plot>Story_SandBox_Minors_Sith_WW.xml</Active_Plot>
+	
+	<Lua_Script>Unit_Filter_WW_Sith</Lua_Script>
+	<Active_Plot>Filter_Sith.xml</Active_Plot>
+
+	<Lua_Script>Spawn_Neutral_Reinforcements_Web_Way</Lua_Script>	
+	<Active_Plot>Story_Sandbox_Hero_AI_Timers_Minors_Sith.xml</Active_Plot>
+
+</Story_Mode_Plots>

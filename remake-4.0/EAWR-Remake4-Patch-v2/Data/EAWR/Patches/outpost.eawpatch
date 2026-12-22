@@ -1,0 +1,7 @@
+<!-- The minor outpost no longer speeds up production. -->
+<patch>
+  <file path="Xml/Buildings/Ground/GC/Minor/Outpost.xml">
+    <set sel="/SpecialStructures/SpecialStructure[@Name='Minor_Outpost_Default']/Abilities/Reduce_Production_Time_Ability[@Name='Production_Time']/Time_Reduction_Percentage"
+         old="-0.75" value="0"/>
+  </file>
+</patch>

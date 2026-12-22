@@ -1,0 +1,29 @@
+<!-- Locking or unlocking Piett no longer touches every other capital ship. -->
+<patch>
+  <file path="Scripts/Story/Unit_Filter_WW_E.lua">
+    <edit>
+      <find>
+            unit_table1 = GetBuildableWithCategory(_GUnitList, "SpaceCapitals")
+            Lock_List(unit_table, filter_xml)
+            SetBuildable(_GUnitList, "Piett_Executor_P1", false)
+            unit_table = GetBuildableWithCategory(_GUnitList, "SpaceCapitals")
+            Unlock_List(unit_table, filter_xml)
+      </find>
+      <put>
+            SetBuildable(_GUnitList, "Piett_Executor_P1", false)
+            Lock_List({"Piett_Executor_P1"}, filter_xml)
+      </put>
+    </edit>
+    <edit>
+      <find>
+            SetBuildable(_GUnitList, "Piett_Executor_P1", true)
+            unit_table = GetBuildableWithCategory(_GUnitList, "SpaceCapitals")
+            Unlock_List(unit_table, filter_xml)
+      </find>
+      <put>
+            SetBuildable(_GUnitList, "Piett_Executor_P1", true)
+            Unlock_List({"Piett_Executor_P1"}, filter_xml)
+      </put>
+    </edit>
+  </file>
+</patch>

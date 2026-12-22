@@ -1,0 +1,23 @@
+<!-- Registers our multiplayer campaigns. The minor factions cannot be picked by a player. -->
+<patch>
+  <file path="Xml/CampaignFiles.xml">
+    <add sel="/Campaign_Files/File[.='Campaigns_Dummies.xml']" pos="after">
+      <File>Campaigns_EAWR_MP.xml</File>
+    </add>
+  </file>
+  <file path="Xml/Factions_Minors.xml">
+    <set sel="/Factions/Faction[@Name='CSA']/Is_Playable" value="False"/>
+    <set sel="/Factions/Faction[@Name='Warlords']/Is_Playable" value="False"/>
+    <set sel="/Factions/Faction[@Name='Hapan']/Is_Playable" value="False"/>
+    <set sel="/Factions/Faction[@Name='Mandalorians']/Is_Playable" value="False"/>
+    <set sel="/Factions/Faction[@Name='Consortium']/Is_Playable" value="False"/>
+    <set sel="/Factions/Faction[@Name='Cartels']/Is_Playable" value="False"/>
+    <set sel="/Factions/Faction[@Name='BlackSun']/Is_Playable" value="False"/>
+    <set sel="/Factions/Faction[@Name='Moffs']/Is_Playable" value="False"/>
+    <set sel="/Factions/Faction[@Name='Junta']/Is_Playable" value="False"/>
+    <set sel="/Factions/Faction[@Name='Hand']/Is_Playable" value="False"/>
+    <set sel="/Factions/Faction[@Name='DarkEmpire']/Is_Playable" value="False"/>
+    <set sel="/Factions/Faction[@Name='Extremists']/Is_Playable" value="False"/>
+    <set sel="/Factions/Faction[@Name='Calamari']/Is_Playable" value="False"/>
+  </file>
+</patch>

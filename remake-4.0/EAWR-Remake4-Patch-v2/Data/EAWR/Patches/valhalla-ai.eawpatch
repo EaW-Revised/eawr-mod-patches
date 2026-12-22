@@ -1,0 +1,19 @@
+<!-- Single-player Valhalla: the six minor factions get their normal AI and story in every version of the campaign. -->
+<patch>
+  <file path="Xml/Campaigns_Imperial_Web_Way_Valhalla.xml">
+    <set sel="/Campaigns/Campaign/AI_Player_Control[.='Mandalorians, GC_PiratesAi']" matches="all" value="Mandalorians, GC_MinorAi"/>
+    <set sel="/Campaigns/Campaign/AI_Player_Control[.='Hapan, GC_PiratesAi']" matches="all" value="Hapan, GC_MinorAi"/>
+    <set sel="/Campaigns/Campaign/AI_Player_Control[.='CSA, GC_PiratesAi']" matches="all" value="CSA, GC_MinorAi"/>
+    <set sel="/Campaigns/Campaign/AI_Player_Control[.='Warlords, GC_PiratesAi']" matches="all" value="Warlords, GC_MinorAi"/>
+    <set sel="/Campaigns/Campaign/AI_Player_Control[.='Cartels, GC_PiratesAi']" matches="all" value="Cartels, GC_MinorAi"/>
+    <set sel="/Campaigns/Campaign/AI_Player_Control[.='Sith, GC_PiratesAi']" matches="all" value="Sith, GC_MinorAi"/>
+    <add sel="/Campaigns/Campaign" matches="all">
+      <Story_Name>Sith, Story_Plots_Minors_Sith_WW.xml</Story_Name>
+      <Story_Name>Mandalorians, Story_Plots_Minors_Mandalorians_WW.xml</Story_Name>
+      <Story_Name>Hapan, Story_Plots_Minors_Hapan_WW.xml</Story_Name>
+      <Story_Name>Cartels, Story_Plots_Minors_Cartels_WW.xml</Story_Name>
+      <Story_Name>CSA, Story_Plots_Minors_CSA_WW.xml</Story_Name>
+      <Story_Name>Warlords, Story_Plots_Minors_Warlords_WW.xml</Story_Name>
+    </add>
+  </file>
+</patch>

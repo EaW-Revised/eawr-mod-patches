@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" ?>
+
+
+<Story_Mode_Plots>
+
+	<Lua_Script></Lua_Script>
+	<Active_Plot>Story_SandBox_Minors_Republic_WW_CW.xml</Active_Plot>
+	
+	<Lua_Script>Unit_Filter_WW_Republic</Lua_Script>
+	<Active_Plot>Filter_Republic.xml</Active_Plot>
+	
+	<Lua_Script>Spawn_Neutral_Reinforcements_Web_Way</Lua_Script>
+	<Active_Plot>Research/Story/Tech_Levels_Republic_WW_MP.xml</Active_Plot>
+	<Lua_Script>EAWR_Tech_Push</Lua_Script>
+	<Active_Plot>Research/Story/EAWR_Tech_Push_MP.xml</Active_Plot>
+
+</Story_Mode_Plots>

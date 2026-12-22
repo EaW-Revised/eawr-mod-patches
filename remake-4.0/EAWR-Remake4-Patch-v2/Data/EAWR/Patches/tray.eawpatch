@@ -1,0 +1,20 @@
+<!-- Unit filters as a view of one player's screen: no pause, no unit locks. Six story files and nine scripts together. -->
+<patch>
+  <file path="Xml/Filter_CIS.xml | Xml/Filter_Empire.xml | Xml/Filter_Rebel.xml |
+              Xml/Filter_Republic.xml | Xml/Filter_Sith.xml | Xml/Filter_Underworld.xml">
+    <remove sel="/Story/Event[@Name='FORCE_CLICK_GUI_Space_Buildings'][Reward_Param1='b_filters_station']"/>
+    <remove sel="/Story/Event[@Name='FORCE_CLICK_GUI_Space_Capitals'][Reward_Param1='b_filters_capital']"/>
+    <remove sel="/Story/Event[@Name='FORCE_CLICK_GUI_Space_Frigates'][Reward_Param1='b_filters_frigate']"/>
+    <remove sel="/Story/Event[@Name='FORCE_CLICK_GUI_Space_Corvettes_Fighters'][Reward_Param1='b_filters_corvette']"/>
+  </file>
+  <file path="Scripts/Story/Unit_Filter_Empire.lua | Scripts/Story/Unit_Filter_Rebel.lua |
+              Scripts/Story/Unit_Filter_Underworld.lua | Scripts/Story/Unit_Filter_WW_CIS.lua |
+              Scripts/Story/Unit_Filter_WW_E.lua | Scripts/Story/Unit_Filter_WW_R.lua |
+              Scripts/Story/Unit_Filter_WW_Republic.lua | Scripts/Story/Unit_Filter_WW_Sith.lua |
+              Scripts/Story/Unit_Filter_WW_U.lua">
+    <append file="tray.lua"
+            replaces="Toggle_Pause PauseCheck Unpause Unpause_SpaceTab Unpause_GroundTab Flush
+                      GetBuildableWithoutCategory GetAllUnitsSpace GetAllUnitsGround"
+            adds="EawrTray_On_Click EawrTray_On_Refresh"/>
+  </file>
+</patch>

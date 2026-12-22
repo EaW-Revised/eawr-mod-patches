@@ -1,0 +1,7 @@
+<!-- Three functions the asteroid AI calls. Only the older submod's PGBase has them. -->
+<patch>
+  <file path="Scripts/Library/PGBase.lua">
+    <append file="asteroid-ai.lua"
+            adds="FindAllObjectsForTypesAndPlayerWithAllies GetObjectCountForPlayer GetObjectCountForPlayerAndAllies"/>
+  </file>
+</patch>

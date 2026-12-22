@@ -10,6 +10,16 @@ Forces of Corruption and these Steam Workshop mods (app 32470), in the versions 
 | 2794270450 | Empire at War Remake: Clone Wars Holdout Factions Submod | 2026-10-10 |
 | 3229239424 | French Fried Taters EAW Remake + CW Holdouts SubMod | 2026-12-21 |
 
+## Two versions
+
+- `EAWR-Remake4-Patch`: the original, with full copies of the mod files it changes. Works in every version of Revised.
+- `EAWR-Remake4-Patch-v2`: the same changes as small patch files in `Data/EAWR/Patches` instead of 23 full copies, so a
+  mod update stays visible. It needs a Revised version with submod patches. Older versions and the original game ignore
+  these files without a message.
+
+Use one of the two, never both together. `build_patch.py` writes the original only: after it regenerates the multiplayer
+campaigns, copy `Campaigns_EAWR_MP.xml`, the `Story_Plots_EAWR_MP_*` files and `Research/Story` into v2 as well.
+
 ## Load order
 
 Lowest priority first: 1770851727, 2794270450, 3229239424, then this patch. The patch must win over all three.
